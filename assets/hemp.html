@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="レンタルスペースGOODLUCKで取り扱う麻（ヘンプ）製品・キャナウェイについて。650年間無農薬の畑、アンチドーピング認証BSCG、PDR掲載、トリプルラボテストによる品質保証、安全性と合法性、日本の役割をご紹介します。" />
+    <link rel="icon" href="data:," />
+    <title>麻（ヘンプ）とキャナウェイについて｜レンタルスペース GOODLUCK</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Noto+Sans+KR:wght@400;700;900&family=Noto+Serif+KR:wght@600;700&family=Noto+Sans+SC:wght@400;700;900&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --bg:#faf6ec;
+        --bg-soft:#f3edda;
+        --surface:#fffef9;
+        --ink:#333947;
+        --ink-soft:#646a78;
+        --gold:#a37f22;
+        --gold-dark:#8a6d1f;
+        --gold-bright:#c9a227;
+        --gold-pale:#e9d9a8;
+        --gold-grad:linear-gradient(180deg,#d9b64a,#b28c26);
+        --line:#ddd2b8;
+        --line-soft:#e7ddc4;
+        --moss:#5c7a45;
+        --moss-deep:#4c6839;
+        --mint:#eef3e0;
+        --shadow:0 10px 30px rgba(120,100,50,.10);
+        --radius:10px;
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      body{
+        margin:0;background:var(--bg);color:var(--ink);
+        font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+        font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased;
+      }
+      a{color:var(--gold)}
+      h1,h2,h4{margin:0;line-height:1.5;color:var(--ink)}
+      .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+      ::selection{background:var(--gold-pale);color:#1d2440}
+
+      /* header */
+      header.doc{
+        position:sticky;top:0;z-index:60;
+        background:color-mix(in srgb, var(--bg) 92%, transparent);
+        backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+      }
+      .doc-head-in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;padding-top:6px;padding-bottom:6px}
+      .back-link{
+        color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;
+        display:inline-flex;align-items:center;gap:8px;min-height:44px;letter-spacing:.03em;
+      }
+      .back-link::before{content:"←";color:var(--gold);font-weight:900}
+      .back-link:hover{color:var(--gold)}
+      .lang-switch{display:flex;gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px;flex:none}
+      .lang-switch button{border:none;background:transparent;font-family:inherit;font-weight:700;font-size:12px;color:var(--ink-soft);padding:7px 10px;min-height:36px;border-radius:999px;cursor:pointer;letter-spacing:.02em;white-space:nowrap}
+      .lang-switch button.on{background:var(--gold-grad);color:#1d2440}
+      .lang-switch button:focus-visible{outline:2px solid var(--gold-bright);outline-offset:1px}
+      @media (max-width:720px){
+        .lang-switch button{padding:5px 7px;font-size:11px;min-height:32px}
+        .back-link{font-size:13px}
+      }
+
+      /* buttons */
+      .btn{
+        display:inline-flex;align-items:center;justify-content:center;gap:9px;
+        min-height:54px;padding:12px 28px;border-radius:999px;border:1px solid transparent;
+        font-family:inherit;font-size:15.5px;font-weight:900;letter-spacing:.05em;
+        text-decoration:none;cursor:pointer;transition:filter .15s ease,background .15s ease,transform .15s ease;
+      }
+      .btn:active{transform:scale(.98)}
+      .btn svg{width:20px;height:20px;flex:none}
+      .btn-navy{background:var(--moss);color:#fff}
+      .btn-navy:hover{background:var(--moss-deep)}
+
+      /* title */
+      .doc-title{padding:54px 0 6px;text-align:center}
+      .doc-title .en{
+        font-family:"Shippori Mincho B1",serif;font-weight:700;color:var(--gold);
+        letter-spacing:.4em;font-size:12px;text-transform:uppercase;display:block;
+      }
+      .doc-title h1{
+        font-family:"Shippori Mincho B1",serif;font-weight:700;letter-spacing:.04em;
+        font-size:clamp(26px,5.4vw,38px);margin-top:14px;line-height:1.5;
+      }
+      .doc-title .rule{width:54px;height:2px;background:var(--gold-grad);margin:22px auto 0;border-radius:2px}
+      .doc-title .lead{color:var(--ink-soft);max-width:700px;margin:22px auto 0;font-size:15.5px;text-align:left}
+
+      /* cards */
+      .doc-card{
+        background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+        box-shadow:var(--shadow);padding:clamp(24px,4vw,38px);margin-top:26px;
+      }
+      .doc-card .en{
+        font-family:"Shippori Mincho B1",serif;font-weight:700;color:var(--gold);
+        letter-spacing:.34em;font-size:11px;text-transform:uppercase;display:block;
+      }
+      .doc-card h2{
+        font-family:"Shippori Mincho B1",serif;font-weight:700;letter-spacing:.03em;
+        font-size:clamp(20px,3.8vw,25px);margin:8px 0 14px;line-height:1.55;
+      }
+      .doc-card p{margin:0 0 12px;font-size:15.5px}
+      .doc-card p:last-child{margin-bottom:0}
+      .doc-card h4{font-size:15.5px;font-weight:900;margin:22px 0 6px;color:var(--moss-deep)}
+      .doc-card h4::before{content:"";display:inline-block;width:8px;height:8px;background:var(--gold-bright);transform:rotate(45deg);margin-right:10px;vertical-align:2px}
+      .doc-card h4:first-of-type{margin-top:16px}
+
+      table.info{border-collapse:collapse;width:100%;font-size:15px}
+      table.info th{
+        text-align:left;white-space:nowrap;padding:11px 16px 11px 0;vertical-align:top;
+        border-bottom:1px dashed var(--line);font-weight:900;color:var(--ink);
+      }
+      table.info td{padding:11px 0;border-bottom:1px dashed var(--line)}
+      table.info tr:last-child th,table.info tr:last-child td{border-bottom:none}
+      @media (max-width:560px){
+        table.info th{white-space:normal}
+      }
+
+      .tl-row{display:flex;gap:18px;padding:13px 0;border-bottom:1px dashed var(--line)}
+      .tl-row:first-of-type{padding-top:4px}
+      .tl-row:last-child{border-bottom:none;padding-bottom:0}
+      .tl-y{font-family:"Shippori Mincho B1",serif;font-weight:800;color:var(--gold-dark);white-space:nowrap;font-size:16.5px;line-height:1.7}
+      .tl-row p{margin:0}
+      @media (max-width:560px){
+        .tl-row{flex-direction:column;gap:0}
+      }
+
+      .src-note{font-size:13px;color:var(--ink-soft);margin:28px 0 0}
+      .doc-foot{text-align:center;padding:30px 0 calc(46px + max(env(safe-area-inset-bottom, 0px), 0px))}
+      main{padding-bottom:10px}
+    </style>
+  </head>
+  <body>
+    <header class="doc">
+      <div class="wrap doc-head-in">
+        <a class="back-link" href="../index.html#hemp">GOODLUCKのHPへ戻る</a>
+        <div class="lang-switch" role="group" aria-label="Language / 言語切替">
+          <button type="button" data-lang-btn="ja" class="on" aria-pressed="true">日本語</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+          <button type="button" data-lang-btn="ko" aria-pressed="false">한국어</button>
+          <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="doc-title">
+        <span class="en">Hemp &amp; Kannaway</span>
+        <h1>麻（ヘンプ）とキャナウェイについて</h1>
+        <div class="rule" aria-hidden="true"></div>
+        <p class="lead">GOODLUCKで取り扱う麻（ヘンプ）製品は、キャナウェイ（Kannaway）の製品です。会社・品質・安全性について、キャナウェイの会社案内から大切なポイントを抜粋してご紹介します。</p>
+      </div>
+
+      <section class="doc-card">
+        <span class="en">About Kannaway</span>
+        <h2>キャナウェイについて</h2>
+        <p>キャナウェイは、米国ヘンプオーソリティのメンバーであり、地球最古の天然資源であるヘンプ（麻）をベースにした健康食品などを製造・販売する、ヘンプウェルネス分野のパイオニアです。</p>
+        <p>最先端のヘンプテクノロジーを活かしたCBD製品や独自のハーブブレンドは、すべて天然由来で厳格な検査を受け、最高水準の品質が保証されています。</p>
+        <p>ビジョンは「世界中全ての家庭にヘンプを！」。ヘンプの持つ多様な可能性を世界に広げることを目標としています。</p>
+      </section>
+
+      <section class="doc-card">
+        <span class="en">Company</span>
+        <h2>会社概要</h2>
+        <table class="info">
+          <tr><th>日本法人</th><td>Kannaway Japan株式会社（キャナウェイジャパン）</td></tr>
+          <tr><th>所在地</th><td>〒141-0031 東京都品川区西五反田一丁目26番2号2階（電話：03-5776-3612）</td></tr>
+          <tr><th>設立</th><td>2019年9月</td></tr>
+          <tr><th>社長</th><td>ロバート・ケリー</td></tr>
+          <tr><th>米国本社</th><td>Kannaway USA, LLC.（2384 La Mirada Drive, Vista, CA 92081／CEO：Tim Scott）</td></tr>
+          <tr><th>親会社</th><td>Medical Marijuana, Inc.（米国OTCMKTS市場上場）</td></tr>
+        </table>
+      </section>
+
+      <section class="doc-card">
+        <span class="en">Founder</span>
+        <h2>創設者 スチュアート・タイタス博士</h2>
+        <p>Medical Marijuana Inc. 名誉会長／共同創業者。米国疼痛管理学会特別研究員、米国統合医療学会臨床準会員です。</p>
+        <p>15年以上にわたり、統合的なアプローチによるリハビリテーション等の専門分野に携わり、40,000人を超える方々のケアをサポートしてきました。</p>
+        <p>2009年にMedical Marijuana社を創業し、2012年には世界初となる量産技術を用いたCBD製品の開発に成功しました。2014年には、CBDに特化した製造販売会社「Kannaway社」を設立しました。</p>
+        <p>また、国連・米国FDA・WHO・アンチドーピング機構および世界中の主要な会議などでも、CBDの普及に尽力してきました。</p>
+      </section>
+
+      <section class="doc-card">
+        <span class="en">History</span>
+        <h2>沿革</h2>
+        <div class="tl-row"><span class="tl-y">2009年</span><p>メディカル・マリファナ社設立。アメリカでヘンプを扱う初の上場企業となる</p></div>
+        <div class="tl-row"><span class="tl-y">2013年</span><p>トリプルラボテストなど、製品の厳格な品質管理基準を定めて施行する、業界初の企業となる</p></div>
+        <div class="tl-row"><span class="tl-y">2019年</span><p>PDR（米国医師向け医薬品情報）にCBD製品が掲載される初の企業となる。キャナウェイ日本法人を設立</p></div>
+        <div class="tl-row"><span class="tl-y">2021年</span><p>ピュアゴールドがBSCGの認定を受け、BSCG承認CBD製品を販売する初のダイレクトセールスカンパニーとなる</p></div>
+        <div class="tl-row"><span class="tl-y">2024年</span><p>日本での現地販売を開始し、アジア市場での展開を強化</p></div>
+      </section>
+
+      <section class="doc-card">
+        <span class="en">Soil to Sale</span>
+        <h2>Soil to Sale™（土壌から販売まで）</h2>
+        <p>Soil to Sale™「土壌から販売まで」の一貫した品質管理体制は、世界屈指の肥沃な土壌と理想的な気候条件という、恵まれた環境から始まります。</p>
+        <h4>土壌</h4>
+        <p>世界有数の農業国オランダで、除草剤・農薬・化学肥料を使用せず、厳格な土壌管理で育てられた、健康的でCBDを豊富に含む高品質なヘンプ植物を栽培しています。650年間、無農薬の畑で栽培されています。</p>
+        <h4>技術</h4>
+        <p>環境に優しく毒性のない超臨界CO2流体抽出法の他、冷却アルコール抽出法で、CBDを効率的に抽出し精製しています。</p>
+        <h4>安全性</h4>
+        <p>科学ラボでの認証と厳格なGMP基準で、安全性を徹底的に管理しています。</p>
+      </section>
+
+      <section class="doc-card">
+        <span class="en">Triple Lab Tested</span>
+        <h2>Triple Lab Tested™（最高水準の品質保証）</h2>
+        <p>品質に関して、キャナウェイは一切の妥協を許しません。ヘンプオイルの各バッチは、栽培プロセスの3つの異なるポイントで、Triple Lab Tested™（トリプルラボテスト）という厳しい基準で検査されています。</p>
+        <h4>第1ラボテスト</h4>
+        <p>栽培期間中と収穫後に植物を定期的にテストし、化学物質や重金属の汚染を防ぎます。</p>
+        <h4>第2ラボテスト</h4>
+        <p>米国に輸入した後に、独立したISO/IEC 17025認定ラボによって、CBDや他のカンナビノイドの含有量と安全性を評価し、カビ、真菌、重金属、残留溶媒などの潜在的な汚染物質をチェックします。</p>
+        <h4>第3ラボテスト</h4>
+        <p>GMP（医薬品の製造管理及び品質管理に関する基準）に従って厳格に製造された後、効能と汚染の可能性を確認するために最終段階のテストを行います。</p>
+      </section>
+
+      <section class="doc-card">
+        <span class="en">Certifications</span>
+        <h2>各種認証</h2>
+        <h4>米国アンチドーピング認証（BSCG）</h4>
+        <p>米国アンチドーピング認証BSCG（Banned Substances Control Group）を取得しています。アスリートやスポーツ団体からも高い評価を得ており、スポーツ選手のみならず、一般の人が使用しても安全であることが保証されています。</p>
+        <h4>米国ヘンプオーソリティ認証</h4>
+        <p>ヘンプ製品の品質と安全性を保証するための第三者認証機関によって、表示と実際の含有量が一致していること、汚染物質や合成カンナビノイドが含まれていないことなどが保証されています。</p>
+        <h4>PDR掲載</h4>
+        <p>米国の医師向けデスクリファレンスPDR（Physician's Desk Reference）に掲載されています。世の中には数多くのCBD製品が販売されていますが、PDRに登録されているのはKannawayの製品だけです。</p>
+        <h4>COA分析証明書の開示</h4>
+        <p>製品の安全性を最優先に考え、安心してご利用いただけるよう、各製品のCOA（分析証明書）を開示しています。</p>
+      </section>
+
+      <section class="doc-card">
+        <span class="en">CBD Basics</span>
+        <h2>CBDの基礎知識</h2>
+        <h4>ヘンプとマリファナの違い</h4>
+        <p>ヘンプとマリファナは全く違うものです。ヘンプは背が高く茎が伸び（最大3〜6mまで成長）、高濃度のCBDを含有し、精神錯乱を起こしません。産業利用のための様々な実用的な用途があります。マリファナは背が低くこんもりと茂り、高濃度のTHCを含有します。</p>
+        <h4>CBDとは</h4>
+        <p>CBD（カンナビジオール）は、ヘンプ（アサ）に含まれる約130種類の「カンナビノイド」と呼ばれる成分の一つで、ヘンプ（アサ）の成熟した茎から採取される成分です。</p>
+      </section>
+
+      <section class="doc-card">
+        <span class="en">Safety &amp; Legality</span>
+        <h2>安全性と合法性</h2>
+        <h4>CBDの安全性</h4>
+        <p>CBDの安全性については、2018年に世界保健機関（WHO）が科学的に評価し、依存性がなく、安全な成分であると結論付けました。同年、アメリカ食品医薬品局（FDA）は、難治性てんかんの治療薬として「エピディオレックス」にCBDを使用することを承認しました。</p>
+        <h4>CBDの合法性</h4>
+        <p>日本では75年ぶりに旧法「大麻取締法」が改正され、令和6年12月に「大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律」の一部が施行されました。THC（テトラヒドロカンナビノール）の残留限度値が製品ごとに定められ、CBDは、同じ製品にTHCが基準値を超過する量を含まない限り、合法的に使用・販売が認められています。</p>
+        <h4>CBDとTHCの違い</h4>
+        <p>CBD・THCどちらもアサおよび大麻に含まれるカンナビノイドですが、抽出する部位や違法性、効果などに違いがあります。CBDはTHCと異なり精神活性作用をもたない安全なもの。THCは精神活性成分で、高揚感や向精神作用があり、残留限度値が法令で規定されています。</p>
+      </section>
+
+      <section class="doc-card">
+        <span class="en">Japan &amp; Hemp</span>
+        <h2>日本人とアサの関係・日本の役割</h2>
+        <h4>日本人とアサの関係</h4>
+        <p>日本人とアサの関係は深く、アサは縄文時代から栽培が始まり、神事や慶事に利用され、日本の文化と生活に根付いています。福井県三方町鳥浜遺跡でアサの縄が発見されており、その重要性がうかがえます。アサの葉模様は、赤ちゃんの産着などにも使われてきました。</p>
+        <h4>日本の役割</h4>
+        <p>ヘンプの活用には広い可能性があり、CBDは健康成分として、種は食品油や化粧品・バイオマテリアルに利用されます。ヘンプの繊維は丈夫で軽く、微生物によって分解されるため、プラスチックの代替素材や電気自動車の内装・車体の複合材料として期待されています。古くからアサを利用してきた日本は、持続可能な開発目標（SDGs）への貢献を含め、その広い活用で重要な役割を果たすことが期待されています。</p>
+      </section>
+
+      <p class="src-note">※このページの内容は、キャナウェイの会社案内をもとに抜粋・要約したものです。</p>
+
+      <div class="doc-foot">
+        <a class="btn btn-navy" href="../index.html#hemp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H5M11 18l-6-6 6-6"/></svg>
+          GOODLUCKのHPへ戻る
+        </a>
+      </div>
+    </main>
+    <script>
+      window.__T = {
+      "GOODLUCKのHPへ戻る":{en:`Back to the GOODLUCK homepage`,ko:`GOODLUCK 홈페이지로 돌아가기`,zh:`返回GOODLUCK主页`},
+      "麻（ヘンプ）とキャナウェイについて":{en:`About Hemp & Kannaway`,ko:`대마(헴프)와 카나웨이에 대하여`,zh:`关于麻（汉麻）与Kannaway`},
+      "GOODLUCKで取り扱う麻（ヘンプ）製品は、キャナウェイ（Kannaway）の製品です。会社・品質・安全性について、キャナウェイの会社案内から大切なポイントを抜粋してご紹介します。":{en:`The hemp products available at GOODLUCK are made by Kannaway. Here we introduce the key points about the company, its quality and its safety, excerpted from Kannaway's company guide.`,ko:`GOODLUCK에서 취급하는 대마(헴프) 제품은 카나웨이(Kannaway)의 제품입니다. 회사·품질·안전성에 대해 카나웨이 회사 안내에서 중요한 포인트를 발췌해 소개합니다.`,zh:`GOODLUCK销售的麻（汉麻）产品是Kannaway的产品。这里从Kannaway的公司指南中摘录了关于公司、品质和安全性的重要要点进行介绍。`},
+      "キャナウェイについて":{en:`About Kannaway`,ko:`카나웨이에 대하여`,zh:`关于Kannaway`},
+      "キャナウェイは、米国ヘンプオーソリティのメンバーであり、地球最古の天然資源であるヘンプ（麻）をベースにした健康食品などを製造・販売する、ヘンプウェルネス分野のパイオニアです。":{en:`Kannaway is a member of the U.S. Hemp Authority and a pioneer in hemp wellness, manufacturing and selling health foods and other products based on hemp — one of the earth's oldest natural resources.`,ko:`카나웨이는 미국 헴프 오소리티의 멤버로, 지구에서 가장 오래된 천연 자원인 헴프(대마)를 기반으로 한 건강식품 등을 제조·판매하는 헴프 웰니스 분야의 선구자입니다.`,zh:`Kannaway是美国大麻管理局（U.S. Hemp Authority）的成员，是大麻健康领域的先驱，生产和销售以地球上最古老的天然资源之一——麻为基础的健康食品等产品。`},
+      "最先端のヘンプテクノロジーを活かしたCBD製品や独自のハーブブレンドは、すべて天然由来で厳格な検査を受け、最高水準の品質が保証されています。":{en:`Its CBD products and proprietary herbal blends, created with cutting-edge hemp technology, are all naturally derived, rigorously tested, and guaranteed to be of the highest quality.`,ko:`최첨단 헴프 테크놀로지를 활용한 CBD 제품과 독자적인 허브 블렌드는 모두 천연 유래로 엄격한 검사를 거쳐 최고 수준의 품질이 보장됩니다.`,zh:`其运用尖端大麻技术的CBD产品和独创草本配方均为天然来源，经过严格检测，保证最高水平的品质。`},
+      "ビジョンは「世界中全ての家庭にヘンプを！」。ヘンプの持つ多様な可能性を世界に広げることを目標としています。":{en:`Its vision is "Hemp in every home around the world!" Kannaway aims to spread the diverse possibilities of hemp across the globe.`,ko:`비전은 "전 세계 모든 가정에 헴프를!"입니다. 헴프가 지닌 다양한 가능성을 세계에 널리 알리는 것을 목표로 하고 있습니다.`,zh:`其愿景是"让大麻走进全世界每一个家庭！"。目标是将麻的多样可能性推广到全世界。`},
+      "会社概要":{en:`Company Overview`,ko:`회사 개요`,zh:`公司概要`},
+      "日本法人":{en:`Japan Office`,ko:`일본 법인`,zh:`日本法人`},
+      "Kannaway Japan株式会社（キャナウェイジャパン）":{en:`Kannaway Japan Co., Ltd.`,ko:`Kannaway Japan 주식회사(카나웨이 재팬)`,zh:`Kannaway Japan株式会社`},
+      "所在地":{en:`Address`,ko:`소재지`,zh:`地址`},
+      "〒141-0031 東京都品川区西五反田一丁目26番2号2階（電話：03-5776-3612）":{en:`2F, 1-26-2 Nishi-Gotanda, Shinagawa-ku, Tokyo 141-0031, Japan (Tel: 03-5776-3612)`,ko:`〒141-0031 도쿄도 시나가와구 니시고탄다 1-26-2 2층 (전화: 03-5776-3612)`,zh:`〒141-0031 东京都品川区西五反田一丁目26番2号2楼（电话：03-5776-3612）`},
+      "設立":{en:`Founded`,ko:`설립`,zh:`成立`},
+      "2019年9月":{en:`September 2019`,ko:`2019년 9월`,zh:`2019年9月`},
+      "社長":{en:`President`,ko:`사장`,zh:`社长`},
+      "ロバート・ケリー":{en:`Robert Kelly`,ko:`로버트 켈리`,zh:`罗伯特·凯利`},
+      "米国本社":{en:`U.S. Headquarters`,ko:`미국 본사`,zh:`美国总部`},
+      "Kannaway USA, LLC.（2384 La Mirada Drive, Vista, CA 92081／CEO：Tim Scott）":{en:`Kannaway USA, LLC. (2384 La Mirada Drive, Vista, CA 92081 / CEO: Tim Scott)`,ko:`Kannaway USA, LLC.(2384 La Mirada Drive, Vista, CA 92081 / CEO: Tim Scott)`,zh:`Kannaway USA, LLC.（2384 La Mirada Drive, Vista, CA 92081／CEO：Tim Scott）`},
+      "親会社":{en:`Parent Company`,ko:`모회사`,zh:`母公司`},
+      "Medical Marijuana, Inc.（米国OTCMKTS市場上場）":{en:`Medical Marijuana, Inc. (listed on the U.S. OTCMKTS market)`,ko:`Medical Marijuana, Inc.(미국 OTCMKTS 시장 상장)`,zh:`Medical Marijuana, Inc.（美国OTCMKTS市场上市）`},
+      "創設者 スチュアート・タイタス博士":{en:`Founder: Dr. Stuart Titus`,ko:`창설자 스튜어트 타이터스 박사`,zh:`创始人 斯图尔特·泰特斯博士`},
+      "Medical Marijuana Inc. 名誉会長／共同創業者。米国疼痛管理学会特別研究員、米国統合医療学会臨床準会員です。":{en:`Chairman Emeritus and co-founder of Medical Marijuana Inc.; Special Researcher of the American Academy of Pain Management and clinical associate member of the American Academy of Integrative Medicine.`,ko:`Medical Marijuana Inc. 명예회장/공동 창립자. 미국 통증관리학회 특별연구원, 미국 통합의료학회 임상 준회원입니다.`,zh:`Medical Marijuana Inc.名誉会长／共同创始人。美国疼痛管理学会特别研究员、美国整合医学会临床准会员。`},
+      "15年以上にわたり、統合的なアプローチによるリハビリテーション等の専門分野に携わり、40,000人を超える方々のケアをサポートしてきました。":{en:`For over 15 years he worked in specialized fields such as rehabilitation using integrative approaches, supporting the care of more than 40,000 people.`,ko:`15년 이상 통합적 접근에 의한 재활 등의 전문 분야에 종사하며 40,000명이 넘는 분들의 케어를 지원해 왔습니다.`,zh:`15多年来，他从事采用综合方法的康复等专业领域工作，为超过40,000人的护理提供了支持。`},
+      "2009年にMedical Marijuana社を創業し、2012年には世界初となる量産技術を用いたCBD製品の開発に成功しました。2014年には、CBDに特化した製造販売会社「Kannaway社」を設立しました。":{en:`He founded Medical Marijuana, Inc. in 2009, and in 2012 succeeded in developing the world's first CBD products using mass-production technology. In 2014, he established Kannaway, a manufacturing and sales company specializing in CBD.`,ko:`2009년에 Medical Marijuana사를 창업하고, 2012년에는 세계 최초로 양산 기술을 이용한 CBD 제품 개발에 성공했습니다. 2014년에는 CBD에 특화된 제조 판매 회사 'Kannaway사'를 설립했습니다.`,zh:`他于2009年创立了Medical Marijuana公司，2012年成功开发出世界上首个采用量产技术的CBD产品。2014年，他创立了专注于CBD的生产销售公司"Kannaway公司"。`},
+      "また、国連・米国FDA・WHO・アンチドーピング機構および世界中の主要な会議などでも、CBDの普及に尽力してきました。":{en:`He has also worked to promote CBD at the United Nations, the U.S. FDA, the WHO, anti-doping organizations, and major conferences around the world.`,ko:`또한 유엔·미국 FDA·WHO·안티도핑 기구 및 전 세계 주요 회의 등에서도 CBD 보급에 힘써 왔습니다.`,zh:`他还在联合国、美国FDA、WHO、反兴奋剂机构以及世界各地的重要会议上致力于CBD的普及。`},
+      "沿革":{en:`History`,ko:`연혁`,zh:`沿革`},
+      "2009年":{en:`2009`,ko:`2009년`,zh:`2009年`},
+      "2013年":{en:`2013`,ko:`2013년`,zh:`2013年`},
+      "2019年":{en:`2019`,ko:`2019년`,zh:`2019年`},
+      "2021年":{en:`2021`,ko:`2021년`,zh:`2021年`},
+      "2024年":{en:`2024`,ko:`2024년`,zh:`2024年`},
+      "メディカル・マリファナ社設立。アメリカでヘンプを扱う初の上場企業となる":{en:`Medical Marijuana, Inc. founded — the first publicly traded company in the U.S. to deal in hemp`,ko:`메디컬 마리화나사 설립. 미국에서 헴프를 취급하는 최초의 상장 기업이 됨`,zh:`Medical Marijuana公司成立，成为美国首家经营大麻的上市公司`},
+      "トリプルラボテストなど、製品の厳格な品質管理基準を定めて施行する、業界初の企業となる":{en:`Became the first company in the industry to establish and enforce strict product quality standards, including Triple Lab Testing`,ko:`트리플 랩 테스트 등 제품의 엄격한 품질 관리 기준을 정해 시행하는 업계 최초의 기업이 됨`,zh:`成为业界首家制定并实施包括三重实验室检测在内的严格产品质量管理标准的企业`},
+      "PDR（米国医師向け医薬品情報）にCBD製品が掲載される初の企業となる。キャナウェイ日本法人を設立":{en:`Became the first company to have a CBD product listed in the PDR (U.S. physicians' drug reference). Kannaway's Japan office was established`,ko:`PDR(미국 의사용 의약품 정보)에 CBD 제품이 게재되는 최초의 기업이 됨. 카나웨이 일본 법인을 설립`,zh:`成为首家CBD产品被刊登于PDR（美国医生用药品信息）的企业。成立Kannaway日本法人`},
+      "ピュアゴールドがBSCGの認定を受け、BSCG承認CBD製品を販売する初のダイレクトセールスカンパニーとなる":{en:`Pure Gold received BSCG certification, making Kannaway the first direct selling company to sell BSCG-certified CBD products`,ko:`퓨어 골드가 BSCG 인증을 받아, BSCG 승인 CBD 제품을 판매하는 최초의 직접 판매 회사가 됨`,zh:`Pure Gold获得BSCG认证，成为首家销售BSCG认证CBD产品的直销公司`},
+      "日本での現地販売を開始し、アジア市場での展開を強化":{en:`Began local sales in Japan and strengthened its presence in the Asian market`,ko:`일본에서의 현지 판매를 시작하고 아시아 시장 전개를 강화`,zh:`开始在日本本地销售，并加强在亚洲市场的拓展`},
+      "Soil to Sale™（土壌から販売まで）":{en:`Soil to Sale™`,ko:`Soil to Sale™(토양에서 판매까지)`,zh:`Soil to Sale™（从土壤到销售）`},
+      "Soil to Sale™「土壌から販売まで」の一貫した品質管理体制は、世界屈指の肥沃な土壌と理想的な気候条件という、恵まれた環境から始まります。":{en:`The Soil to Sale™ end-to-end quality management system begins with a blessed environment: some of the world's most fertile soil and ideal climate conditions.`,ko:`Soil to Sale™ '토양에서 판매까지'의 일관된 품질 관리 체제는 세계 굴지의 비옥한 토양과 이상적인 기후 조건이라는 축복받은 환경에서 시작됩니다.`,zh:`Soil to Sale™"从土壤到销售"的一贯质量管理体系，始于世界顶级的肥沃土壤和理想气候条件这一得天独厚的环境。`},
+      "土壌":{en:`Soil`,ko:`토양`,zh:`土壤`},
+      "世界有数の農業国オランダで、除草剤・農薬・化学肥料を使用せず、厳格な土壌管理で育てられた、健康的でCBDを豊富に含む高品質なヘンプ植物を栽培しています。650年間、無農薬の畑で栽培されています。":{en:`In the Netherlands, one of the world's leading agricultural countries, healthy, high-quality hemp plants rich in CBD are grown under strict soil management, without herbicides, pesticides or chemical fertilizers. They are cultivated in fields that have been pesticide-free for 650 years.`,ko:`세계 유수의 농업국 네덜란드에서 제초제·농약·화학비료를 사용하지 않고 엄격한 토양 관리로 키운, 건강하고 CBD를 풍부하게 함유한 고품질 헴프 식물을 재배하고 있습니다. 650년간 무농약 밭에서 재배되고 있습니다.`,zh:`在世界领先的农业国荷兰，不使用除草剂、农药和化肥，在严格的土壤管理下种植健康、富含CBD的高品质大麻植物。这些植物种植在650年来无农药的土地上。`},
+      "技術":{en:`Technology`,ko:`기술`,zh:`技术`},
+      "環境に優しく毒性のない超臨界CO2流体抽出法の他、冷却アルコール抽出法で、CBDを効率的に抽出し精製しています。":{en:`CBD is efficiently extracted and refined using environmentally friendly, non-toxic supercritical CO2 fluid extraction, as well as chilled alcohol extraction.`,ko:`환경에 친화적이고 독성이 없는 초임계 CO2 유체 추출법 외에 냉각 알코올 추출법으로 CBD를 효율적으로 추출하고 정제하고 있습니다.`,zh:`采用环保无毒的超临界CO2流体萃取法以及冷却酒精萃取法，高效提取和精制CBD。`},
+      "安全性":{en:`Safety`,ko:`안전성`,zh:`安全性`},
+      "科学ラボでの認証と厳格なGMP基準で、安全性を徹底的に管理しています。":{en:`Safety is thoroughly managed through scientific laboratory certification and strict GMP standards.`,ko:`과학 연구소의 인증과 엄격한 GMP 기준으로 안전성을 철저히 관리하고 있습니다.`,zh:`通过科学实验室认证和严格的GMP标准，彻底管理安全性。`},
+      "Triple Lab Tested™（最高水準の品質保証）":{en:`Triple Lab Tested™ — The Highest Standard of Quality Assurance`,ko:`Triple Lab Tested™(최고 수준의 품질 보증)`,zh:`Triple Lab Tested™（最高水平的质量保证）`},
+      "品質に関して、キャナウェイは一切の妥協を許しません。ヘンプオイルの各バッチは、栽培プロセスの3つの異なるポイントで、Triple Lab Tested™（トリプルラボテスト）という厳しい基準で検査されています。":{en:`Kannaway makes no compromises when it comes to quality. Every batch of hemp oil is tested at three different points in the cultivation process under the strict Triple Lab Tested™ standard.`,ko:`품질에 관해 카나웨이는 일절 타협하지 않습니다. 헴프 오일의 각 배치는 재배 과정의 서로 다른 3개 지점에서 Triple Lab Tested™(트리플 랩 테스트)라는 엄격한 기준으로 검사됩니다.`,zh:`在品质方面，Kannaway毫不妥协。每一批大麻油都在种植过程的三个不同环节，按照Triple Lab Tested™（三重实验室检测）这一严格标准进行检测。`},
+      "第1ラボテスト":{en:`First Lab Test`,ko:`제1 랩 테스트`,zh:`第一重实验室检测`},
+      "栽培期間中と収穫後に植物を定期的にテストし、化学物質や重金属の汚染を防ぎます。":{en:`Plants are tested regularly during cultivation and after harvest to prevent contamination by chemicals and heavy metals.`,ko:`재배 기간 중과 수확 후에 식물을 정기적으로 테스트하여 화학물질과 중금속 오염을 방지합니다.`,zh:`在种植期间和收获后定期检测植物，防止化学物质和重金属污染。`},
+      "第2ラボテスト":{en:`Second Lab Test`,ko:`제2 랩 테스트`,zh:`第二重实验室检测`},
+      "米国に輸入した後に、独立したISO/IEC 17025認定ラボによって、CBDや他のカンナビノイドの含有量と安全性を評価し、カビ、真菌、重金属、残留溶媒などの潜在的な汚染物質をチェックします。":{en:`After import into the U.S., an independent ISO/IEC 17025-certified laboratory evaluates the content and safety of CBD and other cannabinoids, and checks for potential contaminants such as mold, fungi, heavy metals and residual solvents.`,ko:`미국에 수입한 후 독립된 ISO/IEC 17025 인증 연구소가 CBD와 기타 카나비노이드의 함유량과 안전성을 평가하고, 곰팡이, 진균, 중금속, 잔류 용매 등의 잠재적 오염 물질을 확인합니다.`,zh:`进口到美国后，由独立的ISO/IEC 17025认证实验室评估CBD和其他大麻素的含量与安全性，并检查霉菌、真菌、重金属、残留溶剂等潜在污染物。`},
+      "第3ラボテスト":{en:`Third Lab Test`,ko:`제3 랩 테스트`,zh:`第三重实验室检测`},
+      "GMP（医薬品の製造管理及び品質管理に関する基準）に従って厳格に製造された後、効能と汚染の可能性を確認するために最終段階のテストを行います。":{en:`After strict manufacturing in accordance with GMP (Good Manufacturing Practices), a final-stage test is conducted to confirm efficacy and check for any possibility of contamination.`,ko:`GMP(의약품 제조 관리 및 품질 관리 기준)에 따라 엄격하게 제조된 후, 효능과 오염 가능성을 확인하기 위해 최종 단계 테스트를 실시합니다.`,zh:`按照GMP（药品生产与质量管理规范）严格生产后，进行最终阶段检测，以确认功效并检查污染的可能性。`},
+      "各種認証":{en:`Certifications`,ko:`각종 인증`,zh:`各种认证`},
+      "米国アンチドーピング認証（BSCG）":{en:`U.S. Anti-Doping Certification (BSCG)`,ko:`미국 안티도핑 인증(BSCG)`,zh:`美国反兴奋剂认证（BSCG）`},
+      "米国アンチドーピング認証BSCG（Banned Substances Control Group）を取得しています。アスリートやスポーツ団体からも高い評価を得ており、スポーツ選手のみならず、一般の人が使用しても安全であることが保証されています。":{en:`Kannaway has obtained BSCG (Banned Substances Control Group) certification, the U.S. anti-doping certification. It is highly regarded by athletes and sports organizations, and is guaranteed safe not only for athletes but for the general public as well.`,ko:`미국 안티도핑 인증 BSCG(Banned Substances Control Group)를 취득했습니다. 선수와 스포츠 단체로부터도 높은 평가를 받고 있으며, 스포츠 선수뿐만 아니라 일반인이 사용해도 안전함이 보장됩니다.`,zh:`已获得美国反兴奋剂认证BSCG（Banned Substances Control Group）。深受运动员和体育团体的好评，保证不仅运动员、普通人使用也安全。`},
+      "米国ヘンプオーソリティ認証":{en:`U.S. Hemp Authority Certification`,ko:`미국 헴프 오소리티 인증`,zh:`美国大麻管理局认证`},
+      "ヘンプ製品の品質と安全性を保証するための第三者認証機関によって、表示と実際の含有量が一致していること、汚染物質や合成カンナビノイドが含まれていないことなどが保証されています。":{en:`A third-party certification body for hemp product quality and safety guarantees that the labeled content matches the actual content, and that the products contain no contaminants or synthetic cannabinoids.`,ko:`헴프 제품의 품질과 안전성을 보장하기 위한 제3자 인증 기관에 의해 표시와 실제 함유량이 일치하는 것, 오염 물질이나 합성 카나비노이드가 포함되어 있지 않은 것 등이 보장됩니다.`,zh:`由保证大麻产品品质与安全性的第三方认证机构保证：标签标示与实际含量一致，且不含污染物和合成大麻素。`},
+      "PDR掲載":{en:`Listed in the PDR`,ko:`PDR 게재`,zh:`刊登于PDR`},
+      "米国の医師向けデスクリファレンスPDR（Physician's Desk Reference）に掲載されています。世の中には数多くのCBD製品が販売されていますが、PDRに登録されているのはKannawayの製品だけです。":{en:`Kannaway's products are listed in the PDR (Physician's Desk Reference), the U.S. desk reference for physicians. Although countless CBD products are sold around the world, Kannaway's are the only ones registered in the PDR.`,ko:`미국 의사용 데스크 레퍼런스 PDR(Physician's Desk Reference)에 게재되어 있습니다. 세상에는 수많은 CBD 제품이 판매되고 있지만, PDR에 등록되어 있는 것은 Kannaway의 제품뿐입니다.`,zh:`产品刊登于美国医生用案头参考书PDR（Physician's Desk Reference）。世面上销售的CBD产品数不胜数，但注册在PDR中的只有Kannaway的产品。`},
+      "COA分析証明書の開示":{en:`COA Disclosure`,ko:`COA 분석 증명서 공개`,zh:`公开COA分析证书`},
+      "製品の安全性を最優先に考え、安心してご利用いただけるよう、各製品のCOA（分析証明書）を開示しています。":{en:`Placing product safety first, Kannaway discloses the COA (Certificate of Analysis) for each product so customers can use them with peace of mind.`,ko:`제품의 안전성을 최우선으로 생각하고 안심하고 이용하실 수 있도록 각 제품의 COA(분석 증명서)를 공개하고 있습니다.`,zh:`将产品安全放在首位，公开每种产品的COA（分析证书），让顾客安心使用。`},
+      "CBDの基礎知識":{en:`CBD Basics`,ko:`CBD 기초 지식`,zh:`CBD基础知识`},
+      "ヘンプとマリファナの違い":{en:`The Difference Between Hemp and Marijuana`,ko:`헴프와 마리화나의 차이`,zh:`大麻（汉麻）与大麻毒品的区别`},
+      "ヘンプとマリファナは全く違うものです。ヘンプは背が高く茎が伸び（最大3〜6mまで成長）、高濃度のCBDを含有し、精神錯乱を起こしません。産業利用のための様々な実用的な用途があります。マリファナは背が低くこんもりと茂り、高濃度のTHCを含有します。":{en:`Hemp and marijuana are completely different. Hemp grows tall with long stalks (up to 3–6 meters), contains high levels of CBD, and does not cause mental confusion. It has many practical industrial uses. Marijuana grows low and bushy and contains high levels of THC.`,ko:`헴프와 마리화나는 완전히 다릅니다. 헴프는 키가 크고 줄기가 뻗으며(최대 3~6m까지 성장), 고농도의 CBD를 함유하고 정신 착란을 일으키지 않습니다. 산업 이용을 위한 다양한 실용적인 용도가 있습니다. 마리화나는 키가 작고 무성하게 자라며 고농도의 THC를 함유합니다.`,zh:`汉麻与大麻毒品完全不同。汉麻植株高、茎长（最高可长到3～6米），含有高浓度CBD，不会引起精神错乱，具有多种实用的工业用途。大麻毒品植株矮、茂密，含有高浓度THC。`},
+      "CBDとは":{en:`What Is CBD?`,ko:`CBD란`,zh:`什么是CBD`},
+      "CBD（カンナビジオール）は、ヘンプ（アサ）に含まれる約130種類の「カンナビノイド」と呼ばれる成分の一つで、ヘンプ（アサ）の成熟した茎から採取される成分です。":{en:`CBD (cannabidiol) is one of about 130 compounds called "cannabinoids" found in hemp, and is extracted from the mature stalks of the hemp plant.`,ko:`CBD(카나비디올)는 헴프(대마)에 포함된 약 130종의 '카나비노이드'라고 불리는 성분 중 하나로, 헴프(대마)의 성숙한 줄기에서 채취되는 성분입니다.`,zh:`CBD（大麻二酚）是麻中含有的约130种被称为"大麻素"的成分之一，从成熟的麻茎中提取。`},
+      "安全性と合法性":{en:`Safety & Legality`,ko:`안전성과 합법성`,zh:`安全性与合法性`},
+      "CBDの安全性":{en:`The Safety of CBD`,ko:`CBD의 안전성`,zh:`CBD的安全性`},
+      "CBDの安全性については、2018年に世界保健機関（WHO）が科学的に評価し、依存性がなく、安全な成分であると結論付けました。同年、アメリカ食品医薬品局（FDA）は、難治性てんかんの治療薬として「エピディオレックス」にCBDを使用することを承認しました。":{en:`Regarding the safety of CBD, the World Health Organization (WHO) scientifically evaluated it in 2018 and concluded that it is a safe substance with no dependence potential. The same year, the U.S. Food and Drug Administration (FDA) approved the use of CBD in Epidiolex, a treatment for intractable epilepsy.`,ko:`CBD의 안전성에 대해서는 2018년에 세계보건기구(WHO)가 과학적으로 평가하여 의존성이 없고 안전한 성분이라고 결론지었습니다. 같은 해 미국 식품의약국(FDA)은 난치성 뇌전증 치료약 '에피디올렉스'에 CBD 사용을 승인했습니다.`,zh:`关于CBD的安全性，世界卫生组织（WHO）于2018年进行了科学评估，得出结论：CBD无依赖性，是一种安全的成分。同年，美国食品药品监督管理局（FDA）批准将CBD用于难治性癫痫治疗药物"Epidiolex"。`},
+      "CBDの合法性":{en:`The Legality of CBD`,ko:`CBD의 합법성`,zh:`CBD的合法性`},
+      "日本では75年ぶりに旧法「大麻取締法」が改正され、令和6年12月に「大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律」の一部が施行されました。THC（テトラヒドロカンナビノール）の残留限度値が製品ごとに定められ、CBDは、同じ製品にTHCが基準値を超過する量を含まない限り、合法的に使用・販売が認められています。":{en:`In Japan, the former Cannabis Control Act was revised for the first time in 75 years, and part of the amending law came into force in December 2024. Residual limits for THC (tetrahydrocannabinol) are now set for each product, and CBD is legally permitted for use and sale as long as the same product does not contain THC in an amount exceeding the standard limit.`,ko:`일본에서는 75년 만에 구법 '대마 단속법'이 개정되어 2024년 12월에 개정법의 일부가 시행되었습니다. THC(테트라하이드로카나비놀)의 잔류 한도치가 제품별로 정해졌으며, CBD는 같은 제품에 THC가 기준치를 초과하는 양을 포함하지 않는 한 합법적으로 사용·판매가 인정되고 있습니다.`,zh:`在日本，时隔75年修订了旧法《大麻取缔法》，修订法的一部分于2024年12月施行。每种产品的THC（四氢大麻酚）残留限值已被确定，只要同一产品中THC含量不超过标准限值，CBD即可合法使用和销售。`},
+      "CBDとTHCの違い":{en:`The Difference Between CBD and THC`,ko:`CBD와 THC의 차이`,zh:`CBD与THC的区别`},
+      "CBD・THCどちらもアサおよび大麻に含まれるカンナビノイドですが、抽出する部位や違法性、効果などに違いがあります。CBDはTHCと異なり精神活性作用をもたない安全なもの。THCは精神活性成分で、高揚感や向精神作用があり、残留限度値が法令で規定されています。":{en:`Both CBD and THC are cannabinoids found in hemp and cannabis, but they differ in the parts they are extracted from, their legality, and their effects. Unlike THC, CBD is a safe substance with no psychoactive effects. THC is a psychoactive component that produces euphoria and psychotropic effects, and its residual limits are set by law.`,ko:`CBD·THC 모두 대마에 포함된 카나비노이드이지만 추출 부위나 위법성, 효과 등에 차이가 있습니다. CBD는 THC와 달리 정신 활성 작용이 없는 안전한 것. THC는 정신 활성 성분으로 고양감과 향정신 작용이 있으며 잔류 한도치가 법령으로 규정되어 있습니다.`,zh:`CBD和THC都是麻和大麻中含有的大麻素，但在提取部位、合法性和作用等方面有所不同。CBD与THC不同，是一种没有精神活性作用的安全成分。THC是精神活性成分，具有兴奋和精神作用，其残留限值由法律法规规定。`},
+      "日本人とアサの関係・日本の役割":{en:`Japan's Relationship with Hemp — and Its Role`,ko:`일본인과 대마의 관계·일본의 역할`,zh:`日本人与麻的关系・日本的作用`},
+      "日本人とアサの関係":{en:`Japan's Relationship with Hemp`,ko:`일본인과 대마의 관계`,zh:`日本人与麻的关系`},
+      "日本人とアサの関係は深く、アサは縄文時代から栽培が始まり、神事や慶事に利用され、日本の文化と生活に根付いています。福井県三方町鳥浜遺跡でアサの縄が発見されており、その重要性がうかがえます。アサの葉模様は、赤ちゃんの産着などにも使われてきました。":{en:`Japan's relationship with hemp runs deep: hemp has been cultivated since the Jomon period, used in Shinto rituals and celebrations, and is rooted in Japanese culture and daily life. Hemp rope discovered at the Torihama shell midden in Mihama, Fukui Prefecture, testifies to its importance. The hemp-leaf pattern has also been used on garments such as babies' first clothing.`,ko:`일본인과 대마의 관계는 깊어, 대마는 조몬 시대부터 재배가 시작되어 신사와 경사에 이용되며 일본의 문화와 생활에 뿌리내리고 있습니다. 후쿠이현 미하마정 도리하마 유적에서 대마 끈이 발견되어 그 중요성을 엿볼 수 있습니다. 대마 잎 무늬는 아기의 출산복 등에도 사용되어 왔습니다.`,zh:`日本人与麻的关系源远流长：麻自绳文时代开始种植，用于神事和庆典，扎根于日本的文化和生活。在福井县三方町鸟浜遗迹发现了麻绳，可见其重要性。麻叶图案也曾用于婴儿的产衣等。`},
+      "日本の役割":{en:`Japan's Role`,ko:`일본의 역할`,zh:`日本的作用`},
+      "ヘンプの活用には広い可能性があり、CBDは健康成分として、種は食品油や化粧品・バイオマテリアルに利用されます。ヘンプの繊維は丈夫で軽く、微生物によって分解されるため、プラスチックの代替素材や電気自動車の内装・車体の複合材料として期待されています。古くからアサを利用してきた日本は、持続可能な開発目標（SDGs）への貢献を含め、その広い活用で重要な役割を果たすことが期待されています。":{en:`Hemp has broad potential: CBD is used as a health ingredient, and its seeds are used in food oils, cosmetics and biomaterials. Hemp fiber is strong, light and biodegradable, so it is expected to serve as an alternative to plastic and as a composite material for electric vehicle interiors and bodies. Japan, which has used hemp since ancient times, is expected to play an important role in its wide-ranging use, including contributing to the Sustainable Development Goals (SDGs).`,ko:`헴프의 활용에는 넓은 가능성이 있어, CBD는 건강 성분으로, 씨앗은 식품유와 화장품·바이오 소재로 이용됩니다. 헴프 섬유는 튼튼하고 가벼우며 미생물에 의해 분해되기 때문에 플라스틱 대체 소재나 전기차 내장·차체의 복합 재료로 기대되고 있습니다. 예로부터 대마를 이용해 온 일본은 지속 가능한 개발 목표(SDGs)에 대한 기여를 포함해 그 넓은 활용에서 중요한 역할을 할 것으로 기대됩니다.`,zh:`麻的利用有着广泛的可能性：CBD用作健康成分，种子用于食品油、化妆品和生物材料。麻纤维坚固轻盈，可被微生物分解，有望成为塑料的替代材料以及电动汽车内饰和车身的复合材料。自古以来就使用麻的日本，有望在其广泛利用中发挥重要作用，包括为可持续发展目标（SDGs）做出贡献。`},
+      "※このページの内容は、キャナウェイの会社案内をもとに抜粋・要約したものです。":{en:`* The content of this page is excerpted and summarized from Kannaway's company guide.`,ko:`※ 이 페이지의 내용은 카나웨이 회사 안내를 바탕으로 발췌·요약한 것입니다.`,zh:`※本页内容摘录、总结自Kannaway的公司指南。`}
+      };
+    </script>
+    <script>
+      (function(){
+        "use strict";
+        var T = window.__T || {};
+        var TITLES = {
+          ja:"麻（ヘンプ）とキャナウェイについて｜レンタルスペース GOODLUCK",
+          en:"About Hemp & Kannaway | Rental Space GOODLUCK",
+          ko:"대마(헴프)와 카나웨이에 대하여 | 렌탈 스페이스 GOODLUCK",
+          zh:"关于麻（汉麻）与Kannaway｜租赁空间 GOODLUCK"
+        };
+        function norm(s){ return s.replace(/\s+/g," ").trim(); }
+        var INLINE = {BR:1,SPAN:1,SMALL:1,STRONG:1,EM:1,B:1,A:1};
+        function isUnit(el){
+          var tag = (el.tagName || "").toUpperCase();
+          if(tag==="SCRIPT"||tag==="STYLE"||tag==="SVG"||tag==="NAV"||tag==="INPUT"||tag==="TEXTAREA"||tag==="SELECT"||tag==="IMG") return false;
+          if(el.hasAttribute("data-i18n-skip")||el.hasAttribute("data-i18n-skip-parent")||el.hasAttribute("data-i18n-html")) return false;
+          if(el.querySelector("[data-i18n-skip]")) return false;
+          if(!norm(el.textContent)) return false;
+          var kids = el.children;
+          for(var i=0;i<kids.length;i++){
+            var k = kids[i];
+            var kt = (k.tagName || "").toUpperCase();
+            if(kt==="SVG") continue;
+            if(!INLINE[kt]) return false;
+            if(k.children.length) return false;
+          }
+          return true;
+        }
+        var units = [], unitSet = [];
+        function hasUnitAncestor(el){ for(var i=0;i<unitSet.length;i++){ if(unitSet[i].contains(el)) return true; } return false; }
+        var all = document.body.querySelectorAll("*");
+        for(var i=0;i<all.length;i++){
+          var el = all[i];
+          if(hasUnitAncestor(el)) continue;
+          if(!isUnit(el)) continue;
+          var hasSvg = false;
+          for(var c=0;c<el.children.length;c++){ if((el.children[c].tagName || "").toUpperCase()==="SVG") hasSvg = true; }
+          var mode = hasSvg ? "text" : "html";
+          var key = mode==="text" ? norm(el.textContent) : norm(el.innerHTML);
+          if(!key) continue;
+          units.push({el:el, mode:mode, key:key, orig: mode==="html" ? el.innerHTML : null});
+          unitSet.push(el);
+        }
+        function applyText(el, txt){
+          var nodes = el.childNodes;
+          for(var i=0;i<nodes.length;i++){
+            if(nodes[i].nodeType===3 && norm(nodes[i].nodeValue)){ nodes[i].nodeValue = txt; return; }
+          }
+        }
+        function setLang(lang){
+          document.documentElement.lang = (lang==="zh" ? "zh-CN" : lang);
+          document.documentElement.setAttribute("data-lang", lang);
+          document.title = TITLES[lang];
+          units.forEach(function(u){
+            if(u.mode==="html"){
+              u.el.innerHTML = (lang==="ja") ? u.orig : ((T[u.key] && T[u.key][lang]) || u.orig);
+            }else{
+              applyText(u.el, (lang==="ja") ? u.key : ((T[u.key] && T[u.key][lang]) || u.key));
+            }
+          });
+          Array.prototype.forEach.call(document.querySelectorAll("[data-lang-btn]"), function(b){
+            var on = b.getAttribute("data-lang-btn")===lang;
+            b.classList.toggle("on", on);
+            b.setAttribute("aria-pressed", on ? "true" : "false");
+          });
+        }
+        Array.prototype.forEach.call(document.querySelectorAll("[data-lang-btn]"), function(b){
+          b.addEventListener("click", function(){ setLang(b.getAttribute("data-lang-btn")); });
+        });
+      })();
+    </script>
+  </body>
+</html>

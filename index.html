@@ -497,6 +497,17 @@
       .hemp-list li::before{content:"";width:8px;height:8px;flex:none;background:var(--gold-bright);transform:rotate(45deg);margin-top:10px}
       .hemp-note{text-align:center;margin:26px 0 0;font-size:15px}
       .hemp-cta{text-align:center;margin-top:16px}
+      /* hemp trust points + detail link */
+      .hemp-points{margin-top:34px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 30px}
+      .hemp-points .mini-title{margin-top:0}
+      .hemp-points-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 34px}
+      .hemp-points-list li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;font-weight:700;color:var(--ink)}
+      .hemp-points-list li::before{content:"";width:8px;height:8px;flex:none;background:var(--moss);transform:rotate(45deg);margin-top:10px}
+      .hemp-more{margin-top:24px;text-align:center}
+      @media (max-width:720px){
+        .hemp-points{padding:20px 22px}
+        .hemp-points-list{grid-template-columns:1fr}
+      }
       @media (max-width:720px){
         .hemp-list{grid-template-columns:1fr;padding:20px 22px}
       }
@@ -1461,6 +1472,23 @@
                 <p>世界47カ国で販売されている製品です。成分は、日本で許可されているものだけを使用していますので、安心してお試しいただけます。</p>
               </div>
               <img class="main" src="assets/hemp-showcase.jpg" alt="ガラスショーケースに並ぶ麻（ヘンプ）製品" loading="lazy" />
+            </div>
+            <div class="hemp-points">
+              <h3 class="mini-title">キャナウェイの安心ポイント</h3>
+              <ul class="hemp-points-list">
+                <li>650年間無農薬の畑で育ったヘンプ</li>
+                <li>アンチドーピング認証（BSCG）取得</li>
+                <li>米国の医師向け情報誌PDRに掲載</li>
+                <li>最高水準の品質保証（トリプルラボテスト）</li>
+                <li>安全性と合法性（日本で許可された成分のみ）</li>
+                <li>日本の役割（古くから麻と関わってきた日本）</li>
+              </ul>
+              <div class="hemp-more">
+                <a class="btn btn-navy" href="assets/hemp.html">
+                  詳細はこちら
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+                </a>
+              </div>
             </div>
             <ul class="hemp-list">
               <li>サルヴェ</li>
@@ -2500,7 +2528,15 @@
       "取り扱い製品（キャナウェイ）":{en:`Products Available (Kannaway)`,ko:`취급 제품(카나웨이)`,zh:`在售产品（Kannaway）`},
       "キャナウェイで日本で販売されている製品は、すべてGOODLUCKで実際に試してから購入できます。気になる製品がありましたら、お気軽にお声がけください。":{en:`Every product Kannaway sells in Japan can be tried in person at GOODLUCK before you buy. If there is a product you are interested in, please feel free to ask us.`,ko:`카나웨이에서 일본에서 판매되는 제품은 모두 GOODLUCK에서 실제로 사용해 보고 구매할 수 있습니다. 관심 있는 제품이 있으시면 편하게 말씀해 주세요.`,zh:`Kannaway在日本销售的所有产品，都可以在GOODLUCK先亲自试用再购买。如果有感兴趣的产品，请随时向我们咨询。`},
       "世界47カ国で販売されている製品です。成分は、日本で許可されているものだけを使用していますので、安心してお試しいただけます。":{en:`These products are sold in 47 countries around the world. Only ingredients permitted in Japan are used, so you can try them with confidence.`,ko:`전 세계 47개국에서 판매되고 있는 제품입니다. 일본에서 허가된 성분만 사용하고 있어 안심하고 체험해 보실 수 있습니다.`,zh:`这些产品在全球47个国家销售。仅使用日本许可的成分，您可以放心试用。`},
-      "お問い合わせ・ご購入は公式LINEからお気軽にどうぞ。":{en:`For inquiries and purchases, please feel free to contact us via our official LINE.`,ko:`문의·구매는 공식 LINE으로 편하게 연락 주세요.`,zh:`咨询和购买请通过官方LINE随时联系我们。`}
+      "お問い合わせ・ご購入は公式LINEからお気軽にどうぞ。":{en:`For inquiries and purchases, please feel free to contact us via our official LINE.`,ko:`문의·구매는 공식 LINE으로 편하게 연락 주세요.`,zh:`咨询和购买请通过官方LINE随时联系我们。`},
+      "キャナウェイの安心ポイント":{en:`Why Kannaway Is Trusted`,ko:`카나웨이의 안심 포인트`,zh:`Kannaway的安心要点`},
+      "650年間無農薬の畑で育ったヘンプ":{en:`Hemp grown in fields kept pesticide-free for 650 years`,ko:`650년간 무농약 밭에서 자란 헴프`,zh:`在650年无农药的土地上种植的汉麻`},
+      "アンチドーピング認証（BSCG）取得":{en:`Certified by BSCG, the anti-doping certification program`,ko:`안티도핑 인증(BSCG) 취득`,zh:`获得反兴奋剂认证（BSCG）`},
+      "米国の医師向け情報誌PDRに掲載":{en:`Listed in the PDR, the U.S. physicians' reference`,ko:`미국 의사용 정보지 PDR에 게재`,zh:`刊登于美国医生用参考刊物PDR`},
+      "最高水準の品質保証（トリプルラボテスト）":{en:`The highest standard of quality assurance (Triple Lab Tested™)`,ko:`최고 수준의 품질 보증(트리플 랩 테스트)`,zh:`最高水平的质量保证（三重实验室检测）`},
+      "安全性と合法性（日本で許可された成分のみ）":{en:`Safe and legal — only ingredients permitted in Japan`,ko:`안전성과 합법성(일본에서 허가된 성분만 사용)`,zh:`安全性与合法性（仅使用日本许可的成分）`},
+      "日本の役割（古くから麻と関わってきた日本）":{en:`Japan's role — a country connected with hemp since ancient times`,ko:`일본의 역할(예로부터 대마와 함께해 온 일본)`,zh:`日本的作用（自古以来与麻密切相关的日本）`},
+      "詳細はこちら":{en:`Learn more`,ko:`자세히 보기`,zh:`查看详情`}
       });
     </script>
     <script>
