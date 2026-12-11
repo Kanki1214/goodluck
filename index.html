@@ -622,13 +622,20 @@
         .ehon-cover{padding:10px 10px 13px 13px}
       }
       .ehon-page{
-        position:relative;display:none;
+        position:relative;display:none;overflow:hidden;
         background:linear-gradient(90deg,#f3ead2 0,#fffdf4 4.5%,#fffdf4 96%,#efe4c8 100%);
         border:1px solid #e2d5b4;border-radius:6px 16px 16px 6px;
         box-shadow:0 16px 38px rgba(120,100,50,.22),inset 12px 0 24px -14px rgba(120,100,50,.4);
         padding:20px 20px 26px;
       }
       .ehon-page.active{display:block;height:100%}
+      @media (max-width:720px){
+        .ehon-page{padding:14px 14px 16px}
+        .eh-text{padding:16px 15px;margin-top:12px;border-radius:16px}
+        .ehon-page .eh-img{border-radius:16px}
+        .eh-cover-title{padding:16px 6px 2px}
+        .eh-end img.qr{width:96px;height:96px}
+      }
       .ehon-page.eh-measure{position:absolute;left:0;top:0;width:100%;height:auto;display:block;visibility:hidden;pointer-events:none}
       .eh-sheet{position:absolute;inset:0;z-index:6;transform-origin:left center;transform-style:preserve-3d;pointer-events:none;will-change:transform}
       .eh-sheet .eh-face{
@@ -1961,27 +1968,172 @@
           ehEdgePrev.disabled=(ehCur===0);
           ehEdgeNext.disabled=(ehCur===ehPages.length-1);
         }
-        /* size the book to its tallest page, so every page (illustration,
-           heading and full text) is always completely inside the frame —
-           no fixed height, no inner scrolling, nothing clipped */
+        /* Fit the WHOLE book inside one phone viewport, with no page clipped.
+           The book height is capped from the viewport height (not from the
+           tallest page). Any page taller than the cap is shrunk per-page:
+           first its illustration becomes a shorter band, then (only if
+           needed) its text steps down — never below 13px — until the full
+           text fits inside the capped frame. */
         var ehObs=null, ehFitTimer=null;
-        function ehMeasure(idx){
+        function ehCapHeight(){
+          var vw=window.innerWidth||390, vh=window.innerHeight||740;
+          var cap;
+          if(vw<=720){
+            /* reserve sticky header (72) + nav/hint (~72) + cover padding (~24) */
+            cap=vh-168;
+            if(cap<400) cap=Math.max(360,vh-118);
+            if(cap>700) cap=700;
+          }else{
+            cap=Math.min(780,vh-150);
+            if(cap<480) cap=480;
+          }
+          return Math.floor(cap);
+        }
+        var EH_TEXT_STEPS=[
+          null,
+          {fs:15,  lh:1.78,pad:15,big:20,h3:19,pm:.65},
+          {fs:14.5,lh:1.68,pad:14,big:19,h3:18,pm:.6},
+          {fs:14,  lh:1.62,pad:13,big:18,h3:17,pm:.55},
+          {fs:13.5,lh:1.57,pad:12,big:17,h3:16.5,pm:.5},
+          {fs:13,  lh:1.52,pad:11,big:16,h3:16,pm:.45}
+        ];
+        var EH_IMG_SCALES=[1,.78,.6,.46,.36,.28,.21];
+        function ehResetFit(root){
+          root.style.padding="";
+          var w=root.querySelector(".eh-img");
+          if(w){ w.style.height=""; w.style.maxHeight=""; }
+          var im=w?w.querySelector("img"):null;
+          if(im){ im.style.height=""; im.style.width=""; im.style.maxHeight=""; im.style.objectFit=""; im.style.objectPosition=""; }
+          var btns=root.querySelectorAll(".eh-end .btn");
+          for(var b=0;b<btns.length;b++){ btns[b].style.minHeight=""; btns[b].style.padding=""; }
+          var t=root.querySelector(".eh-text");
+          if(t){ t.style.fontSize=""; t.style.lineHeight=""; t.style.padding=""; t.style.marginTop=""; }
+          var ps=root.querySelectorAll(".eh-text p");
+          for(var i=0;i<ps.length;i++){ ps[i].style.marginBottom=""; }
+          var bigs=root.querySelectorAll(".eh-big");
+          for(var j=0;j<bigs.length;j++){ bigs[j].style.fontSize=""; bigs[j].style.lineHeight=""; }
+          var h3s=root.querySelectorAll(".eh-text h3");
+          for(var k=0;k<h3s.length;k++){ h3s[k].style.fontSize=""; h3s[k].style.marginBottom=""; }
+          var h2=root.querySelector(".eh-cover-title h2");
+          if(h2){ h2.style.fontSize=""; }
+          var ct=root.querySelector(".eh-cover-title");
+          if(ct){ ct.style.padding=""; }
+          var qr=root.querySelector("img.qr");
+          if(qr){ qr.style.width=""; qr.style.height=""; }
+          var trio=root.querySelectorAll(".eh-trio span");
+          for(var m=0;m<trio.length;m++){ trio[m].style.fontSize=""; trio[m].style.padding=""; }
+          var ow=root.querySelector(".eh-owari");
+          if(ow){ ow.style.fontSize=""; ow.style.marginBottom=""; }
+        }
+        function ehApplyFit(root,baseImgH,imgScale,tIdx){
+          ehResetFit(root);
+          var w=root.querySelector(".eh-img");
+          if(w&&baseImgH>0&&imgScale<0.999){
+            var nh=Math.max(44,Math.round(baseImgH*imgScale));
+            w.style.height=nh+"px";
+            var im=w.querySelector("img");
+            if(im){
+              if(w.classList.contains("portrait")){
+                im.style.height="100%"; im.style.width="auto"; im.style.objectFit="contain";
+              }else{
+                im.style.height="100%"; im.style.width="100%"; im.style.objectFit="cover";
+                im.style.objectPosition="center 30%";
+              }
+            }
+          }
+          var st=EH_TEXT_STEPS[tIdx];
+          if(st){
+            var t=root.querySelector(".eh-text");
+            if(t){ t.style.fontSize=st.fs+"px"; t.style.lineHeight=String(st.lh); t.style.padding=st.pad+"px"; t.style.marginTop="10px"; }
+            var ps=root.querySelectorAll(".eh-text p");
+            for(var i=0;i<ps.length;i++){ ps[i].style.marginBottom=st.pm+"em"; }
+            var bigs=root.querySelectorAll(".eh-big");
+            for(var j=0;j<bigs.length;j++){ bigs[j].style.fontSize=st.big+"px"; bigs[j].style.lineHeight="1.6"; }
+            var h3s=root.querySelectorAll(".eh-text h3");
+            for(var k=0;k<h3s.length;k++){ h3s[k].style.fontSize=st.h3+"px"; h3s[k].style.marginBottom="8px"; }
+            if(tIdx>=1){
+              var qr=root.querySelector("img.qr");
+              if(qr){ var qs=tIdx>=4?78:(tIdx>=2?84:92); qr.style.width=qs+"px"; qr.style.height=qs+"px"; }
+            }
+            if(tIdx>=2){
+              var trio=root.querySelectorAll(".eh-trio span");
+              for(var m=0;m<trio.length;m++){ trio[m].style.fontSize="13px"; trio[m].style.padding="6px 12px"; }
+              var ow=root.querySelector(".eh-owari");
+              if(ow){ ow.style.fontSize="21px"; ow.style.marginBottom="8px"; }
+              var h2=root.querySelector(".eh-cover-title h2");
+              if(h2){ h2.style.fontSize=(tIdx>=4?23:26)+"px"; }
+              root.style.padding="12px 12px 14px";
+            }
+          }
+          /* back-cover buttons are tall: tighten them only when shrinking */
+          if(tIdx>=2){
+            var acts=root.querySelectorAll(".eh-end .btn");
+            for(var n=0;n<acts.length;n++){ acts[n].style.minHeight="46px"; acts[n].style.padding="8px 18px"; }
+          }else{
+            var acts2=root.querySelectorAll(".eh-end .btn");
+            for(var q=0;q<acts2.length;q++){ acts2[q].style.minHeight=""; acts2[q].style.padding=""; }
+          }
+        }
+        function ehMeasureClone(idx,imgScale,tIdx,baseImgH){
           var c=ehPages[idx].cloneNode(true);
           c.classList.remove("active");
           c.classList.add("eh-measure");
+          ehApplyFit(c,baseImgH,imgScale,tIdx);
           ehBook.appendChild(c);
           var h=c.offsetHeight;
           ehBook.removeChild(c);
           return h;
         }
+        function ehBaseImgH(idx){
+          var c=ehPages[idx].cloneNode(true);
+          c.classList.remove("active");
+          c.classList.add("eh-measure");
+          ehResetFit(c);
+          ehBook.appendChild(c);
+          var w=c.querySelector(".eh-img");
+          var h=w?w.offsetHeight:0;
+          ehBook.removeChild(c);
+          return h;
+        }
         function ehFit(){
           if(ehObs) ehObs.disconnect();
-          var max=0;
+          var cap=ehCapHeight();
+          var maxFit=0;
           for(var k=0;k<ehPages.length;k++){
-            var h=ehMeasure(k);
-            if(h>max) max=h;
+            var baseH=ehBaseImgH(k);
+            var natural=ehMeasureClone(k,1,0,baseH);
+            var chosen={s:1,t:0,h:natural};
+            if(natural>cap){
+              var found=false;
+              /* portrait illustrations keep a minimum size on the first pass,
+                 so a face never collapses to a thumbnail unless unavoidable */
+              var wrap0=ehPages[k].querySelector(".eh-img");
+              var isPortrait=wrap0&&wrap0.classList.contains("portrait");
+              var passes=isPortrait?[0.42,0]:[0];
+              for(var p=0;p<passes.length&&!found;p++){
+                for(var t=0;t<EH_TEXT_STEPS.length&&!found;t++){
+                  for(var s=0;s<EH_IMG_SCALES.length;s++){
+                    if(EH_IMG_SCALES[s]<passes[p]) continue;
+                    if(t===0&&s===0) continue;
+                    var hh=ehMeasureClone(k,EH_IMG_SCALES[s],t,baseH);
+                    if(hh<=cap){ chosen={s:EH_IMG_SCALES[s],t:t,h:hh}; found=true; break; }
+                  }
+                }
+              }
+              if(!found){
+                /* most aggressive setting, even if still a touch tall */
+                chosen={s:EH_IMG_SCALES[EH_IMG_SCALES.length-1],t:EH_TEXT_STEPS.length-1,
+                        h:ehMeasureClone(k,EH_IMG_SCALES[EH_IMG_SCALES.length-1],EH_TEXT_STEPS.length-1,baseH)};
+              }
+            }
+            ehApplyFit(ehPages[k],baseH,chosen.s,chosen.t);
+            if(chosen.h>maxFit) maxFit=chosen.h;
           }
-          if(max>0) ehBook.style.height=max+"px";
+          var bookH=Math.min(cap,Math.max(maxFit,280));
+          /* if the most aggressive page still overflows the cap, keep the cap
+             (its text was shrunk to the 13px floor) rather than growing the book */
+          ehBook.style.height=bookH+"px";
+          ehBook.style.maxHeight=cap+"px";
           if(ehObs) ehObs.observe(ehBook,{childList:true,subtree:true,characterData:true});
         }
         function ehFitSoon(){
