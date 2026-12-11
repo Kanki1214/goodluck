@@ -1,0 +1,2211 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="岡山市中区の防音レンタルスペースGOODLUCK。80㎡・約50畳の完全プライベートルーム。基本料金1,000円/1時間（10人まで）、営業時間7:00〜23:00、無料駐車場5台完備。楽器演奏・ダンス・卓球・会議・パーティーなど多用途に。" />
+    <link rel="icon" href="data:," />
+    <title>レンタルスペース GOODLUCK｜岡山市中区の防音レンタルスペース</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Noto+Sans+KR:wght@400;700;900&family=Noto+Serif+KR:wght@600;700&family=Noto+Sans+SC:wght@400;700;900&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/hatch-maps.css" />
+    <style>
+      :root{
+        --bg:#f6f1e3;
+        --bg-soft:#efe7d3;
+        --surface:#fffdf6;
+        --ink:#262a38;
+        --ink-soft:#5c6070;
+        --navy:#1b2a4a;
+        --navy-deep:#121e38;
+        --navy-ink:#f3ecd7;
+        --navy-ink-soft:#c9c2ab;
+        --gold:#a37f22;
+        --gold-bright:#c9a227;
+        --gold-pale:#e9d9a8;
+        --gold-grad:linear-gradient(180deg,#d9b64a,#b28c26);
+        --line:#ddd2b8;
+        --line-soft:#e7ddc4;
+        --price-bg:#f3ecd9;
+        --line-green:#06c755;
+        --line-green-dark:#05a847;
+        --shadow:0 10px 30px rgba(27,42,74,.10);
+        --shadow-lg:0 18px 44px rgba(18,30,56,.16);
+        --radius:10px;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#0f1420;
+          --bg-soft:#151c2e;
+          --surface:#1a2236;
+          --ink:#ece4cf;
+          --ink-soft:#b3ab97;
+          --navy:#1b2a4a;
+          --navy-deep:#0a101d;
+          --line:#33405c;
+          --line-soft:#28324a;
+          --price-bg:#232c44;
+          --shadow:0 10px 30px rgba(0,0,0,.45);
+          --shadow-lg:0 18px 44px rgba(0,0,0,.5);
+        }
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      body{
+        margin:0;background:var(--bg);color:var(--ink);
+        font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+        font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased;
+      }
+      img{max-width:100%;display:block}
+      a{color:var(--gold)}
+      h1,h2,h3{margin:0;line-height:1.5;color:var(--ink)}
+      .mincho{font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif}
+      section{scroll-margin-top:86px}
+      .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+      ::selection{background:var(--gold-pale);color:#1d2440}
+
+      /* ---------- logo ---------- */
+      .logo{display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;text-decoration:none}
+      .logo .mark{
+        width:42px;height:42px;flex:none;border-radius:9px;background:var(--navy-deep);
+        display:flex;align-items:center;justify-content:center;
+        box-shadow:inset 0 0 0 1px rgba(201,162,39,.55);
+      }
+      .logo .mark svg{width:26px;height:30px}
+      .logo-img{width:216px;max-width:100%;height:auto;display:block}
+      .logo{min-width:0}
+      .nw{white-space:nowrap}
+      .price-lines{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px;row-gap:2px}
+      .logo .word{line-height:1.15}
+      .logo .word .en{
+        font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:20px;letter-spacing:.14em;color:var(--ink);
+      }
+      .logo .word .en b{color:var(--gold);font-weight:800}
+      .logo .word .jp{display:block;font-size:10.5px;font-weight:700;letter-spacing:.34em;color:var(--ink-soft)}
+      .logo.on-dark .word .en{color:#f3ecd7}
+      .logo.on-dark .word .jp{color:var(--navy-ink-soft)}
+
+      /* ---------- header ---------- */
+      header.site{
+        position:sticky;top:0;z-index:60;
+        background:color-mix(in srgb, var(--bg) 92%, transparent);
+        backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+      }
+      .header-in{display:flex;align-items:center;gap:18px;height:72px}
+      nav.main{display:flex;gap:2px;margin-left:auto}
+      nav.main a{
+        color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;
+        padding:10px 11px;min-height:44px;display:inline-flex;align-items:center;letter-spacing:.04em;
+      }
+      nav.main a:hover{color:var(--gold)}
+      .header-cta{margin-left:8px}
+      .menu-btn{
+        display:none;margin-left:auto;width:46px;height:46px;border:1px solid var(--line);
+        background:var(--surface);border-radius:10px;cursor:pointer;align-items:center;justify-content:center;color:var(--ink);
+      }
+      .menu-btn svg{width:24px;height:24px}
+      .mobile-nav{display:none;border-top:1px solid var(--line);background:var(--bg);padding:8px 20px 16px}
+      .mobile-nav.open{display:block}
+      .mobile-nav a{
+        display:flex;align-items:center;min-height:48px;color:var(--ink);text-decoration:none;
+        font-weight:700;border-bottom:1px solid var(--line-soft);
+      }
+      .mobile-nav a:last-child{border-bottom:none}
+
+      /* ---------- buttons ---------- */
+      .btn{
+        display:inline-flex;align-items:center;justify-content:center;gap:9px;
+        min-height:54px;padding:12px 28px;border-radius:999px;border:1px solid transparent;
+        font-family:inherit;font-size:15.5px;font-weight:900;letter-spacing:.05em;
+        text-decoration:none;cursor:pointer;transition:filter .15s ease,background .15s ease,transform .15s ease;
+      }
+      .btn:active{transform:scale(.98)}
+      .btn svg{width:20px;height:20px;flex:none}
+      .btn-gold{background:var(--gold-grad);color:#1d2440;box-shadow:0 8px 22px rgba(163,127,34,.35)}
+      .btn-gold:hover{filter:brightness(1.06)}
+      .btn-line{background:var(--line-green);color:#fff;box-shadow:0 8px 22px rgba(6,199,85,.28)}
+      .btn-line:hover{background:var(--line-green-dark)}
+      .btn-navy{background:var(--navy);color:#f3ecd7}
+      .btn-navy:hover{background:var(--navy-deep)}
+      .btn-ghost{background:transparent;color:var(--ink);border-color:var(--gold)}
+      .btn-ghost:hover{background:rgba(201,162,39,.12)}
+      .btn-ghost-light{background:rgba(255,255,255,.05);color:#f3ecd7;border-color:rgba(233,217,168,.75)}
+      .btn-ghost-light:hover{background:rgba(233,217,168,.16)}
+      .btn-sm{min-height:46px;padding:8px 20px;font-size:14px}
+
+      /* ---------- hero ---------- */
+      .hero{position:relative;color:#f3ecd7;overflow:hidden;background:var(--navy-deep)}
+      .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+      .hero::after{
+        content:"";position:absolute;inset:0;
+        background:linear-gradient(100deg,rgba(13,20,38,.88) 0%,rgba(18,30,56,.68) 48%,rgba(18,30,56,.22) 80%),
+                   linear-gradient(to top,rgba(10,16,29,.6),transparent 46%);
+      }
+      .hero-in{position:relative;z-index:2;padding:92px 0 100px;max-width:700px}
+      .hero .place{
+        display:inline-flex;align-items:center;gap:9px;
+        border:1px solid rgba(233,217,168,.55);border-radius:999px;padding:7px 18px;
+        font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--gold-pale);
+        background:rgba(10,16,29,.35);
+      }
+      .hero .place svg{width:15px;height:15px;color:var(--gold-bright)}
+      .hero a.place{text-decoration:none;cursor:pointer;transition:background .15s ease,border-color .15s ease}
+      .hero a.place:hover,.hero a.place:focus-visible{background:rgba(10,16,29,.6);border-color:var(--gold-bright)}
+      .hero a.place:active{transform:scale(.98)}
+      .hero .place .place-hint{
+        display:inline-flex;align-items:center;gap:3px;white-space:nowrap;
+        font-size:11.5px;letter-spacing:.06em;color:var(--gold-bright);
+        text-decoration:underline;text-underline-offset:3px;
+      }
+      .hero .place .place-hint svg{width:12px;height:12px;color:var(--gold-bright)}
+      .hero h1{
+        color:#f7f1de;font-family:"Shippori Mincho B1",serif;font-weight:700;
+        font-size:clamp(32px,6.2vw,54px);line-height:1.45;letter-spacing:.05em;
+        margin:26px 0 4px;text-shadow:0 2px 22px rgba(0,0,0,.45);
+      }
+      .hero h1 .hl{color:var(--gold-bright)}
+      .hero .rule{width:64px;height:1px;background:linear-gradient(90deg,var(--gold-bright),transparent);margin:20px 0}
+      .hero .sub{font-size:clamp(14.5px,2.5vw,16.5px);margin:0;max-width:36em;color:#e6dfc9}
+      .hero .specs{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+      .hero .chip{
+        background:rgba(255,253,246,.97);color:#262a38;border-radius:8px;
+        padding:10px 17px;font-weight:700;font-size:14px;display:flex;align-items:center;gap:9px;
+      }
+      .hero .chip svg{width:18px;height:18px;color:var(--gold);flex:none}
+      .hero .chip strong{font-family:"Shippori Mincho B1",serif;font-size:21px;font-weight:800;color:var(--navy)}
+      .hero .chip strong small{font-size:12.5px;font-weight:700}
+      .hero .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+      .hero .cta-row .btn{min-width:228px}
+
+      /* ---------- notice ---------- */
+      .notice{background:var(--navy-deep);color:var(--navy-ink);border-bottom:2px solid var(--gold)}
+      .notice-in{display:flex;gap:16px;align-items:flex-start;padding:20px 0}
+      .notice .tag{
+        flex:none;background:var(--gold-grad);color:#1d2440;font-weight:900;font-size:12.5px;
+        border-radius:6px;padding:5px 14px;margin-top:4px;letter-spacing:.16em;
+      }
+      .notice p{margin:0;font-size:14.5px;color:var(--navy-ink-soft)}
+      .notice p strong{color:#f3ecd7}
+
+      /* ---------- sections ---------- */
+      .sec{padding:84px 0}
+      .sec.soft{background:var(--bg-soft)}
+      .sec.navy{background:var(--navy);color:var(--navy-ink)}
+      .sec.navy h2,.sec.navy h3{color:#f3ecd7}
+      .sec-head{text-align:center;max-width:760px;margin:0 auto 44px}
+      .sec-head .en{
+        font-family:"Shippori Mincho B1",serif;font-weight:700;color:var(--gold);
+        letter-spacing:.5em;font-size:12.5px;text-transform:uppercase;text-indent:.5em;
+      }
+      .sec-head h2{
+        font-family:"Shippori Mincho B1",serif;font-weight:700;letter-spacing:.06em;
+        font-size:clamp(25px,4.4vw,35px);margin:10px 0 0;
+      }
+      .sec-head .orn{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:16px}
+      .sec-head .orn::before,.sec-head .orn::after{
+        content:"";height:1px;width:56px;
+        background:linear-gradient(90deg,transparent,var(--gold-bright));
+      }
+      .sec-head .orn::after{background:linear-gradient(90deg,var(--gold-bright),transparent)}
+      .sec-head .orn svg{width:17px;height:20px}
+      .sec-head p{margin:16px 0 0;color:var(--ink-soft);font-size:15px}
+      .sec.navy .sec-head p{color:var(--navy-ink-soft)}
+
+      /* about */
+      .about-lead{display:grid;grid-template-columns:1.02fr .98fr;gap:40px;align-items:center}
+      .about-lead .txt .big{
+        font-family:"Shippori Mincho B1",serif;font-size:clamp(20px,3.4vw,26px);font-weight:700;
+        color:var(--ink);line-height:1.8;letter-spacing:.04em;margin:0 0 18px;
+      }
+      .about-lead .txt .big .hl{color:var(--gold)}
+      .about-lead .txt p{margin:0 0 14px;color:var(--ink-soft);font-size:15.5px}
+      .about-lead .txt p:last-child{margin-bottom:0}
+      .about-lead figure{margin:0;position:relative}
+      .about-lead figure::before{
+        content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--gold-bright);
+        border-radius:var(--radius);opacity:.55;pointer-events:none;
+      }
+      .about-lead img{border-radius:var(--radius);box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%;position:relative}
+
+      /* features */
+      .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:52px}
+      .feat{
+        background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+        padding:28px 24px;box-shadow:var(--shadow);position:relative;overflow:hidden;
+      }
+      .feat::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold-grad);opacity:0;transition:opacity .2s ease}
+      .feat:hover::before{opacity:1}
+      .feat .ic{
+        width:52px;height:52px;border-radius:50%;background:var(--price-bg);
+        border:1px solid var(--line);display:flex;align-items:center;justify-content:center;margin-bottom:15px;
+      }
+      .feat .ic svg{width:26px;height:26px;color:var(--gold)}
+      .feat h3{font-size:17.5px;font-weight:900;margin-bottom:7px;letter-spacing:.03em}
+      .feat p{margin:0;font-size:14.5px;color:var(--ink-soft)}
+
+      /* facility */
+      .spec-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:28px}
+      .spec{
+        border:1px solid rgba(233,217,168,.4);border-radius:var(--radius);padding:24px 14px;text-align:center;
+        background:rgba(255,255,255,.03);
+      }
+      .spec .num{font-family:"Shippori Mincho B1",serif;font-size:31px;font-weight:800;color:var(--gold-bright);line-height:1.25}
+      .spec .num em{font-style:normal;font-size:15px;color:var(--gold-pale)}
+      .spec .lbl{font-size:12.5px;color:var(--navy-ink-soft);margin-top:5px}
+      .equip{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);color:var(--ink)}
+      .equip h3{font-size:18px;font-weight:900;margin-bottom:18px;color:var(--ink)}
+      .equip h3 .gold{color:var(--gold)}
+      .equip ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:11px 28px}
+      .equip li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+      .equip li svg{width:18px;height:18px;flex:none;color:var(--gold);margin-top:6px}
+      .equip .note{margin:18px 0 0;font-size:13px;color:var(--ink-soft)}
+      .facility-photo{margin:28px 0 0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
+      .facility-photo img{width:100%;aspect-ratio:21/9;object-fit:cover}
+
+      /* pricing */
+      .price-hero{
+        background:linear-gradient(120deg,var(--navy) 0%,var(--navy-deep) 100%);color:#f3ecd7;
+        border:1px solid rgba(201,162,39,.5);border-radius:var(--radius);padding:34px 36px;
+        display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center;box-shadow:var(--shadow-lg);margin-bottom:24px;
+      }
+      .price-hero .lbl{font-size:12.5px;letter-spacing:.3em;color:var(--gold-pale);font-weight:700}
+      .price-hero .amt{font-family:"Shippori Mincho B1",serif;font-size:clamp(34px,5.4vw,50px);font-weight:800;line-height:1.15;color:#fff}
+      .price-hero .amt .yen{color:var(--gold-bright)}
+      .price-hero .amt small{font-size:17px;font-weight:700;color:var(--gold-pale)}
+      .price-hero p{margin:5px 0 0;color:var(--navy-ink-soft);font-size:14px}
+      .price-hero .ph-right{margin-left:auto;text-align:right;font-size:14px;color:var(--navy-ink-soft)}
+      .price-hero .ph-right strong{display:block;color:#f3ecd7;font-size:18px;font-family:"Shippori Mincho B1",serif;letter-spacing:.06em}
+      .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow)}
+      table.price{border-collapse:collapse;width:100%;min-width:520px}
+      table.price th,table.price td{padding:15px 20px;text-align:left;font-size:15px}
+      table.price thead th{background:var(--navy);color:var(--gold-pale);font-weight:700;letter-spacing:.08em;font-size:13.5px}
+      table.price thead th:last-child{text-align:right}
+      table.price tbody tr+tr td,table.price tbody tr+tr th{border-top:1px solid var(--line-soft)}
+      table.price td.amt{text-align:right;font-weight:900;color:var(--ink);white-space:nowrap;font-family:"Shippori Mincho B1",serif;font-size:16.5px;letter-spacing:.03em}
+      table.price th.row{font-weight:700;color:var(--ink);white-space:nowrap}
+      table.price tbody tr.hl-row{background:var(--price-bg)}
+      .price-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+      .price-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+      .price-card h3{font-size:16.5px;font-weight:900;margin-bottom:10px}
+      .price-card h3::before{content:"";display:inline-block;width:22px;height:1px;background:var(--gold-bright);vertical-align:middle;margin-right:10px}
+      .price-card p{margin:0 0 8px;font-size:14.5px;color:var(--ink-soft)}
+      .price-card .big{font-family:"Shippori Mincho B1",serif;font-size:25px;font-weight:800;color:var(--ink)}
+      .price-card .big small{font-size:13.5px;font-weight:700}
+      .fineprint{font-size:13.5px;color:var(--ink-soft);margin-top:16px}
+      .fineprint li{margin-bottom:4px}
+
+      /* simulator */
+      .sim{
+        scroll-margin-top:100px;
+        margin-top:26px;background:linear-gradient(150deg,var(--navy) 0%,var(--navy-deep) 100%);color:#e9e2cd;
+        border:1px solid rgba(201,162,39,.5);border-radius:var(--radius);padding:34px 36px;box-shadow:var(--shadow-lg);
+      }
+      .sim h3{color:#f3ecd7;font-family:"Shippori Mincho B1",serif;font-size:21px;font-weight:700;letter-spacing:.06em}
+      .sim p.lead{color:var(--navy-ink-soft);font-size:14px;margin:6px 0 24px}
+      .sim-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px 36px}
+      .sim label.flabel,.sim span.flabel{display:block;font-size:13px;font-weight:700;color:var(--gold-pale);letter-spacing:.08em;margin-bottom:9px}
+      .seg{display:flex;background:rgba(255,255,255,.07);border:1px solid rgba(233,217,168,.3);border-radius:999px;padding:4px;gap:4px}
+      .seg button{
+        flex:1;border:none;background:transparent;color:var(--navy-ink-soft);font-family:inherit;font-weight:700;
+        font-size:14px;min-height:44px;border-radius:999px;cursor:pointer;padding:8px 6px;
+      }
+      .seg button.on{background:var(--gold-grad);color:#1d2440}
+      .sim input[type=number]{
+        width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(233,217,168,.3);color:#fff;border-radius:8px;
+        font-family:inherit;font-size:17px;font-weight:700;padding:12px 14px;min-height:50px;
+      }
+      .sim input[type=date],.sim input[type=time]{
+        width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(233,217,168,.3);color:#fff;border-radius:8px;
+        font-family:inherit;font-size:16px;font-weight:700;padding:12px;min-height:50px;color-scheme:dark;
+      }
+      .dt-fields{display:flex;gap:10px}
+      .dt-fields input[type=date]{flex:1 1 auto;min-width:0}
+      .dt-fields input[type=time]{flex:0 0 116px}
+      .sim-result .row.period-row{border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:6px}
+      .sim-result .row.period-row span:first-child{font-weight:700;color:var(--ink)}
+      .sim input[type=range]{width:100%;accent-color:var(--gold-bright);height:36px}
+      .sim .hours-val{font-family:"Shippori Mincho B1",serif;font-size:19px;font-weight:800;color:#fff}
+      .sim-result{margin-top:26px;background:var(--surface);color:var(--ink);border-radius:8px;padding:22px 24px}
+      .sim-result .row{display:flex;justify-content:space-between;gap:8px 14px;font-size:14.5px;padding:5px 0;color:var(--ink-soft);flex-wrap:wrap}
+      .sim-result .row span:first-child{min-width:0}
+      .sim-result .row span:last-child{font-weight:700;color:var(--ink);white-space:nowrap}
+      .sim-result .total{display:flex;justify-content:space-between;align-items:baseline;gap:14px;border-top:1px solid var(--line);margin-top:12px;padding-top:14px}
+      .sim-result .total .t-lbl{font-weight:900;font-size:16px;color:var(--ink)}
+      .sim-result .total .t-amt{font-family:"Shippori Mincho B1",serif;font-size:33px;font-weight:800;color:var(--navy)}
+      @media (prefers-color-scheme: dark){ .sim-result .total .t-amt{color:var(--gold-bright)} }
+      .sim-result .total .t-amt small{font-size:14px}
+      .sim .warn{color:#ffb4b4;font-size:14px;font-weight:700;margin-top:14px;display:none}
+      .sim .sim-note{font-size:12.5px;color:#9aa08e;margin-top:14px}
+
+      /* flow & uses */
+      .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:42px}
+      .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 20px;box-shadow:var(--shadow)}
+      .step .no{
+        font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:12.5px;color:var(--gold);
+        letter-spacing:.22em;display:block;margin-bottom:12px;
+      }
+      .step .no::after{content:"";display:block;width:30px;height:1px;background:var(--gold-bright);margin-top:9px}
+      .step h3{font-size:16px;font-weight:900;margin-bottom:7px}
+      .step p{margin:0;font-size:13.5px;color:var(--ink-soft)}
+      .uses-title{font-family:"Shippori Mincho B1",serif;font-size:19px;font-weight:700;text-align:center;margin-bottom:18px}
+      .uses{display:flex;flex-wrap:wrap;gap:9px;justify-content:center}
+      .uses span{
+        background:var(--surface);border:1px solid var(--line);color:var(--ink);font-weight:700;font-size:13.5px;
+        border-radius:999px;padding:7px 16px;
+      }
+
+      /* gallery */
+      .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+      .gal figure{margin:0;border-radius:8px;overflow:hidden;position:relative;cursor:pointer;background:var(--bg-soft);border:1px solid var(--line-soft)}
+      .gal img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .4s ease}
+      .gal figure:hover img{transform:scale(1.05)}
+      .gal figcaption{
+        position:absolute;left:0;right:0;bottom:0;padding:24px 12px 9px;color:#fff;font-size:12.5px;font-weight:700;
+        background:linear-gradient(to top,rgba(10,16,29,.75),transparent);letter-spacing:.03em;
+      }
+      dialog#lightbox{border:none;border-radius:12px;padding:0;max-width:min(920px,94vw);background:#0d1322}
+      dialog#lightbox::backdrop{background:rgba(8,10,18,.85)}
+      dialog#lightbox img{width:100%;max-height:76vh;object-fit:contain;background:#0d1322}
+      dialog#lightbox .lb-cap{color:#f3ecd7;padding:14px 18px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:12px}
+      dialog#lightbox button{
+        background:var(--gold-grad);border:none;color:#1d2440;font-family:inherit;font-weight:900;
+        border-radius:999px;min-height:44px;padding:8px 22px;cursor:pointer;font-size:14px;
+      }
+
+      /* option / salon */
+      .salon-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:start}
+      .salon-grid p{font-size:15.5px;margin:0 0 14px}
+      .salon-grid img.main{border-radius:var(--radius);box-shadow:var(--shadow-lg);width:100%;aspect-ratio:4/3;object-fit:cover}
+      .mini-title{font-size:16px;font-weight:900;margin:24px 0 12px}
+      .mini-title::before{content:"";display:inline-block;width:22px;height:1px;background:var(--gold-bright);vertical-align:middle;margin-right:10px}
+      .mini-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+      .mini-list li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700}
+      .ex-box{background:var(--price-bg);border:1px solid var(--line);border-radius:8px;padding:16px 18px;font-size:14px;margin-top:16px}
+      .ex-box strong{color:var(--ink)}
+
+      /* services */
+      .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+      .svc{
+        background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:32px;
+        box-shadow:var(--shadow);display:flex;flex-direction:column;position:relative;overflow:hidden;
+      }
+      .svc::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold-grad)}
+      .svc .svc-tag{
+        align-self:flex-start;background:var(--navy-deep);color:var(--gold-pale);font-weight:700;font-size:11.5px;
+        letter-spacing:.24em;border-radius:5px;padding:5px 13px;margin-bottom:16px;
+        font-family:"Shippori Mincho B1",serif;
+      }
+      .svc h3{font-family:"Shippori Mincho B1",serif;font-size:22px;font-weight:700;margin-bottom:12px;letter-spacing:.04em}
+      .svc p{margin:0 0 12px;font-size:15px}
+      .svc ul{margin:0 0 14px;padding-left:1.2em;font-size:14.5px;color:var(--ink-soft)}
+      .svc table.mini{border-collapse:collapse;width:100%;margin:8px 0 16px;font-size:14px}
+      .svc table.mini td{padding:9px 4px;border-bottom:1px dashed var(--line)}
+      .svc table.mini td:last-child{text-align:right;font-weight:900;color:var(--ink);white-space:nowrap;font-family:"Shippori Mincho B1",serif}
+      .svc .note-s{font-size:13px;color:var(--ink-soft)}
+      .svc .spacer{flex:1}
+      .svc .btn{align-self:flex-start}
+      .svc .btn-row{display:flex;flex-wrap:wrap;gap:10px}
+
+      /* rules */
+      .rules details{background:var(--surface);border:1px solid var(--line);border-radius:8px;margin-bottom:10px;overflow:hidden}
+      .rules summary{
+        cursor:pointer;font-weight:900;color:var(--ink);font-size:15.5px;padding:18px 22px;min-height:56px;
+        display:flex;align-items:center;gap:10px;list-style:none;
+      }
+      .rules summary::-webkit-details-marker{display:none}
+      .rules summary::before{content:"";width:8px;height:8px;flex:none;background:var(--gold-bright);transform:rotate(45deg)}
+      .rules summary::after{content:"＋";margin-left:auto;color:var(--gold);font-weight:900;font-size:18px}
+      .rules details[open ] summary::after{content:"－"}
+      .rules details[open ]{border-color:var(--gold-bright)}
+      .rules .d-body{padding:2px 22px 20px;font-size:14.5px;color:var(--ink-soft)}
+      .rules .d-body p{margin:0 0 10px}
+      .rules .d-body ul{margin:0 0 10px;padding-left:1.25em}
+      .rules .d-body li{margin-bottom:5px}
+      .rules .d-body strong{color:var(--ink)}
+      table.cancel{border-collapse:collapse;width:100%;margin:8px 0 12px}
+      table.cancel th,table.cancel td{border:1px solid var(--line);padding:10px 12px;font-size:14px;text-align:left}
+      table.cancel th{background:var(--price-bg);color:var(--ink);font-weight:700}
+      table.cancel td.amt{font-weight:900;color:var(--ink)}
+
+      /* access */
+      .access-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:26px;align-items:stretch}
+      .access-info{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+      .access-info dl{margin:0}
+      .access-info dt{font-size:12px;font-weight:900;color:var(--gold);letter-spacing:.18em;margin-top:18px}
+      .access-info dt:first-child{margin-top:0}
+      .access-info dd{margin:4px 0 0;font-size:16px;color:var(--ink);font-weight:500}
+      .access-info dd .tel{font-family:"Shippori Mincho B1",serif;font-size:22px;font-weight:800;color:var(--ink);text-decoration:none;letter-spacing:.04em}
+      .map-box{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--bg-soft);min-height:340px;position:relative}
+      #map{width:100%;height:100%;min-height:340px;position:absolute;inset:0}
+      .map-fallback{display:none}
+      .map-fallback img{width:100%;height:100%;object-fit:cover;min-height:340px}
+      .map-credit{font-size:12px;color:var(--ink-soft);margin-top:8px}
+      .map-credit a{color:var(--ink-soft)}
+      .ext-photo{margin:28px 0 0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);position:relative}
+      .ext-photo img{width:100%;aspect-ratio:21/9;object-fit:cover}
+      .ext-photo figcaption{
+        position:absolute;left:0;right:0;bottom:0;color:#fff;font-weight:700;font-size:14px;margin:0;
+        padding:32px 18px 13px;background:linear-gradient(to top,rgba(10,16,29,.72),transparent);
+      }
+
+      /* contact */
+      .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+      .contact-card{
+        background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;
+        box-shadow:var(--shadow);display:flex;flex-direction:column;gap:7px;
+      }
+      .contact-card .c-lbl{font-size:12px;font-weight:900;color:var(--gold);letter-spacing:.16em}
+      .contact-card .c-val{font-size:19px;font-weight:900;color:var(--ink);word-break:break-all}
+      .contact-card .c-val a{color:var(--ink);text-decoration:none}
+      .contact-card p{margin:0;font-size:13.5px;color:var(--ink-soft)}
+      .contact-card .btn{margin-top:auto}
+      .contact-card img.qr{width:118px;height:118px;border-radius:8px;border:1px solid var(--line);background:#fff}
+
+      /* footer */
+      footer.site{background:var(--navy-deep);color:var(--navy-ink-soft);padding:56px 0 40px}
+      footer.site .f-top{display:flex;flex-wrap:wrap;gap:26px;align-items:flex-start;justify-content:space-between}
+      footer.site nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+      footer.site nav a{color:var(--navy-ink-soft);text-decoration:none;font-size:13.5px;font-weight:700;padding:8px 2px;min-height:40px;display:inline-flex;align-items:center}
+      footer.site nav a:hover{color:var(--gold-bright)}
+      footer.site .f-info{font-size:13.5px;margin-top:24px;line-height:2}
+      footer.site .copy{margin-top:28px;padding-top:20px;border-top:1px solid rgba(233,217,168,.18);font-size:12.5px;color:#8b8fa3;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between}
+
+      /* fixed mobile CTA */
+      .fixed-cta{
+        position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;gap:10px;
+        padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+        background:color-mix(in srgb, var(--bg) 95%, transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);
+      }
+      .fixed-cta .btn{flex:1;min-height:52px;padding:10px 8px;font-size:15px}
+
+      /* ---------- ehon entry banner ---------- */
+      .ehon-entry{padding:52px 0 0}
+      .ehon-banner{
+        display:flex;align-items:center;gap:18px;flex-wrap:wrap;
+        background:var(--surface);border:1px solid var(--line);border-radius:18px;
+        padding:20px 24px;box-shadow:var(--shadow);
+      }
+      .ehon-banner .eb-clover{width:40px;height:42px;flex:none}
+      .ehon-banner .eb-txt{flex:1 1 240px;min-width:0}
+      .ehon-banner .eb-title{
+        margin:0;font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;
+        font-weight:800;font-size:19px;line-height:1.5;color:var(--ink);
+      }
+      .ehon-banner .eb-sub{margin:3px 0 0;font-size:13.5px;color:var(--ink-soft)}
+      .ehon-banner .eb-btn{flex:none}
+      @media (max-width:720px){
+        .ehon-entry{padding-top:40px}
+        .ehon-banner{padding:18px}
+        .ehon-banner .eb-btn{width:100%}
+      }
+
+      /* ---------- ehon (picture book) ---------- */
+      .ehon{
+        position:fixed;inset:0;z-index:200;display:none;flex-direction:column;
+        background:linear-gradient(180deg,#fffdf4 0%,#faf3dc 55%,#f3ecd9 100%);
+        color:#262a38;
+      }
+      .ehon.open{display:flex}
+      .ehon-top{
+        flex:none;display:flex;align-items:center;gap:10px;
+        padding:10px 14px;border-bottom:1px solid #ddd2b8;background:rgba(255,253,244,.94);
+      }
+      .ehon-back{
+        display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;
+        border-radius:999px;border:1px solid #ddd2b8;background:#fff;color:#262a38;
+        font-family:inherit;font-weight:900;font-size:14.5px;cursor:pointer;
+      }
+      .ehon-title{
+        font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800;color:#1b2a4a;font-size:15.5px;
+        white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+      }
+      .ehon-count{margin-left:auto;font-weight:900;color:#8a6d1f;font-size:14px;white-space:nowrap}
+      .ehon-stage{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:18px 16px 14px}
+      .ehon-page{display:none;max-width:620px;margin:0 auto}
+      .ehon-page.active{display:block;animation:ehIn .3s ease}
+      .ehon-page.active.back{animation-name:ehInBack}
+      .ehon-page .eh-img{border-radius:22px;overflow:hidden;box-shadow:0 14px 34px rgba(27,42,74,.16);background:#fff}
+      .ehon-page .eh-img img{width:100%;aspect-ratio:3/2;object-fit:cover}
+      .ehon-page .eh-img.portrait{display:flex;justify-content:center;background:transparent;box-shadow:none;overflow:visible}
+      .ehon-page .eh-img.portrait img{
+        width:auto;height:min(50dvh,470px);max-width:100%;aspect-ratio:auto;object-fit:contain;
+        border-radius:22px;box-shadow:0 14px 34px rgba(27,42,74,.16);
+      }
+      .ehon-page .eh-img.portrait.small img{height:min(30dvh,260px)}
+      .eh-text{
+        background:rgba(255,253,246,.95);border:1px solid #e7ddc4;border-radius:20px;
+        padding:clamp(18px,4vw,28px);margin-top:16px;
+        font-size:clamp(16px,2.6vw,18.5px);line-height:2;color:#333a4d;
+      }
+      .eh-text p{margin:0 0 .9em}
+      .eh-text p:last-child{margin-bottom:0}
+      .eh-text .eh-big{font-size:clamp(19px,3.6vw,24px);font-weight:900;color:#1b2a4a;line-height:1.8;text-align:center}
+      .eh-text .eh-center{text-align:center}
+      .eh-text h3{
+        font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800;
+        font-size:clamp(19px,3.4vw,23px);color:#1b2a4a;margin:0 0 12px;line-height:1.55;
+      }
+      .eh-cover-title{text-align:center;padding:24px 10px 4px}
+      .eh-cover-title h2{
+        font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800;
+        font-size:clamp(25px,5.4vw,38px);color:#1b2a4a;line-height:1.5;margin:0;
+      }
+      .eh-cover-title p{margin:10px 0 0;font-size:clamp(14.5px,2.6vw,17px);color:#8a6d1f;font-weight:700;letter-spacing:.04em}
+      .eh-trio{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:16px 0 6px}
+      .eh-trio span{background:#f3ecd9;color:#1b2a4a;font-weight:900;font-size:15px;border-radius:999px;padding:9px 18px;border:1px solid #e9d9a8}
+      .eh-end{text-align:center}
+      .eh-end .eh-owari{
+        font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800;font-size:26px;
+        color:#1b2a4a;letter-spacing:.3em;margin-bottom:14px;
+      }
+      .eh-end img.qr{width:118px;height:118px;border-radius:12px;border:1px solid #b9ecc9;background:#fff;margin:16px auto 4px}
+      .eh-end .eh-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+      .ehon .btn-ghost{color:#262a38;border-color:#a37f22;background:transparent}
+      .ehon .btn-ghost:hover{background:rgba(201,162,39,.12)}
+      .ehon-nav{
+        flex:none;display:flex;align-items:center;gap:12px;
+        padding:12px 16px calc(12px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        border-top:1px solid #ddd2b8;background:rgba(255,253,244,.96);
+      }
+      .ehon-nav button{
+        flex:1;min-height:54px;border-radius:999px;border:2px solid transparent;cursor:pointer;
+        font-family:inherit;font-size:16px;font-weight:900;
+        display:inline-flex;align-items:center;justify-content:center;gap:8px;
+      }
+      .ehon-nav .eh-prev{background:#fff;color:#262a38;border-color:#ddd2b8}
+      .ehon-nav .eh-next{background:#1b2a4a;color:#f3ecd7;box-shadow:0 8px 20px rgba(27,42,74,.3)}
+      .ehon-nav button:disabled{opacity:.35;cursor:default;box-shadow:none}
+      .ehon-nav .eh-dots{font-weight:900;color:#8a6d1f;font-size:14px;white-space:nowrap;min-width:52px;text-align:center}
+      @keyframes ehIn{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+      @keyframes ehInBack{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+      @media (prefers-reduced-motion:reduce){
+        .ehon-page.active{animation:none}
+      }
+
+      /* ---------- language switch ---------- */
+      .lang-switch{display:flex;gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px;flex:none}
+      .lang-switch button{border:none;background:transparent;font-family:inherit;font-weight:700;font-size:12px;color:var(--ink-soft);padding:7px 10px;min-height:36px;border-radius:999px;cursor:pointer;letter-spacing:.02em;white-space:nowrap}
+      .lang-switch button.on{background:var(--gold-grad);color:#1d2440}
+      .lang-switch button:focus-visible{outline:2px solid var(--gold-bright);outline-offset:1px}
+
+      /* ---------- back to top ---------- */
+      .to-top{
+        position:fixed;right:16px;bottom:24px;z-index:80;width:58px;height:58px;border-radius:50%;
+        background:var(--navy-deep);border:1px solid var(--gold-bright);box-shadow:var(--shadow-lg);
+        display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;cursor:pointer;
+        transition:transform .15s ease;
+      }
+      .to-top svg{width:27px;height:auto;display:block}
+      .to-top span{font-size:9px;font-weight:900;letter-spacing:.2em;text-indent:.2em;line-height:1;color:var(--gold-pale);font-family:"Shippori Mincho B1",serif}
+      .to-top:active{transform:scale(.96)}
+
+      /* ---------- multilingual fonts ---------- */
+      html[lang="ko"] body{font-family:"Noto Sans KR","Zen Kaku Gothic New",sans-serif}
+      html[lang="zh-CN"] body{font-family:"Noto Sans SC","Zen Kaku Gothic New",sans-serif}
+      html[lang="ko"] :is(.mincho,.hero h1,.sec-head h2,.sec-head .en,.about-lead .txt .big,.hero .chip strong,.spec .num,.price-hero .amt,.price-hero .ph-right strong,table.price td.amt,.price-card .big,.sim h3,.sim .hours-val,.sim-result .total .t-amt,.uses-title,.svc h3,.svc .svc-tag,.svc table.mini td:last-child,.access-info dd .tel,.logo .word .en,.step .no,.to-top span){font-family:"Noto Serif KR",serif}
+      html[lang="zh-CN"] :is(.mincho,.hero h1,.sec-head h2,.sec-head .en,.about-lead .txt .big,.hero .chip strong,.spec .num,.price-hero .amt,.price-hero .ph-right strong,table.price td.amt,.price-card .big,.sim h3,.sim .hours-val,.sim-result .total .t-amt,.uses-title,.svc h3,.svc .svc-tag,.svc table.mini td:last-child,.access-info dd .tel,.logo .word .en,.step .no,.to-top span){font-family:"Noto Serif SC",serif}
+
+      @media (max-width:720px){
+        .header-in{gap:8px}
+        .logo-img{width:112px}
+        .lang-switch button{padding:5px 7px;font-size:11px;min-height:32px}
+        .to-top{bottom:calc(90px + env(safe-area-inset-bottom))}
+      }
+      @media (prefers-reduced-motion:reduce){ .to-top{transition:none} }
+
+      @media (max-width:960px){
+        .feat-grid{grid-template-columns:1fr 1fr}
+        .spec-row{grid-template-columns:1fr 1fr}
+        .flow{grid-template-columns:1fr 1fr}
+        .gal{grid-template-columns:repeat(3,1fr)}
+        .about-lead{grid-template-columns:1fr}
+        .about-lead figure::before{inset:10px -8px -10px 8px}
+        .salon-grid,.svc-grid,.access-grid,.price-grid{grid-template-columns:1fr}
+        .contact-grid{grid-template-columns:1fr 1fr}
+        .price-hero .ph-right{margin-left:0;text-align:left}
+      }
+      @media (max-width:720px){
+        nav.main,.header-cta{display:none}
+        .menu-btn{display:inline-flex}
+        .sec{padding:60px 0}
+        .hero-in{padding:62px 0 70px}
+        .hero .cta-row{flex-direction:column}
+        .hero .cta-row .btn{width:100%}
+        .feat-grid{grid-template-columns:1fr}
+        .equip{padding:24px 20px}
+        .equip ul{grid-template-columns:1fr}
+        .sim{padding:26px 20px}
+        .sim-grid{grid-template-columns:1fr}
+        .gal{grid-template-columns:repeat(2,1fr)}
+        .contact-grid{grid-template-columns:1fr}
+        .fixed-cta{display:flex}
+        footer.site{padding-bottom:110px}
+        .svc{padding:26px 20px}
+        .price-hero{padding:28px 22px}
+        table.price{min-width:0}
+        table.price th,table.price td{padding:12px 14px}
+        table.price td.amt{white-space:normal;font-size:15px}
+      }
+      @media (prefers-reduced-motion:reduce){
+        html{scroll-behavior:auto}
+        .gal img,.btn,.feat::before{transition:none}
+      }
+    </style>
+  </head>
+  <body>
+    <!-- clover symbol defs -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <path id="clover-leaf" d="M0,-2 C-6,-10 -15,-5 -12,3 C-10,9 -3,9.5 0,5 C3,9.5 10,9 12,3 C15,-5 6,-10 0,-2 Z"/>
+        <g id="clover-gold">
+          <use href="#clover-leaf" fill="#c9a227" transform="translate(-6.5,-7) scale(.62)"/>
+          <use href="#clover-leaf" fill="#e9d9a8" transform="rotate(90) translate(-6.5,-7) scale(.62)"/>
+          <use href="#clover-leaf" fill="#c9a227" transform="rotate(180) translate(-6.5,-7) scale(.62)"/>
+          <use href="#clover-leaf" fill="#c9a227" transform="rotate(270) translate(-6.5,-7) scale(.62)"/>
+          <path d="M1,5 C2,10 1,14 -2,18 C-3.5,20 -1,21.5 .5,20 C4,16 4.5,10 3.5,5 Z" fill="#c9a227" transform="scale(.62)"/>
+        </g>
+        <g id="clover-orn">
+          <use href="#clover-leaf" fill="#c9a227" transform="translate(-6.5,-7) scale(.62)"/>
+          <use href="#clover-leaf" fill="#c9a227" transform="rotate(90) translate(-6.5,-7) scale(.62)"/>
+          <use href="#clover-leaf" fill="#c9a227" transform="rotate(180) translate(-6.5,-7) scale(.62)"/>
+          <use href="#clover-leaf" fill="#c9a227" transform="rotate(270) translate(-6.5,-7) scale(.62)"/>
+          <path d="M1,5 C2,10 1,14 -2,18 C-3.5,20 -1,21.5 .5,20 C4,16 4.5,10 3.5,5 Z" fill="#c9a227" transform="scale(.62)"/>
+        </g>
+        <!-- brand clover: three green leaves + one yellow leaf (top right), as on the shop sign -->
+        <g id="clover-brand">
+          <path d="M0,10 C-2,6 -13,0 -13,-6 C-13,-11 -9,-14 -5,-13 C-2,-12 0,-9 0,-6 C0,-9 2,-12 5,-13 C9,-14 13,-11 13,-6 C13,0 2,6 0,10 Z" transform="translate(-8,-8) rotate(-45)" fill="#9fca1f"/>
+          <path d="M0,10 C-2,6 -13,0 -13,-6 C-13,-11 -9,-14 -5,-13 C-2,-12 0,-9 0,-6 C0,-9 2,-12 5,-13 C9,-14 13,-11 13,-6 C13,0 2,6 0,10 Z" transform="translate(8,-8) rotate(45)" fill="#f6c90e"/>
+          <path d="M0,10 C-2,6 -13,0 -13,-6 C-13,-11 -9,-14 -5,-13 C-2,-12 0,-9 0,-6 C0,-9 2,-12 5,-13 C9,-14 13,-11 13,-6 C13,0 2,6 0,10 Z" transform="translate(8,8) rotate(135)" fill="#9fca1f"/>
+          <path d="M0,10 C-2,6 -13,0 -13,-6 C-13,-11 -9,-14 -5,-13 C-2,-12 0,-9 0,-6 C0,-9 2,-12 5,-13 C9,-14 13,-11 13,-6 C13,0 2,6 0,10 Z" transform="translate(-8,8) rotate(225)" fill="#9fca1f"/>
+          <path d="M1,7 C2,11 1.5,15 -1,18 C-2,19.5 -0.2,20.5 1,19 C3.8,15.5 4,11 3.2,7 Z" fill="#9fca1f"/>
+        </g>
+        <!-- shop sign logo, redrawn as a crisp vector: black plate, GOOD in green with the OO as overlapping rings, clover, LUCK in yellow -->
+        <g id="goodluck-logo">
+          <rect x="1" y="1" width="478" height="98" rx="16" fill="#0a0a0a"/>
+          <text x="24" y="71" font-family="'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif" font-size="60" font-weight="900" fill="#9fca1f">G</text>
+          <circle cx="106" cy="49" r="19.5" fill="none" stroke="#9fca1f" stroke-width="11.5"/>
+          <circle cx="141" cy="49" r="19.5" fill="none" stroke="#9fca1f" stroke-width="11.5"/>
+          <text x="174" y="71" font-family="'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif" font-size="60" font-weight="900" fill="#9fca1f">D</text>
+          <use href="#clover-brand" transform="translate(252,49) scale(0.95)"/>
+          <text x="286" y="71" font-family="'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif" font-size="60" font-weight="900" fill="#f6c90e">LUCK</text>
+        </g>
+      </defs>
+    </svg>
+
+    <header class="site">
+      <div class="wrap header-in">
+        <a class="logo" href="#top" aria-label="レンタルスペース GOODLUCK トップへ">
+          <svg class="logo-img" viewBox="0 0 480 100" role="img" aria-label="GOOD LUCK"><use href="#goodluck-logo"/></svg>
+          <span class="word"><span class="jp">レンタルスペース</span></span>
+        </a>
+        <div class="lang-switch" role="group" aria-label="Language / 言語切替">
+          <button type="button" data-lang-btn="ja" class="on" aria-pressed="true">日本語</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+          <button type="button" data-lang-btn="ko" aria-pressed="false">한국어</button>
+          <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+        </div>
+        <nav class="main" aria-label="メインメニュー">
+          <a href="#features">特徴</a>
+          <a href="#facility">施設・設備</a>
+          <a href="#price">料金</a>
+          <a href="#gallery">ギャラリー</a>
+          <a href="#option">オプション</a>
+          <a href="#rules">利用規約</a>
+          <a href="#access">アクセス</a>
+        </nav>
+        <a class="btn btn-line btn-sm header-cta" href="https://lin.ee/SzAqWNC" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.5 7.9.3.1.8.2.9.5l.4 1.6c.1.3.3 1 .9.6.1 0 2.4-1.7 3.3-2.9 2.4-1.3 4-3.6 4-6.7C20 6.6 17.5 3 12 3Z"/></svg>
+          公式LINEで相談
+        </a>
+        <button class="menu-btn" id="menuBtn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobileNav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+      <nav class="mobile-nav" id="mobileNav" aria-label="モバイルメニュー">
+        <a href="#features">特徴</a>
+        <a href="#facility">施設・設備</a>
+        <a href="#price">料金</a>
+        <a href="#simulator">料金シミュレーション</a>
+        <a href="#flow">ご利用の流れ・用途</a>
+        <a href="#gallery">ギャラリー</a>
+        <a href="#option">オプション（個室・サロン仕様）</a>
+        <a href="#service">トークセン・シートエクステ</a>
+        <a href="#rules">利用規約</a>
+        <a href="#access">アクセス</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- ===== HERO ===== -->
+      <section class="hero">
+        <img class="bg" src="assets/room-wide-80sqm.jpg" alt="レンタルスペースGOODLUCKの広々とした室内（80㎡・約50畳）" />
+        <div class="wrap">
+          <div class="hero-in">
+            <a class="place" id="heroPlace" href="#access" aria-label="地図を見る（アクセス欄へ移動します）">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.4-6.5-10.2A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.8C18.5 15.6 12 21 12 21Z"/><circle cx="12" cy="10.6" r="2.3"/></svg>
+              岡山県岡山市中区 ｜ 防音レンタルスペース
+              <span class="place-hint">地図を見る<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9.5 12 16.5 19 9.5"/></svg></span>
+            </a>
+            <h1>心の癒しを、<br />明日の<span class="hl">元気</span>に。</h1>
+            <div class="rule" aria-hidden="true"></div>
+            <p class="sub">心の疲れを取り、心が元気になっていただけるスペースを——そんな想いでオープンした、80㎡・約50畳の完全プライベートルームです。楽器演奏からレッスン、会議、パーティーまで、さまざまな用途にご利用いただけます。</p>
+            <div class="specs">
+              <span class="chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                営業時間 7:00〜23:00
+              </span>
+              <span class="chip" data-i18n-html="chipPrice">基本料金 <strong>1,000<small>円</small></strong> / 1時間（10人まで）</span>
+              <span class="chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16l1.7-5.1A2 2 0 0 1 7.6 9.5h8.8a2 2 0 0 1 1.9 1.4L20 16M4 16h16M4 16v4h2v-4m12 0v4h2v-4"/><circle cx="7.5" cy="13" r=".6" fill="currentColor"/><circle cx="16.5" cy="13" r=".6" fill="currentColor"/></svg>
+                無料駐車場 5台分
+              </span>
+            </div>
+            <div class="cta-row">
+              <a class="btn btn-line" href="https://lin.ee/SzAqWNC" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.5 7.9.3.1.8.2.9.5l.4 1.6c.1.3.3 1 .9.6.1 0 2.4-1.7 3.3-2.9 2.4-1.3 4-3.6 4-6.7C20 6.6 17.5 3 12 3Z"/></svg>
+                公式LINEで問い合わせる
+              </a>
+              <a class="btn btn-ghost-light" href="#price">料金を見る</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== NOTICE ===== -->
+      <div class="notice" role="note">
+        <div class="wrap notice-in">
+          <span class="tag">お知らせ</span>
+          <p>ご予約・空き状況につきましては、<strong>公式LINE</strong>よりお気軽にお問い合わせください。日時やご利用内容によってご案内できる場合がございますので、まずはお気軽にご相談ください。</p>
+        </div>
+      </div>
+
+      <!-- ===== ABOUT & FEATURES ===== -->
+      <section class="sec" id="features">
+        <div class="wrap">
+          <div class="about-lead">
+            <div class="txt">
+              <p class="big">「心の癒し」「心の元気を明日に」<br />この想いを<span class="hl">皆様に届けたい</span>。</p>
+              <p>利用後の片付けをセルフサービスにてお願いすることで、低価格でありながらハイクオリティ・充実した設備のご提供が可能になりました。持ち込み可能で、備え付けのもの以外のレイアウトも自由自在です。</p>
+            </div>
+            <figure>
+              <img src="assets/top-gallery-3.jpg" alt="テーブルとイスを並べた会議・セミナー利用の様子" loading="lazy" />
+            </figure>
+          </div>
+
+          <div class="sec-head" style="margin-top:72px">
+            <span class="en">Features</span>
+            <h2>GOODLUCKの特徴</h2>
+            <div class="orn"><svg viewBox="-16 -17 32 40" aria-hidden="true"><use href="#clover-orn"/></svg></div>
+          </div>
+          <div class="feat-grid" style="margin-top:0">
+            <article class="feat">
+              <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 7.5c0-1.9 2.2-3 5-3s5 1.1 5 3-2 2.6-5 3.2c-3 .6-5 1.4-5 3.3 0 1.9 2.2 3 5 3s5-1.1 5-3"/></svg></div>
+              <h3>低価格 × ハイクオリティ</h3>
+              <p>10人まで何人でも一律1,000円／1時間。片付けセルフ制でコストを抑え、充実した設備をご提供します。</p>
+            </article>
+            <article class="feat">
+              <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l5 4.5v-13L7 10H4Z"/><path d="M15.5 9.5a4 4 0 0 1 0 5M18 7a7.5 7.5 0 0 1 0 10"/></svg></div>
+              <h3>防音施工ルーム</h3>
+              <p>防音設備を備えたルームですので、楽器の演奏も可能です。YAMAHAアップライトピアノも常設しています。ただし、20時以降の楽器演奏は、サイレンサー（消音器）をご使用いただくなど、音量へのご配慮をお願いいたします。</p>
+            </article>
+            <article class="feat">
+              <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M3.5 10h17M8 5v14"/></svg></div>
+              <h3>完全プライベートルーム</h3>
+              <p>広々80㎡（24坪・約50畳）をまるごと貸し切り。周りを気にせず、集中できる空間です。</p>
+            </article>
+            <article class="feat">
+              <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/><path d="M12 3.5v4M12 16.5v4M3.5 12h4M16.5 12h4"/></svg></div>
+              <h3>本格派にも選ばれる卓球環境</h3>
+              <p>卓球台2台（車椅子対応・バンビ対応）完備。ラージボールの全国大会出場選手もお忍びで練習に訪れる、集中できる貸し切り空間です。</p>
+            </article>
+            <article class="feat">
+              <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h13M13 3.5 16.5 7 13 10.5M20 17H7m4 3.5L7.5 17l3.5-3.5"/></svg></div>
+              <h3>レイアウト自由・持ち込みOK</h3>
+              <p>備え付け以外のレイアウトも自由自在。用途に合わせて空間をアレンジできます（原状回復をお願いしています）。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FACILITY ===== -->
+      <section class="sec navy" id="facility">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="en">Facility</span>
+            <h2>施設紹介・設備</h2>
+            <div class="orn"><svg viewBox="-16 -17 32 40" aria-hidden="true"><use href="#clover-orn"/></svg></div>
+            <p>広々80㎡の完全プライベートルーム。フロア内にWCもございます。</p>
+          </div>
+
+          <div class="spec-row">
+            <div class="spec"><div class="num">80<em>㎡</em></div><div class="lbl">広さ（24坪・約50畳）</div></div>
+            <div class="spec"><div class="num">50<em>名まで</em></div><div class="lbl">ご利用人数（50人以上は要相談）</div></div>
+            <div class="spec"><div class="num">7:00<em>〜</em>23:00</div><div class="lbl">営業時間（最低2時間〜）</div></div>
+            <div class="spec"><div class="num">5<em>台分</em></div><div class="lbl">無料駐車場（普通車）</div></div>
+          </div>
+
+          <div class="equip">
+            <h3>設備・備品 <span class="gold">Equipment</span></h3>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>鏡（4.6m × 1.8m）</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>スクリーン（4K・100インチ）</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>YAMAHA アップライトピアノ</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>ホワイトボード</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>テーブル（3人掛 6台）・イス・座卓</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>卓球台 2台（車椅子対応・バンビ対応）</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>マッサージチェア</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>アーケードゲーム（501種類）</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>エアコン・電源コードなど無料完備</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>WC</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>プロジェクターの貸し出し（有料）</li>
+            </ul>
+            <p class="note">※防音室から漏れるような大音量での使用は、音量の調整・利用時間の制限等をさせていただく場合がございます。※20時以降の楽器演奏は、サイレンサー（消音器）のご使用など、音量へのご配慮をお願いいたします。※現地決済をされる方は、お釣りのないようご準備をお願いいたします。※5台以上でお越しの際は、駐車方法をお伝えさせていただきます。</p>
+          </div>
+
+          <figure class="facility-photo">
+            <img src="assets/soundproof-room.jpg" alt="防音施工ルームの室内" loading="lazy" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===== EHON ENTRY ===== -->
+      <div class="ehon-entry">
+        <div class="wrap">
+          <div class="ehon-banner" id="ehon-entry">
+            <svg class="eb-clover" viewBox="-25 -25 50 52" aria-hidden="true"><use href="#clover-brand"/></svg>
+            <div class="eb-txt">
+              <p class="eb-title">GOODLUCKの座敷童子ちゃん</p>
+              <p class="eb-sub">〜ちょっと不思議で、ちょっと幸せな物語〜を、水彩の絵本でお読みいただけます。</p>
+            </div>
+            <button type="button" class="btn btn-gold eb-btn" id="ehonOpen">🍀 座敷童子ちゃんの絵本を読む</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== PRICE ===== -->
+      <section class="sec" id="price">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="en">Price</span>
+            <h2>料金</h2>
+            <div class="orn"><svg viewBox="-16 -17 32 40" aria-hidden="true"><use href="#clover-orn"/></svg></div>
+            <p>最低ご利用時間は2時間です（以降30分単位で予約可能）。</p>
+          </div>
+
+          <div class="price-hero">
+            <div>
+              <div class="lbl">BASIC PRICE</div>
+              <div class="amt">1,000<span class="yen">円</span> <small>/ 1時間</small></div>
+              <p>基本料金（10人まで何人でも一律）</p>
+            </div>
+            <div class="ph-right">
+              <strong>営業時間 7:00〜23:00</strong>
+              時間外（23:00〜翌7:00）は 2,000円／1時間
+            </div>
+          </div>
+
+          <div class="tbl-wrap">
+            <table class="price">
+              <thead>
+                <tr><th scope="col">ご利用人数</th><th scope="col">料金</th></tr>
+              </thead>
+              <tbody>
+                <tr class="hl-row"><th class="row" scope="row">10人まで</th><td class="amt">1,000円／1時間（基本料金）</td></tr>
+                <tr><th class="row" scope="row">11人〜20人</th><td class="amt">基本料金 <span class="nw">＋ 1,000円</span></td></tr>
+                <tr><th class="row" scope="row">21人〜30人</th><td class="amt">基本料金 <span class="nw">＋ 2,000円</span></td></tr>
+                <tr><th class="row" scope="row">31人〜50人</th><td class="amt">基本料金 <span class="nw">＋ 3,000円</span></td></tr>
+                <tr><th class="row" scope="row">50人以上</th><td class="amt">ご見学後、要相談</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="fineprint">※人数には<strong>お子様も含まれます</strong>。※ご予約の際は、ご利用人数を必ずお知らせください。予約時にお知らせいただいた人数より実際のご利用人数が多かった場合は、別途追加料金のお支払いをお願いいたします。ご連絡がないまま11人以上でご利用の場合も、規定料金と別途追加料金のお支払いをお願いいたします。</p>
+
+          <div class="price-grid">
+            <div class="price-card">
+              <h3>時間外料金（23:00〜翌7:00）</h3>
+              <p class="big">2,000<small>円</small>／1時間<small>（10人まで）</small></p>
+              <p>11人目からは1人につき1,000円の追加料金（利用時間は関係なく）。時間外のご利用は、事前に運営者との面談と本規約への同意が必要です。詳しくは<a href="#rules">利用規約</a>をご覧ください。</p>
+            </div>
+            <div class="price-card">
+              <h3>オプション：個室・サロン仕様</h3>
+              <p class="big price-lines" data-i18n-html="priceLines"><span class="nw">＋500<small>円</small>／1時間</span> <small>または</small> <span class="nw">＋2,000<small>円</small>／1利用</span></p>
+              <p>ご利用時間に応じて、いずれか低い方の料金を適用いたします。詳しくは<a href="#option">オプションのご案内</a>へ。</p>
+            </div>
+            <div class="price-card">
+              <h3>スタッフ対応料</h3>
+              <p class="big">3,000<small>円</small></p>
+              <p>お支払い忘れ・不足等でスタッフの追加対応が必要となった場合、または片付け・清掃・原状回復の不備により次のご利用の方からクレームがあった場合に申し受ける場合があります。</p>
+            </div>
+            <div class="price-card">
+              <h3>料金の例</h3>
+              <p class="big">18人で4時間 ＝ 5,000<small>円</small></p>
+              <p>基本料金 4,000円（1,000円×4時間）＋ 人数追加料金 1,000円（11〜20人）＝ 5,000円</p>
+            </div>
+          </div>
+
+          <!-- simulator -->
+          <div class="sim" id="simulator">
+            <h3>料金シミュレーター</h3>
+            <p class="lead">開始と終了の日時と人数を選ぶだけで、通常料金と時間外料金を合算した目安の合計が分かります。</p>
+            <div class="sim-grid">
+              <div>
+                <label class="flabel" for="simStartDate">ご利用開始</label>
+                <div class="dt-fields">
+                  <input type="date" id="simStartDate" aria-label="開始日" />
+                  <input type="time" id="simStartTime" step="1800" aria-label="開始時刻" />
+                </div>
+              </div>
+              <div>
+                <label class="flabel" for="simEndDate">ご利用終了</label>
+                <div class="dt-fields">
+                  <input type="date" id="simEndDate" aria-label="終了日" />
+                  <input type="time" id="simEndTime" step="1800" aria-label="終了時刻" />
+                </div>
+              </div>
+              <div>
+                <label class="flabel" for="simPeople">ご利用人数（お子様含む）</label>
+                <input type="number" id="simPeople" min="1" max="80" value="10" inputmode="numeric" />
+              </div>
+              <div>
+                <span class="flabel">個室・サロン仕様オプション</span>
+                <div class="seg" role="group" aria-label="サロン仕様オプション">
+                  <button type="button" id="segSalonOff" class="on">利用しない</button>
+                  <button type="button" id="segSalonOn">利用する</button>
+                </div>
+              </div>
+            </div>
+            <p class="warn" id="simWarnRange">終了日時は開始日時より後の日時を選んでください。</p>
+            <p class="warn" id="simWarnMin">最低ご利用時間は2時間です。2時間以上になるよう、終了日時をご確認ください。</p>
+            <p class="warn" id="simWarn">50人を超える人数でのご利用は、ご見学のうえ要相談となります。公式LINEよりお問い合わせください。</p>
+            <div class="sim-result" aria-live="polite">
+              <div class="row period-row"><span id="simPeriod" data-i18n-skip>—</span><span id="simDur" data-i18n-skip>—</span></div>
+              <div class="row" id="simDayRow"><span id="simDayLbl" data-i18n-skip>通常料金（1,000円 × 4時間）</span><span id="simDayAmt" data-i18n-skip>4,000円</span></div>
+              <div class="row" id="simNightRow" style="display:none"><span id="simNightLbl" data-i18n-skip>時間外料金（2,000円 × 0時間）</span><span id="simNightAmt" data-i18n-skip>0円</span></div>
+              <div class="row" id="simPplDayRow"><span id="simPplDayLbl" data-i18n-skip>人数追加料金・通常分</span><span id="simPplDayAmt" data-i18n-skip>0円</span></div>
+              <div class="row" id="simPplNightRow" style="display:none"><span id="simPplNightLbl" data-i18n-skip>人数追加料金・時間外分</span><span id="simPplNightAmt" data-i18n-skip>0円</span></div>
+              <div class="row" id="simSalonRow" style="display:none"><span id="simSalonLbl" data-i18n-skip>サロン仕様オプション</span><span id="simSalonAmt" data-i18n-skip>0円</span></div>
+              <div class="total"><span class="t-lbl">合計（目安）</span><span class="t-amt" id="simTotal" data-i18n-skip>4,000<small>円</small></span></div>
+            </div>
+            <p class="sim-note">※シミュレーションは目安です。通常（7:00〜23:00）と時間外（23:00〜翌7:00）にまたがるご利用は、それぞれの時間帯の料金で計算して合算します。人数追加料金は、通常分は人数に応じた金額、時間外分は「11人目から1人につき1,000円」で計算しています。サロン仕様は「＋500円／1時間」と「＋2,000円／1利用」の低い方を適用しています。実際の料金・空き状況は公式LINEでご確認ください。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FLOW & USES ===== -->
+      <section class="sec soft" id="flow">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="en">Flow &amp; Uses</span>
+            <h2>ご利用の流れ・用途例</h2>
+            <div class="orn"><svg viewBox="-16 -17 32 40" aria-hidden="true"><use href="#clover-orn"/></svg></div>
+          </div>
+          <div class="flow">
+            <div class="step">
+              <span class="no">STEP 01</span>
+              <h3>公式LINEでお問い合わせ</h3>
+              <p>ご希望の日時・人数・用途を公式LINEからお知らせください。現在、新規のご予約は公式LINEでのご相談のみ承っています。</p>
+            </div>
+            <div class="step">
+              <span class="no">STEP 02</span>
+              <h3>日程・人数の確定</h3>
+              <p>空き状況を確認し、ご予約が確定します。ご利用人数（お子様含む）を必ずお知らせください。特別なご利用・貸し切り・定期利用もご相談ください。</p>
+            </div>
+            <div class="step">
+              <span class="no">STEP 03</span>
+              <h3>当日のご利用</h3>
+              <p>ご入室はご予約の利用開始時間から。駐車場への乗り入れは開始時間の5分前からお願いいたします。</p>
+            </div>
+            <div class="step">
+              <span class="no">STEP 04</span>
+              <h3>片付け・原状回復して退室</h3>
+              <p>ご利用終了時間までに、片付け・清掃・原状回復を済ませてご退室ください。準備・片付けも含め、すべての作業を予約時間内にお願いいたします。</p>
+            </div>
+          </div>
+          <h3 class="uses-title">いろいろな用途に使用可能</h3>
+          <div class="uses" data-i18n-skip-parent>
+            <span>楽器の演奏</span><span>演劇の練習</span><span>ボーカルレッスン</span><span>ダンス</span><span>ヨガ</span><span>卓球</span><span>空手</span><span>撮影</span><span>個展・ギャラリー</span><span>勉強会</span><span>パーティー</span><span>会議室</span><span>塾の開校</span><span>フリーマーケット・展示会</span><span>1Day Market</span><span>ママ会</span><span>瞑想</span><span>お昼寝</span><span>余興の練習</span>
+          </div>
+          <p class="fineprint" style="text-align:center">様々なジャンルに対応可能な、広く快適な空間です。屋外を駐車以外でご利用の場合も、お問い合わせをお願いいたします。</p>
+        </div>
+      </section>
+
+      <!-- ===== GALLERY ===== -->
+      <section class="sec" id="gallery">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="en">Gallery</span>
+            <h2>ギャラリー</h2>
+            <div class="orn"><svg viewBox="-16 -17 32 40" aria-hidden="true"><use href="#clover-orn"/></svg></div>
+            <p>写真をタップすると大きく表示されます。</p>
+          </div>
+          <div class="gal" id="galGrid">
+            <figure><img src="assets/room-wide-80sqm.jpg" alt="広々80㎡の室内" loading="lazy" /><figcaption>広々80㎡（24坪・約50畳）</figcaption></figure>
+            <figure><img src="assets/room-overview.jpg" alt="GOODLUCKの建物外観と看板" loading="lazy" /><figcaption>建物外観・看板</figcaption></figure>
+            <figure><img src="assets/entrance.jpg" alt="玄関" loading="lazy" /><figcaption>玄関</figcaption></figure>
+            <figure><img src="assets/mirror-wall.jpg" alt="壁一面の鏡" loading="lazy" /><figcaption>鏡（4.6m × 1.8m）</figcaption></figure>
+            <figure><img src="assets/screen-100inch.jpg" alt="100インチ4Kスクリーン" loading="lazy" /><figcaption>100インチ 4Kスクリーン</figcaption></figure>
+            <figure><img src="assets/yamaha-piano.jpg" alt="YAMAHAアップライトピアノ" loading="lazy" /><figcaption>YAMAHAアップライトピアノ</figcaption></figure>
+            <figure><img src="assets/table-tennis.jpg" alt="卓球台2台" loading="lazy" /><figcaption>卓球台 2台</figcaption></figure>
+            <figure><img src="assets/tables-chairs-1.jpg" alt="テーブルとイス" loading="lazy" /><figcaption>テーブル（3人掛6台）・イス</figcaption></figure>
+            <figure><img src="assets/tables-chairs-2.jpg" alt="テーブルとイスの配置例" loading="lazy" /><figcaption>テーブル・イス配置例</figcaption></figure>
+            <figure><img src="assets/top-gallery-3.jpg" alt="会議・セミナー利用の様子" loading="lazy" /><figcaption>会議・セミナー利用</figcaption></figure>
+            <figure><img src="assets/arcade-game.jpg" alt="アーケードゲーム" loading="lazy" /><figcaption>アーケードゲーム（501種類）</figcaption></figure>
+            <figure><img src="assets/massage-chair.jpg" alt="マッサージチェア" loading="lazy" /><figcaption>マッサージチェア</figcaption></figure>
+            <figure><img src="assets/projector.jpg" alt="プロジェクター" loading="lazy" /><figcaption>プロジェクター（有料貸出）</figcaption></figure>
+            <figure><img src="assets/air-conditioner.jpg" alt="大型エアコン" loading="lazy" /><figcaption>大型エアコン</figcaption></figure>
+            <figure><img src="assets/whiteboard.jpg" alt="ホワイトボード" loading="lazy" /><figcaption>ホワイトボード</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== OPTION (SALON) ===== -->
+      <section class="sec soft" id="option">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="en">Option</span>
+            <h2>オプション｜個室・サロン仕様</h2>
+            <div class="orn"><svg viewBox="-16 -17 32 40" aria-hidden="true"><use href="#clover-orn"/></svg></div>
+            <p>ひらけた空間と、守られた個室。どちらも叶うレンタルスペースです。</p>
+          </div>
+          <div class="salon-grid">
+            <div>
+              <p>レンタルスペースGOODLUCKは、広い空間を吊り下げ壁で仕切ることで、約1/4サイズの個室空間としてもご利用いただけます。必要なときに空間を切り替えられるため、開放感のある雰囲気を保ちながら、しっかりとプライバシーが守られた個室利用が可能です。</p>
+              <p>完全な個室として使えるため、周囲を気にせず集中したい時間や、安心して人と向き合いたいシーンにも最適です。エステ・マツエク・ネイルなどのサロンワークをはじめ、占い・カウンセリングなどの個人セッション、コーチングやコンサルなどのマンツーマンセッション、マッサージやリラクゼーション施術など、用途を限定せず、さまざまな使い方に対応できる空間としてご利用いただいています。</p>
+              <h3 class="mini-title">個室の設備</h3>
+              <ul class="mini-list">
+                <li>施術ベッド</li><li>施術用椅子</li><li>胸当てまくら</li><li>顔まくら</li><li>お化粧台</li><li>洗面台</li><li>ガラス棚</li><li>テーブル</li><li>アロマディフューザー</li><li>エアコン</li>
+              </ul>
+            </div>
+            <div>
+              <div class="price-card" style="margin-top:18px">
+                <h3>サロン仕様オプション料金</h3>
+                <p class="big price-lines" data-i18n-html="priceLines"><span class="nw">＋500<small>円</small>／1時間</span> <small>または</small> <span class="nw">＋2,000<small>円</small>／1利用</span></p>
+                <p>ご利用時間に応じて、いずれか低い方の料金を適用いたします。サロン仕様オプションは、施術・セッション・リラクゼーション目的でのご利用が対象となります。</p>
+                <div class="ex-box">
+                  <strong>料金例</strong><br />
+                  1時間利用の場合：基本料金 1,000円 ＋ サロン仕様 500円 ＝ <strong>1,500円</strong><br />
+                  4時間利用の場合：基本料金 4,000円 ＋ サロン仕様 2,000円 ＝ <strong>6,000円</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SERVICES ===== -->
+      <section class="sec" id="service">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="en">Services</span>
+            <h2>トークセン指導・シートエクステ</h2>
+            <div class="orn"><svg viewBox="-16 -17 32 40" aria-hidden="true"><use href="#clover-orn"/></svg></div>
+            <p>GOODLUCKでは、スペースの貸し出しのほか、トークセンの指導とシートエクステの体験・販売も行っています。</p>
+          </div>
+          <div class="svc-grid">
+            <article class="svc">
+              <span class="svc-tag">TOKSEN</span>
+              <h3>トークセン指導</h3>
+              <p>音が、身体の奥へ届く。静かで、深く、確かな叡智。GOODLUCKではタイ伝統木槌療法「トークセン」の指導を行っています。トークセンセラピストを目指す方、将来的にトークセンを伝える立場（指導員）を目指す方へ向けた、少人数・完全予約制の指導です。</p>
+              <p><strong>指導者：神吉 弘子</strong>（日本トークセン協会 岡山県支部長）<br />日本トークセン協会代表理事 森田純二先生に師事し、トークセンの技術と精神性を学びました。</p>
+              <ul>
+                <li>トークセンの基礎理論</li>
+                <li>道具の扱いと調整</li>
+                <li>身体への当て方</li>
+                <li>音・振動・間の感覚</li>
+                <li>実践につながる考え方</li>
+              </ul>
+              <table class="mini">
+                <tr><td>トークセン道具代（木槌・杭セット）</td><td>17,380円（税込）</td></tr>
+                <tr><td>セラピスト養成講座（6,600円 × 9時間）</td><td>59,400円（税込）</td></tr>
+                <tr><td>指導員養成講座（6,600円 × 20時間）</td><td>132,000円（税込）</td></tr>
+                <tr><td>認定料・ディプロマ発行（セラピスト認定／指導員認定）</td><td>各 5,500円（税込）</td></tr>
+              </table>
+              <p class="note-s">※指導員養成講座は、セラピスト講座9時間＋指導員講座11時間の合計20時間です。※日本トークセン協会の認定・ディプロマを発行します。</p>
+              <div class="spacer"></div>
+              <a class="btn btn-line" href="https://lin.ee/yuleTW8" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.5 7.9.3.1.8.2.9.5l.4 1.6c.1.3.3 1 .9.6.1 0 2.4-1.7 3.3-2.9 2.4-1.3 4-3.6 4-6.7C20 6.6 17.5 3 12 3Z"/></svg>
+                トークセン指導をLINEで相談
+              </a>
+            </article>
+
+            <article class="svc">
+              <span class="svc-tag">SHEET EXTE</span>
+              <h3>シートエクステ 体験・販売</h3>
+              <p>話題の「シートエクステ」を体験できます。切らない・傷めない・すぐ変われる、SNSで注目されている新感覚エクステです。GOODLUCKでは実際に<strong>見て・触れて・試着</strong>してからご購入いただけます。</p>
+              <ul>
+                <li>カット不要、接着・編み込みなし、髪を傷めにくいシート状エクステ</li>
+                <li>「ぺろりんちょ」と簡単に装着でき、短時間でイメージチェンジ</li>
+                <li>実際のシートエクステを試着し、鏡の前で装着感・長さ・ボリュームを確認</li>
+                <li>写真・動画撮影OK</li>
+                <li>在庫がある場合はその場で購入可能／ない場合は購入方法をご案内</li>
+              </ul>
+              <p>体験・試着は<strong>完全予約制</strong>、GOODLUCKレンタルスペース内で実施します。試着のみOK、購入のみのご相談も可。詳細や空き状況は公式LINEよりお問い合わせください。</p>
+              <div class="spacer"></div>
+              <div class="btn-row">
+                <a class="btn btn-line" href="https://lin.ee/SzAqWNC" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.5 7.9.3.1.8.2.9.5l.4 1.6c.1.3.3 1 .9.6.1 0 2.4-1.7 3.3-2.9 2.4-1.3 4-3.6 4-6.7C20 6.6 17.5 3 12 3Z"/></svg>
+                  公式LINEで予約・相談
+                </a>
+                <a class="btn btn-ghost" href="https://www.sheetexte.com" target="_blank" rel="noopener">シートエクステ公式サイト</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== RULES ===== -->
+      <section class="sec soft rules" id="rules">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="en">Rules</span>
+            <h2>利用規約</h2>
+            <div class="orn"><svg viewBox="-16 -17 32 40" aria-hidden="true"><use href="#clover-orn"/></svg></div>
+            <p>本利用規約の各事項を遵守いただけない場合は、ご利用をお断りする場合がありますのでご了承ください。各項目をタップすると詳細が開きます。</p>
+          </div>
+
+          <details open>
+            <summary>ご利用料金・人数について</summary>
+            <div class="d-body">
+              <p>基本料金1,000円／1時間（10人まで）。11人以上（お子様含む）の場合、人数に応じて追加料金がございます（11〜20人：＋1,000円／21〜30人：＋2,000円／31〜50人：＋3,000円）。50人以上でご利用の場合は、ご見学後、要相談とさせていただきます。</p>
+              <p>ご予約の際は、ご利用人数を必ずお知らせください。予約時にお知らせいただいたご利用人数より実際のご利用人数が多かった場合、別途追加料金のお支払いをお願いいたします。ご予約の際にご連絡がないまま11人以上でご利用の場合は、規定料金と別途追加料金のお支払いをお願いいたしますので、ご了承の程よろしくお願いいたします。</p>
+              <p>また、屋外を駐車以外でご利用の場合も、お問い合わせをお願いいたします。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>キャンセル料について</summary>
+            <div class="d-body">
+              <table class="cancel">
+                <tr><th>ご利用日の15日前まで</th><td class="amt">無料</td></tr>
+                <tr><th>ご利用日の14日前〜8日前</th><td class="amt">ご利用予定基本料金の50％</td></tr>
+                <tr><th>ご利用日の7日前〜当日</th><td class="amt">ご利用予定基本料金の100％</td></tr>
+              </table>
+              <p>※営業時間内・営業時間外を問わず、上記規定を適用いたします。<br />※ご予約後の日程変更・時間変更につきましても、キャンセル扱いとなる場合がございます。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>時間変更について</summary>
+            <div class="d-body">
+              <table class="cancel">
+                <tr><th>ご利用日の15日前まで</th><td class="amt">無料</td></tr>
+                <tr><th>ご利用日の14日前〜8日前</th><td class="amt">ご利用予定時間基本料金の50％</td></tr>
+                <tr><th>ご利用日の7日前〜当日</th><td class="amt">キャンセル扱い（当初ご予約のご利用予定時間分の基本料金100％）</td></tr>
+              </table>
+              <p>※ご利用時間の短縮につきましても、変更扱いとなります。<br />※ご利用時間の延長につきましては、前後の空き状況により対応可能です。<br />※他のお客様からのお問い合わせ状況等により、変更を承ることができない場合がございますので、ご了承ください。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>ご利用時間・入退室について</summary>
+            <div class="d-body">
+              <p>ご入室は、ご予約いただいた利用開始時間からお願いいたします。ご利用終了時間までに、片付け・清掃・原状回復を済ませ、ご退室ください。準備や片付けなども含め、すべての作業を予約時間内にお願いいたします。</p>
+              <p>特別な利用、1日貸切利用については上記時間の限りではございませんので、別途お問い合わせください。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>駐車場のご利用について</summary>
+            <div class="d-body">
+              <p>駐車場への乗り入れは、ご利用開始時間の5分前からお願いいたします。車内でお待ちになる場合は、エンジンを停止していただきますようお願いいたします。ご利用終了後は、速やかにお車の移動をお願いいたします。駐車場での長時間の待機や立ち話、歓談などはご遠慮ください。ご利用時間前後の駐車場での滞在はお控えください。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>時間外利用規約（23:00〜翌7:00）</summary>
+            <div class="d-body">
+              <p>基本営業時間を7:00〜23:00とし、それ以外の時間を時間外と定義づけします。</p>
+              <ul>
+                <li>23:00〜翌7:00までを時間外とし、1時間当たりの基本料金を2,000円（10人まで）とします。</li>
+                <li>10人以上のご利用は1人につき1,000円（利用時間は関係なく）の追加料金をお支払いいただくこととします。</li>
+                <li>上記料金を定めた理由として、当施設は宿泊施設ではなく、安価で少数から大人数が泊まれるスペースとして常用化しないため、また営業時間外は特例とするためです。</li>
+              </ul>
+              <p>時間外のご利用の際は、以下のことを厳守することとします。</p>
+              <ul>
+                <li>事前にGOODLUCK運営者との面接（面談）し、本規約に同意すること</li>
+                <li>ご利用料金の支払いは事前の営業時間内に済ませること（当日延長分は別途支払い）</li>
+                <li>通常営業時間の利用規約に反しないこと（ホームページ記載の利用規約）</li>
+                <li>駐車スペースは1列で駐車できる分だけ（3台〜4台まで）とすること</li>
+                <li>ピアノを含む全ての楽器の演奏の不可・音楽機器の使用の不可</li>
+                <li>除湿器を運転させること（長時間または大人数で使用の場合、結露が発生するため）</li>
+                <li>換気をまめに行うこと（防音施工のため密室となっております）</li>
+              </ul>
+            </div>
+          </details>
+
+          <details>
+            <summary>レイアウト変更・原状回復・損害賠償</summary>
+            <div class="d-body">
+              <p><strong>レイアウトの変更：</strong>レイアウトを変更された場合は、元のレイアウトに戻していただきますようお願いいたします。</p>
+              <p><strong>原状回復義務・損害賠償：</strong>ご利用の方々は、設備、什器備品等を破損したり、損傷しないよう十分ご注意ください。万一、設備、什器備品に損傷等、損害が発生した場合は、当社の指示に従い速やかに修理を行うか、またはその損害賠償金をご負担いただきます。</p>
+              <p><strong>クレーム対応について：</strong>ご利用後の片付け、清掃、電気機器類の電源オフの作業、原状回復義務等の怠慢により、次のご利用の方から報告やクレームがあった場合、ご利用時間の長短に関わらず一律3,000円のスタッフ対応料を徴収させていただきます。ご利用代表者様は退出前に必ずご確認をお願いいたします。</p>
+              <p><strong>未払い・支払い不足に関する対応について：</strong>利用料金のお支払い忘れ、支払い不足、入金確認ができない場合など、利用者様の不備により、スタッフによる確認・連絡・再請求等の追加対応が必要となった場合は、スタッフ対応料として一律3,000円を申し受ける場合があります。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>警報発令時のキャンセルについて</summary>
+            <div class="d-body">
+              <p>ご利用当日、岡山市中区に大雨・洪水・暴風・大雪等の警報が発令されており、安全上の理由からご利用が困難と判断される場合は、下記の特例を適用いたします。</p>
+              <ul>
+                <li>ご利用開始時刻の3時間前までにキャンセルのご連絡をいただき、かつ、ご利用開始時刻の時点で対象の警報が発令されている場合 → キャンセル料はいただきません。</li>
+                <li>ご利用開始時刻の3時間前を過ぎてからのキャンセル → 通常のキャンセル規定を適用いたします。</li>
+                <li>ご利用開始時刻までに警報が解除された場合 → 通常のキャンセル規定を適用いたします。</li>
+                <li>注意報のみが発令されている場合 → 警報発令時の特例の対象外となります。</li>
+              </ul>
+              <p>※対象となる警報は、公的機関が発表する警報を基準とし、岡山市中区に発令されている場合を対象とします。※警報の発令・解除状況は、気象庁等の公的機関の発表を基準に判断いたします。</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>禁止事項・注意事項</summary>
+            <div class="d-body">
+              <p>下記事項はお控えください。発見した場合、使用を中止していただく場合がございます。</p>
+              <ul>
+                <li>禁止及び注意事項、または弊社の注意に従わない場合</li>
+                <li>近隣に迷惑を及ぼす行為</li>
+                <li>暴力団関係者、その他反社会的団体に属する者が利用していると認められた場合</li>
+                <li>申込利用者が弊社の許可なく第三者に転貸する行為</li>
+                <li>マルチ商法やネットワークビジネス、情報商材、投資の勧誘それに類する販売行為をしているとみなされる場合</li>
+                <li>強い臭気の発生する可能性のある行為</li>
+                <li>防音室から漏れるような大音量の機材等を使用する行為</li>
+                <li>犬、ネコ、その他の愛玩動物、家畜類等の持ち込み</li>
+                <li>発火または引火性の物品の持ち込み</li>
+                <li>常識を超えた備品のお持込または使用された場合</li>
+                <li>賭博等、風紀を乱す行為、安全管理上不適当と認めた場合</li>
+                <li>他のお客様の迷惑になるような言動</li>
+                <li>当施設内には、喫煙所・喫煙スペースは設置されておりませんので、禁煙にご協力お願い申し上げます</li>
+              </ul>
+              <p>天災、その他不可抗力によって生じた損害については一切責任を負いません。犯罪防止、施設利用状況の確認、施設管理等の観点から、施設内入口に防犯カメラを設置しておりますのでご了承ください。スタジオ内での事故は自己責任となります。スタジオ内での盗難や紛失物の責任は一切負いません。貴重品管理は各自でお願いいたします。</p>
+              <p style="text-align:right;font-weight:700;color:var(--ink)">GOOD LUCK 管理人</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ===== ACCESS ===== -->
+      <section class="sec" id="access">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="en">Access</span>
+            <h2>アクセス</h2>
+            <div class="orn"><svg viewBox="-16 -17 32 40" aria-hidden="true"><use href="#clover-orn"/></svg></div>
+          </div>
+          <div class="access-grid">
+            <div class="access-info">
+              <dl>
+                <dt>住所</dt>
+                <dd>〒703-8203<br />岡山県岡山市中区国府市場331-3</dd>
+                <dt>お問い合わせ</dt>
+                <dd>お問い合わせは公式LINEからお願いいたします</dd>
+                <dt>営業時間</dt>
+                <dd>7:00〜23:00（最低ご利用時間 2時間〜）</dd>
+                <dt>駐車場</dt>
+                <dd>無料駐車場完備（普通車5台分）</dd>
+              </dl>
+              <a class="btn btn-navy" id="dirLink" href="#" target="_blank" rel="noopener" style="margin-top:24px">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.4-6.5-10.2A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.8C18.5 15.6 12 21 12 21Z"/><circle cx="12" cy="10.6" r="2.3"/></svg>
+                Googleマップで経路を見る
+              </a>
+            </div>
+            <div>
+              <div class="map-box">
+                <div id="map" role="img" aria-label="レンタルスペースGOODLUCKの地図"></div>
+                <div class="map-fallback" id="mapFallback">
+                  <img src="assets/map-static.png" alt="レンタルスペースGOODLUCK周辺の地図（岡山市中区国府市場331-3）" width="760" height="480" />
+                </div>
+              </div>
+              <p class="map-credit"><a href="https://www.facebook.com/maps/attribution_terms" target="_blank" rel="noopener">© OpenStreetMap contributors, Map Data Legal Notices</a></p>
+            </div>
+          </div>
+          <figure class="ext-photo">
+            <img src="assets/room-overview.jpg" alt="レンタルスペースGOODLUCKの建物外観と看板" loading="lazy" />
+            <figcaption>黒い建物に「GOOD LUCK」の看板が目印です</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===== CONTACT ===== -->
+      <section class="sec soft" id="contact">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="en">Contact</span>
+            <h2>お問い合わせ</h2>
+            <div class="orn"><svg viewBox="-16 -17 32 40" aria-hidden="true"><use href="#clover-orn"/></svg></div>
+            <p>ご予約・お問い合わせは公式LINEが確実です。お気軽にお問い合わせください。</p>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-card">
+              <span class="c-lbl">公式LINE（おすすめ）</span>
+              <span class="c-val">@kbs2772p</span>
+              <img class="qr" src="assets/line-qr-s107315227.jpg" alt="公式LINEのQRコード" loading="lazy" />
+              <p>QRコードを読み取るか、下のボタンから友だち追加してください。</p>
+              <a class="btn btn-line" href="https://lin.ee/SzAqWNC" target="_blank" rel="noopener">公式LINEを開く</a>
+            </div>
+            <div class="contact-card">
+              <span class="c-lbl">Instagram</span>
+              <span class="c-val">@space.goodluck</span>
+              <p>スペースの様子を発信しています。</p>
+              <a class="btn btn-ghost" href="https://www.instagram.com/space.goodluck/" target="_blank" rel="noopener">Instagramを見る</a>
+            </div>
+            <div class="contact-card">
+              <span class="c-lbl">所在地</span>
+              <span class="c-val" style="font-size:16px">〒703-8203 岡山県岡山市中区国府市場331-3</span>
+              <p>無料駐車場5台分完備。</p>
+              <a class="btn btn-ghost" href="#access">アクセスを見る</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <div class="f-top">
+          <a class="logo on-dark" href="#top" aria-label="レンタルスペース GOODLUCK">
+            <svg class="logo-img" viewBox="0 0 480 100" role="img" aria-label="GOOD LUCK"><use href="#goodluck-logo"/></svg>
+            <span class="word"><span class="jp">レンタルスペース</span></span>
+          </a>
+          <nav aria-label="フッターメニュー">
+            <a href="#features">特徴</a>
+            <a href="#facility">施設・設備</a>
+            <a href="#price">料金</a>
+            <a href="#gallery">ギャラリー</a>
+            <a href="#option">オプション</a>
+            <a href="#service">トークセン・シートエクステ</a>
+            <a href="#rules">利用規約</a>
+            <a href="#access">アクセス</a>
+            <a href="#contact">お問い合わせ</a>
+          </nav>
+        </div>
+        <p class="f-info">
+          レンタルスペース GOODLUCK<br />
+          〒703-8203 岡山県岡山市中区国府市場331-3<br />
+          お問い合わせは公式LINEからお願いいたします<br />
+          営業時間：7:00〜23:00（最低ご利用時間 2時間）
+        </p>
+        <p class="copy"><span>© レンタルスペース GOODLUCK</span><span>HP制作：HIROKO KANKI</span></p>
+      </div>
+    </footer>
+
+    <!-- fixed mobile CTA -->
+    <div class="fixed-cta">
+      <a class="btn btn-line" href="https://lin.ee/SzAqWNC" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.5 7.9.3.1.8.2.9.5l.4 1.6c.1.3.3 1 .9.6.1 0 2.4-1.7 3.3-2.9 2.4-1.3 4-3.6 4-6.7C20 6.6 17.5 3 12 3Z"/></svg>
+        公式LINEで相談
+      </a>
+    </div>
+
+    <!-- back to top -->
+    <button type="button" class="to-top" id="toTop" aria-label="トップへ戻る">
+      <svg viewBox="-25 -25 50 52" aria-hidden="true"><use href="#clover-brand"/></svg>
+      <span>TOP</span>
+    </button>
+
+    <!-- picture book overlay -->
+    <div class="ehon" id="ehon" role="dialog" aria-modal="true" aria-label="絵本「GOODLUCKの座敷童子ちゃん」">
+      <div class="ehon-top">
+        <button type="button" class="ehon-back" data-ehon-close>← HPにもどる</button>
+        <span class="ehon-title">🍀 GOODLUCKの座敷童子ちゃん</span>
+        <span class="ehon-count" id="ehCount">1 / 13</span>
+      </div>
+
+      <div class="ehon-stage" id="ehonStage">
+        <!-- cover -->
+        <article class="ehon-page">
+          <div class="eh-img portrait">
+            <img src="assets/story-cover.webp" alt="四つ葉のクローバーを掲げる座敷童子ちゃんの水彩イラスト" />
+          </div>
+          <div class="eh-cover-title">
+            <h2>🍀 GOODLUCKの<br />座敷童子ちゃん</h2>
+            <p>〜ちょっと不思議で、ちょっと幸せな物語〜</p>
+          </div>
+        </article>
+
+        <!-- 1 -->
+        <article class="ehon-page">
+          <div class="eh-img">
+            <img src="assets/story-room.webp" alt="ピアノと鏡のあるGOODLUCKの部屋に、小さな足あとが光る水彩イラスト" loading="lazy" />
+          </div>
+          <div class="eh-text">
+            <p>GOODLUCKには、<br />以前からたくさんの「不思議な出来事」があります。</p>
+            <p>誰もいないのに、突然……</p>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="ehon-page">
+          <div class="eh-img">
+            <img src="assets/story-bin.webp" alt="勝手に開くゴミ箱と、光る入口センサー、水の渦の水彩イラスト" loading="lazy" />
+          </div>
+          <div class="eh-text">
+            <p>🗑️ 手をかざして開けるゴミ箱が開いたり</p>
+            <p>📹 入口のセンサーが、誰もいないのに反応したり</p>
+            <p>🚽 誰もトイレに入っていないのに、自動で水が流れたり</p>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="ehon-page">
+          <div class="eh-img">
+            <img src="assets/story-mirror.webp" alt="鏡に光る6つの小さな手あとと、横から顔を出す座敷童子ちゃんの水彩イラスト" loading="lazy" />
+          </div>
+          <div class="eh-text">
+            <p>そして最近では……</p>
+            <p>ピカピカに磨いた鏡に、なぜか手あとが。</p>
+            <p>一度きれいにしたはずなのに、<br />また現れた手あと。</p>
+            <p>その数、なんと……</p>
+            <p class="eh-big">6か所。👣</p>
+            <p class="eh-center">「どうしてだろう？」</p>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="ehon-page">
+          <div class="eh-img">
+            <img src="assets/story-peek.webp" alt="扉の陰から顔を出す座敷童子ちゃんの水彩イラスト" loading="lazy" />
+          </div>
+          <div class="eh-text">
+            <p>そんな不思議な出来事が重なるたびに、<br />私たちはいつしか、こう思うようになりました。</p>
+            <p class="eh-big">「もしかして……座敷童子ちゃんがいるのかも？」🍀</p>
+          </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="ehon-page">
+          <div class="eh-img">
+            <img src="assets/story-house.webp" alt="昔ながらの日本の家の畳に座る座敷童子ちゃんの水彩イラスト" loading="lazy" />
+          </div>
+          <div class="eh-text">
+            <h3>👧 座敷童子って？</h3>
+            <p>座敷童子（ざしきわらし）は、<br />日本の昔話や伝承に登場する、<br />家に住みつく子どもの姿をした存在として知られています。</p>
+            <p>座敷童子がいる家は栄え、<br />そこに住む人に幸運や福をもたらすと昔から言われています。</p>
+            <p>姿を見た人には幸運が訪れる――<br />そんな言い伝えもあります。</p>
+          </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="ehon-page">
+          <div class="eh-img">
+            <img src="assets/story-wave.webp" alt="GOODLUCKの部屋で手を振る座敷童子ちゃんの水彩イラスト" loading="lazy" />
+          </div>
+          <div class="eh-text">
+            <p>だからGOODLUCKでは、</p>
+            <p>「怖い存在」ではなく、<br />幸せを運んでくれる小さな存在。</p>
+            <p>そんなふうに、親しみを込めて</p>
+            <p class="eh-big">「GOODLUCKの座敷童子ちゃん」</p>
+            <p class="eh-center">と呼んでいます🍀</p>
+          </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="ehon-page">
+          <div class="eh-img">
+            <img src="assets/story-sign.webp" alt="光る小さな足あとと、観葉植物の陰から手を振る座敷童子ちゃんの水彩イラスト" loading="lazy" />
+          </div>
+          <div class="eh-text">
+            <h3>✨ GOODLUCKで起こる小さな不思議</h3>
+            <p>もしかしたら、</p>
+            <p>ゴミ箱が勝手に開いたのも……</p>
+            <p>誰もいないのにセンサーが鳴ったのも……</p>
+            <p>誰も入っていないトイレの水が流れたのも……</p>
+            <p>鏡に手あとが残っていたのも……</p>
+            <p>座敷童子ちゃんが<br />「ここにいるよ♪」と<br />遊びに来ているサインなのかもしれません。</p>
+          </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="ehon-page">
+          <div class="eh-img">
+            <img src="assets/story-room.webp" alt="ピアノと鏡のあるGOODLUCKの部屋に、小さな足あとが光る水彩イラスト" loading="lazy" />
+          </div>
+          <div class="eh-text">
+            <p>もちろん、その原因は分かりません。</p>
+            <p>でも、</p>
+            <p>「今の何だったんだろう？」</p>
+            <p>と笑いながら話せるような、<br />そんな小さな不思議がGOODLUCKにはあります。</p>
+          </div>
+        </article>
+
+        <!-- 9 -->
+        <article class="ehon-page">
+          <div class="eh-img">
+            <img src="assets/story-peek.webp" alt="扉の陰から顔を出す座敷童子ちゃんの水彩イラスト" loading="lazy" />
+          </div>
+          <div class="eh-text">
+            <h3>🍀 座敷童子ちゃんを感じたら……</h3>
+            <p>もしGOODLUCKに来て、</p>
+            <p>「今、誰もいないのに何か反応した？」</p>
+            <p>「なんだか不思議なことが起こった！」</p>
+            <p>そんな瞬間があったら……</p>
+            <p>もしかすると、座敷童子ちゃんが遊びに来ているのかもしれません😊</p>
+          </div>
+        </article>
+
+        <!-- 10 -->
+        <article class="ehon-page">
+          <div class="eh-img">
+            <img src="assets/story-gather.webp" alt="GOODLUCKで楽しく集まる人々と、それを見守る座敷童子ちゃんの水彩イラスト" loading="lazy" />
+          </div>
+          <div class="eh-text">
+            <p>そして、</p>
+            <p>座敷童子ちゃんを感じたあなたに<br />小さな幸せが訪れますように。</p>
+            <p>素敵なご縁がありますように。</p>
+            <p>楽しい時間になりますように。</p>
+            <p>GOODLUCKで過ごした時間が、<br />あなたにとって幸運のきっかけになりますように。</p>
+            <div class="eh-trio">
+              <span>🌱 人が集まり</span>
+              <span>🍀 ご縁が生まれ</span>
+              <span>✨ 幸せが広がる</span>
+            </div>
+            <p class="eh-big">それが、GOODLUCKです。</p>
+          </div>
+        </article>
+
+        <!-- 11 -->
+        <article class="ehon-page">
+          <div class="eh-img">
+            <img src="assets/story-steps.webp" alt="明るい扉口へ続く、小さな光る足あとの水彩イラスト" loading="lazy" />
+          </div>
+          <div class="eh-text">
+            <h3>👣 あなたは何か感じる？</h3>
+            <p>GOODLUCKを訪れた際に、<br />もし「ちょっと不思議だな」と思う出来事があったら、<br />ぜひ教えてください。</p>
+          </div>
+        </article>
+
+        <!-- back cover -->
+        <article class="ehon-page">
+          <div class="eh-img portrait small">
+            <img src="assets/story-cover.webp" alt="四つ葉のクローバーを掲げる座敷童子ちゃんの水彩イラスト" loading="lazy" />
+          </div>
+          <div class="eh-text eh-end">
+            <p class="eh-owari">おわり</p>
+            <p>あなたが出会った「GOODLUCKの不思議」も、<br />この物語に加わるかもしれません。🍀</p>
+            <p>不思議な出来事のご報告や、GOODLUCKへのご相談は、公式LINEからどうぞ。</p>
+            <img class="qr" src="assets/line-qr-s107315227.jpg" alt="公式LINEのQRコード" loading="lazy" />
+            <p style="margin-top:14px">
+              <a class="btn btn-line" href="https://lin.ee/SzAqWNC" target="_blank" rel="noopener">公式LINEを開く</a>
+            </p>
+            <div class="eh-actions">
+              <button type="button" class="btn btn-ghost" id="ehRestart">はじめから読む</button>
+              <button type="button" class="btn btn-navy" data-ehon-close>HPにもどる</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="ehon-nav">
+        <button type="button" class="eh-prev" id="ehPrev">← まえのページ</button>
+        <span class="eh-dots" id="ehDots">1 / 13</span>
+        <button type="button" class="eh-next" id="ehNext">つぎのページ →</button>
+      </div>
+    </div>
+
+    <!-- lightbox -->
+    <dialog id="lightbox" aria-label="ギャラリー拡大表示">
+      <img id="lbImg" alt="" />
+      <div class="lb-cap"><span id="lbCap"></span><button type="button" id="lbClose">閉じる</button></div>
+    </dialog>
+
+    <script src="assets/hatch-maps.js"></script>
+    <script src="assets/map_helpers.js"></script>
+    <script>
+      (function(){
+        "use strict";
+        /* mobile menu */
+        var btn=document.getElementById("menuBtn"), nav=document.getElementById("mobileNav");
+        btn.addEventListener("click",function(){
+          var open=nav.classList.toggle("open");
+          btn.setAttribute("aria-expanded", open?"true":"false");
+        });
+        nav.addEventListener("click",function(e){
+          if(e.target.tagName==="A"){ nav.classList.remove("open"); btn.setAttribute("aria-expanded","false"); }
+        });
+
+        /* fee simulator */
+        var startDateEl=document.getElementById("simStartDate"),
+            startTimeEl=document.getElementById("simStartTime"),
+            endDateEl=document.getElementById("simEndDate"),
+            endTimeEl=document.getElementById("simEndTime"),
+            peopleEl=document.getElementById("simPeople"),
+            segOff=document.getElementById("segSalonOff"), segOn=document.getElementById("segSalonOn"),
+            warn=document.getElementById("simWarn"),
+            warnMin=document.getElementById("simWarnMin"),
+            warnRange=document.getElementById("simWarnRange"),
+            periodEl=document.getElementById("simPeriod"), durEl=document.getElementById("simDur"),
+            dayRow=document.getElementById("simDayRow"), dayLbl=document.getElementById("simDayLbl"), dayAmtEl=document.getElementById("simDayAmt"),
+            nightRow=document.getElementById("simNightRow"), nightLbl=document.getElementById("simNightLbl"), nightAmtEl=document.getElementById("simNightAmt"),
+            pplDayRow=document.getElementById("simPplDayRow"), pplDayLbl=document.getElementById("simPplDayLbl"), pplDayAmtEl=document.getElementById("simPplDayAmt"),
+            pplNightRow=document.getElementById("simPplNightRow"), pplNightLbl=document.getElementById("simPplNightLbl"), pplNightAmtEl=document.getElementById("simPplNightAmt"),
+            salonRow=document.getElementById("simSalonRow"), salonLbl=document.getElementById("simSalonLbl"), salonEl=document.getElementById("simSalonAmt"),
+            totalEl=document.getElementById("simTotal");
+        var salon=false;
+        function curLang(){ return document.documentElement.getAttribute("data-lang")||"ja"; }
+        function pad2(n){ return (n<10?"0":"")+n; }
+        var MON_EN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+        var SIM_STR={
+          ja:{yen:function(n){return n.toLocaleString("ja-JP")+"円";},hrs:function(h){return (h%1===0?h:h.toFixed(1))+"時間";},dayBase:function(h){return "通常料金（1,000円 × "+SIM_STR.ja.hrs(h)+"）";},nightBase:function(h){return "時間外料金（2,000円 × "+SIM_STR.ja.hrs(h)+"）";},pplNight:function(n){return "人数追加料金・時間外分（11人目から1人 1,000円 × "+n+"人）";},pplDay:function(p){return "人数追加料金・通常分（"+(p<=10?"10人まで追加なし":(p<=20?"11〜20人":(p<=30?"21〜30人":(p<=50?"31〜50人":"50人以上は要相談"))))+"）";},salonPer:function(h){return "サロン仕様オプション（500円 × "+SIM_STR.ja.hrs(h)+"）";},salonFlat:function(){return "サロン仕様オプション（1利用 2,000円（上限））";},total:function(n){return n.toLocaleString("ja-JP")+"<small>円</small>";},fmtD:function(d){return (d.getMonth()+1)+"月"+d.getDate()+"日 "+pad2(d.getHours())+":"+pad2(d.getMinutes());},period:function(s,e){return SIM_STR.ja.fmtD(s)+" 〜 "+SIM_STR.ja.fmtD(e);},dur:function(h){return "合計 "+SIM_STR.ja.hrs(h);}},
+          en:{yen:function(n){return "¥"+n.toLocaleString("en-US");},hrs:function(h){return (h%1===0?h:h.toFixed(1))+" hr";},dayBase:function(h){return "Regular fee (¥1,000 × "+SIM_STR.en.hrs(h)+")";},nightBase:function(h){return "After-hours fee (¥2,000 × "+SIM_STR.en.hrs(h)+")";},pplNight:function(n){return "Extra guests – after hours (¥1,000 × "+n+" people, from the 11th person)";},pplDay:function(p){return "Extra guests – regular ("+(p<=10?"none for up to 10 people":(p<=20?"11–20 people":(p<=30?"21–30 people":(p<=50?"31–50 people":"over 50: please ask"))))+")";},salonPer:function(h){return "Salon option (¥500 × "+SIM_STR.en.hrs(h)+")";},salonFlat:function(){return "Salon option (flat ¥2,000 cap)";},total:function(n){return "¥"+n.toLocaleString("en-US");},fmtD:function(d){return MON_EN[d.getMonth()]+" "+d.getDate()+" "+pad2(d.getHours())+":"+pad2(d.getMinutes());},period:function(s,e){return SIM_STR.en.fmtD(s)+" – "+SIM_STR.en.fmtD(e);},dur:function(h){return "Total "+SIM_STR.en.hrs(h);}},
+          ko:{yen:function(n){return n.toLocaleString("ko-KR")+"엔";},hrs:function(h){return (h%1===0?h:h.toFixed(1))+"시간";},dayBase:function(h){return "통상 요금(1,000엔 × "+SIM_STR.ko.hrs(h)+")";},nightBase:function(h){return "시간 외 요금(2,000엔 × "+SIM_STR.ko.hrs(h)+")";},pplNight:function(n){return "인원 추가 요금·시간 외분(11번째부터 1인 1,000엔 × "+n+"명)";},pplDay:function(p){return "인원 추가 요금·통상분("+(p<=10?"10명까지 추가 없음":(p<=20?"11~20명":(p<=30?"21~30명":(p<=50?"31~50명":"50명 이상은 상담 필요"))))+")";},salonPer:function(h){return "살롱 사양 옵션(500엔 × "+SIM_STR.ko.hrs(h)+")";},salonFlat:function(){return "살롱 사양 옵션(1회 이용 2,000엔 상한)";},total:function(n){return n.toLocaleString("ko-KR")+"<small>엔</small>";},fmtD:function(d){return (d.getMonth()+1)+"월 "+d.getDate()+"일 "+pad2(d.getHours())+":"+pad2(d.getMinutes());},period:function(s,e){return SIM_STR.ko.fmtD(s)+" 〜 "+SIM_STR.ko.fmtD(e);},dur:function(h){return "합계 "+SIM_STR.ko.hrs(h);}},
+          zh:{yen:function(n){return n.toLocaleString("zh-CN")+"日元";},hrs:function(h){return (h%1===0?h:h.toFixed(1))+"小时";},dayBase:function(h){return "通常费用（1,000日元 × "+SIM_STR.zh.hrs(h)+"）";},nightBase:function(h){return "营业时间外费用（2,000日元 × "+SIM_STR.zh.hrs(h)+"）";},pplNight:function(n){return "人数追加费用·时间外部分（第11人起每人1,000日元 × "+n+"人）";},pplDay:function(p){return "人数追加费用·通常部分（"+(p<=10?"10人以内无追加":(p<=20?"11〜20人":(p<=30?"21〜30人":(p<=50?"31〜50人":"50人以上请咨询"))))+"）";},salonPer:function(h){return "沙龙规格选项（500日元 × "+SIM_STR.zh.hrs(h)+"）";},salonFlat:function(){return "沙龙规格选项（单次2,000日元封顶）";},total:function(n){return n.toLocaleString("zh-CN")+"<small>日元</small>";},fmtD:function(d){return (d.getMonth()+1)+"月"+d.getDate()+"日 "+pad2(d.getHours())+":"+pad2(d.getMinutes());},period:function(s,e){return SIM_STR.zh.fmtD(s)+" 〜 "+SIM_STR.zh.fmtD(e);},dur:function(h){return "总计 "+SIM_STR.zh.hrs(h);}}
+        };
+        function parseDT(dv,tv){
+          if(!dv||!tv) return null;
+          var d=new Date(dv+"T"+tv+":00");
+          return isNaN(d.getTime())?null:d;
+        }
+        function calc(){
+          var S=SIM_STR[curLang()];
+          var p=parseInt(peopleEl.value,10);
+          if(isNaN(p)||p<1){ p=1; }
+          var start=parseDT(startDateEl.value,startTimeEl.value),
+              end=parseDT(endDateEl.value,endTimeEl.value);
+          var valid=!!(start&&end&&end.getTime()>start.getTime());
+          var dayH=0,nightH=0,totalH=0;
+          if(valid){
+            var blocks=Math.ceil((end.getTime()-start.getTime())/1800000);
+            if(blocks>1440) blocks=1440;
+            totalH=blocks*0.5;
+            for(var i=0;i<blocks;i++){
+              var hr=new Date(start.getTime()+i*1800000).getHours();
+              if(hr>=7&&hr<23){ dayH+=0.5; } else { nightH+=0.5; }
+            }
+          }
+          var dayFee=1000*dayH, nightFee=2000*nightH;
+          dayRow.style.display=dayH>0?"":"none";
+          if(dayH>0){ dayLbl.textContent=S.dayBase(dayH); dayAmtEl.textContent=S.yen(dayFee); }
+          nightRow.style.display=nightH>0?"":"none";
+          if(nightH>0){ nightLbl.textContent=S.nightBase(nightH); nightAmtEl.textContent=S.yen(nightFee); }
+          var pplDayFee=0;
+          if(p>=11&&p<=20) pplDayFee=1000;
+          else if(p>=21&&p<=30) pplDayFee=2000;
+          else if(p>=31&&p<=50) pplDayFee=3000;
+          pplDayRow.style.display=dayH>0?"":"none";
+          if(dayH>0){ pplDayLbl.textContent=S.pplDay(p); pplDayAmtEl.textContent=S.yen(pplDayFee); }
+          var pplNightFee=Math.max(0,p-10)*1000;
+          pplNightRow.style.display=nightH>0?"":"none";
+          if(nightH>0){ pplNightLbl.textContent=S.pplNight(Math.max(0,p-10)); pplNightAmtEl.textContent=S.yen(pplNightFee); }
+          var salonFee=0;
+          if(salon&&totalH>0){
+            salonFee=Math.min(500*totalH,2000);
+            salonLbl.textContent=(500*totalH<=2000)?S.salonPer(totalH):S.salonFlat();
+            salonEl.textContent=S.yen(salonFee);
+            salonRow.style.display="";
+          }else{
+            salonRow.style.display="none";
+          }
+          periodEl.textContent=valid?S.period(start,end):"—";
+          durEl.textContent=valid?S.dur(totalH):"—";
+          warnRange.style.display=valid?"none":"block";
+          warnMin.style.display=(valid&&totalH<2)?"block":"none";
+          warn.style.display=(p>50&&dayH>0)?"block":"none";
+          totalEl.innerHTML=S.total(dayFee+nightFee+(dayH>0?pplDayFee:0)+(nightH>0?pplNightFee:0)+salonFee);
+        }
+        window.__simCalc=calc;
+        segOn.addEventListener("click",function(){ salon=true; segOn.classList.add("on"); segOff.classList.remove("on"); calc(); });
+        segOff.addEventListener("click",function(){ salon=false; segOff.classList.add("on"); segOn.classList.remove("on"); calc(); });
+        [startDateEl,startTimeEl,endDateEl,endTimeEl,peopleEl].forEach(function(el){
+          el.addEventListener("input",calc);
+          el.addEventListener("change",calc);
+        });
+        (function initDT(){
+          var now=new Date();
+          var iso=now.getFullYear()+"-"+pad2(now.getMonth()+1)+"-"+pad2(now.getDate());
+          startDateEl.value=iso; endDateEl.value=iso;
+          startTimeEl.value="13:00"; endTimeEl.value="17:00";
+        })();
+        calc();
+
+        /* gallery lightbox */
+        var dlg=document.getElementById("lightbox"), lbImg=document.getElementById("lbImg"), lbCap=document.getElementById("lbCap");
+        document.getElementById("galGrid").addEventListener("click",function(e){
+          var fig=e.target.closest("figure");
+          if(!fig) return;
+          var img=fig.querySelector("img"), cap=fig.querySelector("figcaption");
+          lbImg.src=img.src; lbImg.alt=img.alt;
+          lbCap.textContent=cap?cap.textContent:"";
+          if(typeof dlg.showModal==="function"){ dlg.showModal(); }
+        });
+        document.getElementById("lbClose").addEventListener("click",function(){ dlg.close(); });
+        dlg.addEventListener("click",function(e){ if(e.target===dlg) dlg.close(); });
+
+        /* picture book (ehon) */
+        var ehon=document.getElementById("ehon"),
+            ehPages=ehon.querySelectorAll(".ehon-page"),
+            ehStage=document.getElementById("ehonStage"),
+            ehPrev=document.getElementById("ehPrev"), ehNext=document.getElementById("ehNext"),
+            ehCount=document.getElementById("ehCount"), ehDots=document.getElementById("ehDots"),
+            ehCur=0;
+        function ehShow(i,dir){
+          ehCur=Math.max(0,Math.min(ehPages.length-1,i));
+          for(var k=0;k<ehPages.length;k++){
+            ehPages[k].classList.toggle("active",k===ehCur);
+            ehPages[k].classList.toggle("back",dir<0);
+          }
+          ehCount.textContent=(ehCur+1)+" / "+ehPages.length;
+          ehDots.textContent=(ehCur+1)+" / "+ehPages.length;
+          ehPrev.disabled=(ehCur===0);
+          ehNext.disabled=(ehCur===ehPages.length-1);
+          ehStage.scrollTop=0;
+        }
+        function ehOpen(){
+          ehon.classList.add("open");
+          document.body.style.overflow="hidden";
+          ehShow(0,1);
+          try{ history.replaceState(null,"","#ehon"); }catch(err){}
+        }
+        function ehClose(){
+          ehon.classList.remove("open");
+          document.body.style.overflow="";
+          try{ history.replaceState(null,"","#ehon-entry"); }catch(err){}
+        }
+        document.getElementById("ehonOpen").addEventListener("click",ehOpen);
+        var ehClosers=ehon.querySelectorAll("[data-ehon-close]");
+        for(var ci=0;ci<ehClosers.length;ci++){ ehClosers[ci].addEventListener("click",ehClose); }
+        ehPrev.addEventListener("click",function(){ ehShow(ehCur-1,-1); });
+        ehNext.addEventListener("click",function(){ ehShow(ehCur+1,1); });
+        document.getElementById("ehRestart").addEventListener("click",function(){ ehShow(0,1); });
+        var ehTx=null;
+        ehStage.addEventListener("touchstart",function(e){ ehTx=e.changedTouches[0].clientX; },{passive:true});
+        ehStage.addEventListener("touchend",function(e){
+          if(ehTx===null) return;
+          var dx=e.changedTouches[0].clientX-ehTx; ehTx=null;
+          if(Math.abs(dx)<48) return;
+          if(dx<0) ehShow(ehCur+1,1); else ehShow(ehCur-1,-1);
+        },{passive:true});
+        document.addEventListener("keydown",function(e){
+          if(!ehon.classList.contains("open")) return;
+          if(e.key==="Escape") ehClose();
+          else if(e.key==="ArrowRight") ehShow(ehCur+1,1);
+          else if(e.key==="ArrowLeft") ehShow(ehCur-1,-1);
+        });
+        if(location.hash==="#ehon"){ ehOpen(); }
+
+        /* map */
+        var place={ venue:"レンタルスペース GOODLUCK", address:"国府市場331-3", locality:"岡山市中区", region:"岡山県", lat:34.6551456, lng:133.9195019 };
+        var dir=document.getElementById("dirLink");
+        var dirUrl=MapHelpers.mapsDirectionsUrl(place);
+        if(dirUrl) dir.href=dirUrl;
+        var fallback=document.getElementById("mapFallback");
+        function showFallback(){
+          document.getElementById("map").style.display="none";
+          fallback.style.display="block";
+        }
+        try{
+          MapHelpers.mountMap(document.getElementById("map"), { places:[place], baseStyle:"light" }, showFallback);
+        }catch(e){ showFallback(); }
+      })();
+    </script>
+    <script>
+      window.__T = Object.assign(window.__T || {}, {
+      '<span class="jp">レンタルスペース</span>':{en:`<span class="jp">Rental Space</span>`,ko:`<span class="jp">렌탈 스페이스</span>`,zh:`<span class="jp">租赁空间</span>`},
+      "特徴":{en:`Features`,ko:`특징`,zh:`特色`},
+      "施設・設備":{en:`Facilities & Equipment`,ko:`시설·설비`,zh:`设施·设备`},
+      "料金":{en:`Pricing`,ko:`요금`,zh:`价格`},
+      "ギャラリー":{en:`Gallery`,ko:`갤러리`,zh:`画廊`},
+      "オプション":{en:`Options`,ko:`옵션`,zh:`可选服务`},
+      "利用規約":{en:`Terms of Use`,ko:`이용약관`,zh:`使用条款`},
+      "アクセス":{en:`Access`,ko:`오시는 길`,zh:`交通`},
+      "ご利用の流れ・用途":{en:`How to Use & Uses`,ko:`이용 흐름·용도`,zh:`使用流程·用途`},
+      "オプション（個室・サロン仕様）":{en:`Options (Private Room / Salon)`,ko:`옵션(개인실·살롱 사양)`,zh:`可选服务（包间·沙龙规格）`},
+      "トークセン・シートエクステ":{en:`Tok Sen & Sheet Exte`,ko:`톡센·시트 익스테`,zh:`托克森·接发片`},
+      "お問い合わせ":{en:`Contact`,ko:`문의`,zh:`联系我们`},
+      "公式LINEで相談":{en:`Ask on LINE`,ko:`LINE으로 상담`,zh:`通过LINE咨询`},
+      "地図を見る":{en:`View map`,ko:`지도 보기`,zh:`查看地图`},
+      '心の癒しを、<br>明日の<span class="hl">元気</span>に。':{en:`Healing for your heart,<br>tomorrow's <span class="hl">energy</span>.`,ko:`마음의 치유를,<br>내일의 <span class="hl">활력</span>으로.`,zh:`治愈心灵，<br>为明天注入<span class="hl">活力</span>。`},
+      "心の疲れを取り、心が元気になっていただけるスペースを——そんな想いでオープンした、80㎡・約50畳の完全プライベートルームです。楽器演奏からレッスン、会議、パーティーまで、さまざまな用途にご利用いただけます。":{en:`We opened this fully private 80㎡ (about 50 tatami mats) room with one wish: to ease the tiredness of your heart and help you feel refreshed. From musical instrument practice to lessons, meetings and parties, it suits a wide variety of uses.`,ko:`마음의 피로를 풀고, 마음이 활기를 되찾을 수 있는 공간을——그런 마음으로 문을 연 80㎡·약 50조의 완전 프라이빗 룸입니다. 악기 연주부터 레슨, 회의, 파티까지 다양한 용도로 이용하실 수 있습니다.`,zh:`为了舒缓心灵的疲惫、让心情重新充满活力——怀着这样的心意，我们开设了这间80㎡·约50张榻榻米的完全私密空间。从乐器演奏到课程、会议、派对，适合多种用途。`},
+      "営業時間 7:00〜23:00":{en:`Open 7:00–23:00`,ko:`영업시간 7:00~23:00`,zh:`营业时间 7:00〜23:00`},
+      "無料駐車場 5台分":{en:`Free parking for 5 cars`,ko:`무료 주차장 5대분`,zh:`免费停车场（5辆车）`},
+      "公式LINEで問い合わせる":{en:`Contact us on LINE`,ko:`LINE으로 문의하기`,zh:`通过LINE咨询`},
+      "料金を見る":{en:`See pricing`,ko:`요금 보기`,zh:`查看价格`},
+      "お知らせ":{en:`Notice`,ko:`공지`,zh:`通知`},
+      "ご予約・空き状況につきましては、<strong>公式LINE</strong>よりお気軽にお問い合わせください。日時やご利用内容によってご案内できる場合がございますので、まずはお気軽にご相談ください。":{en:`For reservations and availability, please feel free to contact us via our <strong>official LINE</strong>. Depending on the date, time and type of use, we may be able to accommodate you, so please don't hesitate to ask.`,ko:`예약 및 빈자리 현황은 <strong>공식 LINE</strong>으로 편하게 문의해 주세요. 날짜와 이용 내용에 따라 안내해 드릴 수 있는 경우가 있으니, 우선 편하게 상담해 주세요.`,zh:`关于预约和空位情况，请通过<strong>官方LINE</strong>随时咨询。根据日期和使用内容，有时可以为您安排，请先随时与我们联系。`},
+      '「心の癒し」「心の元気を明日に」<br>この想いを<span class="hl">皆様に届けたい</span>。':{en:`"Healing for the heart" and "energy for tomorrow" —<br>we want to <span class="hl">share this wish with everyone</span>.`,ko:`「마음의 치유」「마음의 활력을 내일로」<br>이 마음을 <span class="hl">여러분께 전하고 싶습니다</span>.`,zh:`“治愈心灵”“把心灵的活力带到明天”<br>我们想把这份心意<span class="hl">传递给每一位客人</span>。`},
+      "利用後の片付けをセルフサービスにてお願いすることで、低価格でありながらハイクオリティ・充実した設備のご提供が可能になりました。持ち込み可能で、備え付けのもの以外のレイアウトも自由自在です。":{en:`By asking guests to tidy up after themselves, we can offer high quality and well-equipped facilities at a low price. You may bring your own items, and the layout can be arranged freely beyond the built-in furnishings.`,ko:`이용 후 정리를 셀프서비스로 부탁드림으로써, 저렴한 가격에도 고품질·충실한 설비를 제공할 수 있게 되었습니다. 반입이 가능하며, 비치된 것 이외의 레이아웃도 자유롭게 꾸밀 수 있습니다.`,zh:`通过请客人在使用后自行整理，我们得以以低廉的价格提供高品质、设备齐全的空间。可以自带物品，除固定设施外的布局也可自由安排。`},
+      "GOODLUCKの特徴":{en:`Why GOODLUCK`,ko:`GOODLUCK의 특징`,zh:`GOODLUCK的特色`},
+      "低価格 × ハイクオリティ":{en:`Low Price × High Quality`,ko:`저렴한 가격 × 고품질`,zh:`低价格 × 高品质`},
+      "10人まで何人でも一律1,000円／1時間。片付けセルフ制でコストを抑え、充実した設備をご提供します。":{en:`A flat ¥1,000 per hour for any group of up to 10 people. Our self-tidying system keeps costs down while we provide well-equipped facilities.`,ko:`10명까지 인원에 상관없이 일률 1,000엔/1시간. 정리 셀프제로 비용을 절감하고 충실한 설비를 제공합니다.`,zh:`10人以内无论人数多少，一律1,000日元/1小时。采用自助整理制度降低成本，同时提供完善的设备。`},
+      "防音施工ルーム":{en:`Soundproof Room`,ko:`방음 시공 룸`,zh:`隔音施工房间`},
+      "防音設備を備えたルームですので、楽器の演奏も可能です。YAMAHAアップライトピアノも常設しています。ただし、20時以降の楽器演奏は、サイレンサー（消音器）をご使用いただくなど、音量へのご配慮をお願いいたします。":{en:`The room is soundproofed, so you can play musical instruments. A YAMAHA upright piano is also permanently installed. However, for instrument playing after 20:00, please be considerate of the volume, for example by using a silencer (mute).`,ko:`방음 설비를 갖춘 룸이므로 악기 연주도 가능합니다. YAMAHA 업라이트 피아노도 상설되어 있습니다. 다만 20시 이후의 악기 연주는 사일렌서(소음기)를 사용하시는 등 음량에 배려해 주시기 바랍니다.`,zh:`房间配备隔音设备，可以演奏乐器。还常设YAMAHA立式钢琴。但20:00以后演奏乐器时，请使用静音器等，注意控制音量。`},
+      "完全プライベートルーム":{en:`Fully Private Room`,ko:`완전 프라이빗 룸`,zh:`完全私密空间`},
+      "広々80㎡（24坪・約50畳）をまるごと貸し切り。周りを気にせず、集中できる空間です。":{en:`Rent the whole spacious 80㎡ (24 tsubo, about 50 tatami mats). A space where you can concentrate without worrying about others.`,ko:`넓은 80㎡(24평·약 50조)를 통째로 대여. 주변을 신경 쓰지 않고 집중할 수 있는 공간입니다.`,zh:`整间租用宽敞的80㎡（24坪·约50张榻榻米）。可以不受周围影响、专心使用的空间。`},
+      "本格派にも選ばれる卓球環境":{en:`Table Tennis Chosen by Serious Players`,ko:`본격파도 선택하는 탁구 환경`,zh:`深受专业选手青睐的乒乓球环境`},
+      "卓球台2台（車椅子対応・バンビ対応）完備。ラージボールの全国大会出場選手もお忍びで練習に訪れる、集中できる貸し切り空間です。":{en:`Two table tennis tables (wheelchair-accessible and Bambino-compatible). Even national tournament players in large-ball table tennis visit quietly to practice in this private, focused space.`,ko:`탁구대 2대(휠체어 대응·밤비 대응) 완비. 라지볼 전국대회 출전 선수도 몰래 연습하러 찾아오는, 집중할 수 있는 대여 공간입니다.`,zh:`配备2张乒乓球台（支持轮椅·Bambi）。这是一个可以专心练习的包场空间，连大球全国大赛参赛选手也会悄悄前来练习。`},
+      "レイアウト自由・持ち込みOK":{en:`Flexible Layout · Bring Your Own Items`,ko:`레이아웃 자유·반입 OK`,zh:`布局自由·可自带物品`},
+      "備え付け以外のレイアウトも自由自在。用途に合わせて空間をアレンジできます（原状回復をお願いしています）。":{en:`Layouts beyond the built-in furnishings are also completely flexible. Arrange the space to suit your purpose (please restore it to its original state afterwards).`,ko:`비치된 것 이외의 레이아웃도 자유자재. 용도에 맞게 공간을 꾸밀 수 있습니다(원상 회복을 부탁드립니다).`,zh:`除固定设施外的布局也可自由安排。可根据用途布置空间（请在使用后恢复原状）。`},
+      "施設紹介・設備":{en:`Facilities & Equipment`,ko:`시설 소개·설비`,zh:`设施介绍·设备`},
+      "広々80㎡の完全プライベートルーム。フロア内にWCもございます。":{en:`A spacious 80㎡ fully private room. There is also a restroom on the floor.`,ko:`넓은 80㎡의 완전 프라이빗 룸. 플로어 안에 화장실도 있습니다.`,zh:`宽敞的80㎡完全私密空间。楼层内设有卫生间。`},
+      "50<em>名まで</em>":{en:`50<em> guests max</em>`,ko:`50<em>명까지</em>`,zh:`50<em>人以内</em>`},
+      "5<em>台分</em>":{en:`5<em> cars</em>`,ko:`5<em>대분</em>`,zh:`5<em>辆</em>`},
+      "広さ（24坪・約50畳）":{en:`Floor area (24 tsubo · about 50 tatami)`,ko:`넓이(24평·약 50조)`,zh:`面积（24坪·约50张榻榻米）`},
+      "ご利用人数（50人以上は要相談）":{en:`Capacity (over 50 people: please ask)`,ko:`이용 인원(50명 이상은 상담 필요)`,zh:`使用人数（50人以上请咨询）`},
+      "営業時間（最低2時間〜）":{en:`Opening hours (minimum 2 hours)`,ko:`영업시간(최소 2시간~)`,zh:`营业时间（最少2小时起）`},
+      "無料駐車場（普通車）":{en:`Free parking (standard cars)`,ko:`무료 주차장(일반 차량)`,zh:`免费停车场（普通车辆）`},
+      '設備・備品 <span class="gold">Equipment</span>':{en:`Facilities & Equipment <span class="gold">Equipment</span>`,ko:`설비·비품 <span class="gold">Equipment</span>`,zh:`设备·备品 <span class="gold">Equipment</span>`},
+      "鏡（4.6m × 1.8m）":{en:`Mirror (4.6 m × 1.8 m)`,ko:`거울(4.6m × 1.8m)`,zh:`镜子（4.6m × 1.8m）`},
+      "スクリーン（4K・100インチ）":{en:`Screen (4K · 100-inch)`,ko:`스크린(4K·100인치)`,zh:`屏幕（4K·100英寸）`},
+      "YAMAHA アップライトピアノ":{en:`YAMAHA upright piano`,ko:`YAMAHA 업라이트 피아노`,zh:`YAMAHA立式钢琴`},
+      "ホワイトボード":{en:`Whiteboard`,ko:`화이트보드`,zh:`白板`},
+      "テーブル（3人掛 6台）・イス・座卓":{en:`Tables (6 × 3-seater) · chairs · low tables`,ko:`테이블(3인용 6대)·의자·좌탁`,zh:`桌子（3人桌6张）·椅子·矮桌`},
+      "卓球台 2台（車椅子対応・バンビ対応）":{en:`2 table tennis tables (wheelchair-accessible · Bambino)`,ko:`탁구대 2대(휠체어 대응·밤비 대응)`,zh:`乒乓球台2张（支持轮椅·Bambi）`},
+      "マッサージチェア":{en:`Massage chair`,ko:`마사지 체어`,zh:`按摩椅`},
+      "アーケードゲーム（501種類）":{en:`Arcade games (501 titles)`,ko:`아케이드 게임(501종)`,zh:`街机游戏（501种）`},
+      "エアコン・電源コードなど無料完備":{en:`Air conditioning, power cords and more provided free`,ko:`에어컨·전원 코드 등 무료 완비`,zh:`空调·电源线等免费配备`},
+      "WC":{en:`Restroom (WC)`,ko:`화장실(WC)`,zh:`卫生间（WC）`},
+      "プロジェクターの貸し出し（有料）":{en:`Projector rental (paid)`,ko:`프로젝터 대여(유료)`,zh:`投影仪租借（收费）`},
+      "※防音室から漏れるような大音量での使用は、音量の調整・利用時間の制限等をさせていただく場合がございます。※20時以降の楽器演奏は、サイレンサー（消音器）のご使用など、音量へのご配慮をお願いいたします。※現地決済をされる方は、お釣りのないようご準備をお願いいたします。※5台以上でお越しの際は、駐車方法をお伝えさせていただきます。":{en:`※ If sound leaks from the soundproof room due to very loud use, we may ask you to adjust the volume or limit your usage time. ※ For instrument playing after 20:00, please be considerate of the volume, such as by using a silencer (mute). ※ If paying on site, please prepare the exact amount so no change is needed. ※ If arriving with more than 5 cars, we will explain how to park.`,ko:`※ 방음실에서 새어 나갈 정도의 큰 음량으로 사용하실 경우, 음량 조정·이용 시간 제한 등을 부탁드릴 수 있습니다. ※ 20시 이후의 악기 연주는 사일렌서(소음기) 사용 등 음량에 배려해 주시기 바랍니다. ※ 현장 결제를 하시는 분은 거스름돈이 필요 없도록 준비해 주시기 바랍니다. ※ 5대 이상으로 오시는 경우 주차 방법을 안내해 드립니다.`,zh:`※ 如果使用音量过大、声音漏出隔音室，我们可能会请您调整音量或限制使用时间。※ 20:00以后演奏乐器时，请使用静音器等，注意控制音量。※ 现场付款时，请准备好正好的金额，以免找零。※ 开5辆以上车前来时，我们会告知停车方法。`}
+      });
+    </script>
+    <script>
+      window.__T = Object.assign(window.__T || {}, {
+      "最低ご利用時間は2時間です（以降30分単位で予約可能）。":{en:`The minimum rental time is 2 hours (reservations in 30-minute units thereafter).`,ko:`최소 이용 시간은 2시간입니다(이후 30분 단위로 예약 가능).`,zh:`最短使用时间为2小时（之后可按30分钟为单位预约）。`},
+      '1,000<span class="yen">円</span> <small>/ 1時間</small>':{en:`¥1,000 <small>/ hour</small>`,ko:`1,000<span class="yen">엔</span> <small>/ 1시간</small>`,zh:`1,000<span class="yen">日元</span> <small>/ 1小时</small>`},
+      "基本料金（10人まで何人でも一律）":{en:`Base fee (flat rate for up to 10 people)`,ko:`기본 요금(10명까지 인원에 상관없이 일률)`,zh:`基本费用（10人以内一律）`},
+      "<strong>営業時間 7:00〜23:00</strong> 時間外（23:00〜翌7:00）は 2,000円／1時間":{en:`<strong>Opening hours 7:00–23:00</strong> After hours (23:00–7:00): ¥2,000 / hour`,ko:`<strong>영업시간 7:00~23:00</strong> 시간 외(23:00~다음 날 7:00)는 2,000엔/1시간`,zh:`<strong>营业时间 7:00〜23:00</strong> 营业时间外（23:00〜次日7:00）为2,000日元/1小时`},
+      "ご利用人数":{en:`Group size`,ko:`이용 인원`,zh:`使用人数`},
+      "10人まで":{en:`Up to 10 people`,ko:`10명까지`,zh:`10人以内`},
+      "1,000円／1時間（基本料金）":{en:`¥1,000 / hour (base fee)`,ko:`1,000엔/1시간(기본 요금)`,zh:`1,000日元/1小时（基本费用）`},
+      "11人〜20人":{en:`11–20 people`,ko:`11명~20명`,zh:`11〜20人`},
+      '基本料金 <span class="nw">＋ 1,000円</span>':{en:`Base fee <span class="nw">+ ¥1,000</span>`,ko:`기본 요금 <span class="nw">+ 1,000엔</span>`,zh:`基本费用 <span class="nw">＋ 1,000日元</span>`},
+      "21人〜30人":{en:`21–30 people`,ko:`21명~30명`,zh:`21〜30人`},
+      '基本料金 <span class="nw">＋ 2,000円</span>':{en:`Base fee <span class="nw">+ ¥2,000</span>`,ko:`기본 요금 <span class="nw">+ 2,000엔</span>`,zh:`基本费用 <span class="nw">＋ 2,000日元</span>`},
+      "31人〜50人":{en:`31–50 people`,ko:`31명~50명`,zh:`31〜50人`},
+      '基本料金 <span class="nw">＋ 3,000円</span>':{en:`Base fee <span class="nw">+ ¥3,000</span>`,ko:`기본 요금 <span class="nw">+ 3,000엔</span>`,zh:`基本费用 <span class="nw">＋ 3,000日元</span>`},
+      "50人以上":{en:`Over 50 people`,ko:`50명 이상`,zh:`50人以上`},
+      "ご見学後、要相談":{en:`Please ask after a viewing`,ko:`견학 후 상담 필요`,zh:`参观后协商`},
+      "※人数には<strong>お子様も含まれます</strong>。※ご予約の際は、ご利用人数を必ずお知らせください。予約時にお知らせいただいた人数より実際のご利用人数が多かった場合は、別途追加料金のお支払いをお願いいたします。ご連絡がないまま11人以上でご利用の場合も、規定料金と別途追加料金のお支払いをお願いいたします。":{en:`※ <strong>Children are included</strong> in the headcount. ※ Please always tell us your group size when booking. If the actual number of guests exceeds the number given at booking, an additional fee will apply. If 11 or more people use the space without prior notice, the standard fee plus an additional fee will also apply.`,ko:`※ 인원에는 <strong>어린이도 포함됩니다</strong>. ※ 예약 시 이용 인원을 반드시 알려 주세요. 예약 시 알려 주신 인원보다 실제 이용 인원이 많은 경우, 별도의 추가 요금을 지불해 주셔야 합니다. 연락 없이 11명 이상으로 이용하시는 경우에도 규정 요금과 별도의 추가 요금을 지불해 주셔야 합니다.`,zh:`※ 人数<strong>包括儿童</strong>。※ 预约时请务必告知使用人数。如果实际使用人数多于预约时告知的人数，需要另行支付追加费用。未联系而以11人以上使用时，也需要支付规定费用和追加费用。`},
+      "時間外料金（23:00〜翌7:00）":{en:`After-hours fee (23:00–7:00)`,ko:`시간 외 요금(23:00~다음 날 7:00)`,zh:`营业时间外费用（23:00〜次日7:00）`},
+      "2,000<small>円</small>／1時間<small>（10人まで）</small>":{en:`¥2,000<small> / hour (up to 10 people)</small>`,ko:`2,000<small>엔</small>/1시간<small>(10명까지)</small>`,zh:`2,000<small>日元</small>/1小时<small>（10人以内）</small>`},
+      '11人目からは1人につき1,000円の追加料金（利用時間は関係なく）。時間外のご利用は、事前に運営者との面談と本規約への同意が必要です。詳しくは<a href="#rules">利用規約</a>をご覧ください。':{en:`From the 11th person, an extra ¥1,000 per person applies (regardless of hours). After-hours use requires a prior meeting with the operator and agreement to these terms. See the <a href="#rules">Terms of Use</a> for details.`,ko:`11번째부터는 1인당 1,000엔의 추가 요금이 부과됩니다(이용 시간과 무관). 시간 외 이용은 사전에 운영자와의 면담과 본 약관에 대한 동의가 필요합니다. 자세한 내용은 <a href="#rules">이용약관</a>을 확인해 주세요.`,zh:`第11人起，每人追加1,000日元（与使用时间无关）。营业时间外使用需要事先与运营者面谈并同意本条款。详情请查看<a href="#rules">使用条款</a>。`},
+      "オプション：個室・サロン仕様":{en:`Option: Private Room / Salon Setup`,ko:`옵션: 개인실·살롱 사양`,zh:`可选服务：包间·沙龙规格`},
+      '<span class="nw">＋500<small>円</small>／1時間</span> <small>または</small> <span class="nw">＋2,000<small>円</small>／1利用</span>':{en:`<span class="nw">+¥500<small> / hour</small></span> <small>or</small> <span class="nw">+¥2,000<small> / visit</small></span>`,ko:`<span class="nw">+500<small>엔</small>/1시간</span> <small>또는</small> <span class="nw">+2,000<small>엔</small>/1회 이용</span>`,zh:`<span class="nw">＋500<small>日元</small>/1小时</span> <small>或</small> <span class="nw">＋2,000<small>日元</small>/1次</span>`},
+      'ご利用時間に応じて、いずれか低い方の料金を適用いたします。詳しくは<a href="#option">オプションのご案内</a>へ。':{en:`Whichever is lower for your hours will be applied. See the <a href="#option">option guide</a> for details.`,ko:`이용 시간에 따라 더 낮은 쪽의 요금이 적용됩니다. 자세한 내용은 <a href="#option">옵션 안내</a>를 확인해 주세요.`,zh:`根据使用时间，适用较低的一方费用。详情请查看<a href="#option">可选服务介绍</a>。`},
+      "スタッフ対応料":{en:`Staff Handling Fee`,ko:`스태프 대응료`,zh:`工作人员处理费`},
+      "3,000<small>円</small>":{en:`¥3,000`,ko:`3,000<small>엔</small>`,zh:`3,000<small>日元</small>`},
+      "お支払い忘れ・不足等でスタッフの追加対応が必要となった場合、または片付け・清掃・原状回復の不備により次のご利用の方からクレームがあった場合に申し受ける場合があります。":{en:`This may be charged when extra staff work is required due to forgotten or insufficient payment, or when the next guests complain because of inadequate tidying, cleaning or restoration.`,ko:`지불 누락·부족 등으로 스태프의 추가 대응이 필요해진 경우, 또는 정리·청소·원상 회복의 미비로 다음 이용객으로부터 클레임이 발생한 경우에 받을 수 있습니다.`,zh:`因忘记付款、金额不足等需要工作人员追加处理时，或因整理、清洁、恢复原状不到位而收到下一位客人的投诉时，可能会收取此费用。`},
+      "料金の例":{en:`Price Example`,ko:`요금 예시`,zh:`价格示例`},
+      "18人で4時間 ＝ 5,000<small>円</small>":{en:`18 people × 4 hours = ¥5,000`,ko:`18명 4시간 = 5,000<small>엔</small>`,zh:`18人使用4小时 ＝ 5,000<small>日元</small>`},
+      "基本料金 4,000円（1,000円×4時間）＋ 人数追加料金 1,000円（11〜20人）＝ 5,000円":{en:`Base fee ¥4,000 (¥1,000 × 4 hours) + extra guests ¥1,000 (11–20 people) = ¥5,000`,ko:`기본 요금 4,000엔(1,000엔×4시간) + 인원 추가 요금 1,000엔(11~20명) = 5,000엔`,zh:`基本费用4,000日元（1,000日元×4小时）＋人数追加费用1,000日元（11〜20人）＝5,000日元`},
+      "料金シミュレーター":{en:`Price Simulator`,ko:`요금 시뮬레이터`,zh:`价格模拟器`},
+      "料金シミュレーション":{en:`Price Simulator`,ko:`요금 시뮬레이션`,zh:`费用模拟`},
+      "時間と人数を選ぶだけで、目安の合計料金が分かります。":{en:`Just choose your hours and group size to see an estimated total.`,ko:`시간과 인원을 선택하기만 하면 예상 합계 요금을 알 수 있습니다.`,zh:`只需选择时间和人数，即可查看大致的总费用。`},
+      "ご利用人数（お子様含む）":{en:`Number of guests (including children)`,ko:`이용 인원(어린이 포함)`,zh:`使用人数（包括儿童）`},
+      "開始と終了の日時と人数を選ぶだけで、通常料金と時間外料金を合算した目安の合計が分かります。":{en:`Just pick your start and end date/time and group size to see an estimated total, with regular and after-hours rates combined.`,ko:`시작과 종료 일시, 인원을 선택하기만 하면 통상 요금과 시간 외 요금을 합산한 예상 합계를 알 수 있습니다.`,zh:`只需选择开始和结束的日期时间与人数，即可查看通常费用与营业时间外费用合计后的预估总价。`},
+      "ご利用開始":{en:`Start`,ko:`이용 시작`,zh:`开始`},
+      "ご利用終了":{en:`End`,ko:`이용 종료`,zh:`结束`},
+      "終了日時は開始日時より後の日時を選んでください。":{en:`Please choose an end date/time that is after the start date/time.`,ko:`종료 일시는 시작 일시보다 뒤의 일시를 선택해 주세요.`,zh:`请选择晚于开始日期时间的结束日期时间。`},
+      "最低ご利用時間は2時間です。2時間以上になるよう、終了日時をご確認ください。":{en:`The minimum rental time is 2 hours. Please adjust the end date/time so the booking is at least 2 hours.`,ko:`최소 이용 시간은 2시간입니다. 2시간 이상이 되도록 종료 일시를 확인해 주세요.`,zh:`最短使用时间为2小时。请确认结束日期时间，使时长达到2小时以上。`},
+      "※シミュレーションは目安です。通常（7:00〜23:00）と時間外（23:00〜翌7:00）にまたがるご利用は、それぞれの時間帯の料金で計算して合算します。人数追加料金は、通常分は人数に応じた金額、時間外分は「11人目から1人につき1,000円」で計算しています。サロン仕様は「＋500円／1時間」と「＋2,000円／1利用」の低い方を適用しています。実際の料金・空き状況は公式LINEでご確認ください。":{en:`※ This simulation is an estimate. Bookings spanning regular hours (7:00–23:00) and after hours (23:00–7:00) are calculated at each rate and combined. Extra-guest fees use the per-group amount for regular hours and ¥1,000 per person from the 11th person for after hours. The salon option applies the lower of +¥500/hour and +¥2,000/visit. Please confirm actual fees and availability via official LINE.`,ko:`※ 시뮬레이션은 예상 금액입니다. 통상(7:00~23:00)과 시간 외(23:00~다음 날 7:00)에 걸치는 이용은 각 시간대의 요금으로 계산해 합산합니다. 인원 추가 요금은 통상분은 인원에 따른 금액, 시간 외분은 '11번째부터 1인당 1,000엔'으로 계산합니다. 살롱 사양은 '+500엔/1시간'과 '+2,000엔/1회 이용' 중 낮은 쪽을 적용합니다. 실제 요금·빈자리 현황은 공식 LINE에서 확인해 주세요.`,zh:`※ 模拟结果仅供参考。跨越通常时段（7:00〜23:00）与营业时间外（23:00〜次日7:00）的使用，将按各时段费率分别计算后合计。人数追加费用：通常部分按人数档位金额计算，时间外部分按"第11人起每人1,000日元"计算。沙龙规格适用"＋500日元/1小时"与"＋2,000日元/1次"中较低的一方。实际费用和空位情况请通过官方LINE确认。`},
+      "時間帯":{en:`Time slot`,ko:`시간대`,zh:`时段`},
+      "通常（7:00〜23:00）":{en:`Regular (7:00–23:00)`,ko:`일반(7:00~23:00)`,zh:`通常（7:00〜23:00）`},
+      "時間外（23:00〜翌7:00）":{en:`After hours (23:00–7:00)`,ko:`시간 외(23:00~다음 날 7:00)`,zh:`营业时间外（23:00〜次日7:00）`},
+      "個室・サロン仕様オプション":{en:`Private room / salon option`,ko:`개인실·살롱 사양 옵션`,zh:`包间·沙龙规格选项`},
+      "利用しない":{en:`No`,ko:`이용 안 함`,zh:`不使用`},
+      "利用する":{en:`Yes`,ko:`이용함`,zh:`使用`},
+      "50人を超える人数でのご利用は、ご見学のうえ要相談となります。公式LINEよりお問い合わせください。":{en:`For groups of more than 50 people, please arrange a viewing and consult us. Contact us via official LINE.`,ko:`50명을 초과하는 인원으로 이용하실 경우, 견학 후 상담이 필요합니다. 공식 LINE으로 문의해 주세요.`,zh:`超过50人使用时，需要参观后协商。请通过官方LINE咨询。`},
+      "合計（目安）":{en:`Total (estimate)`,ko:`합계(예상)`,zh:`合计（预估）`},
+      "※シミュレーションは目安です。時間外の人数追加は「11人目から1人につき1,000円」で計算しています。サロン仕様は「＋500円／1時間」と「＋2,000円／1利用」の低い方を適用しています。実際の料金・空き状況は公式LINEでご確認ください。":{en:`※ This simulation is an estimate. After-hours extra guests are calculated at ¥1,000 per person from the 11th person. The salon option applies the lower of +¥500/hour and +¥2,000/visit. Please confirm actual fees and availability via official LINE.`,ko:`※ 시뮬레이션은 예상 금액입니다. 시간 외 인원 추가는 '11번째부터 1인당 1,000엔'으로 계산합니다. 살롱 사양은 '+500엔/1시간'과 '+2,000엔/1회 이용' 중 낮은 쪽을 적용합니다. 실제 요금·빈자리 현황은 공식 LINE에서 확인해 주세요.`,zh:`※ 模拟结果仅供参考。营业时间外的人数追加按“第11人起每人1,000日元”计算。沙龙规格适用“＋500日元/1小时”与“＋2,000日元/1次”中较低的一方。实际费用和空位情况请通过官方LINE确认。`},
+      "ご利用の流れ・用途例":{en:`How to Use & Examples`,ko:`이용 흐름·용도 예시`,zh:`使用流程·用途示例`},
+      "公式LINEでお問い合わせ":{en:`Contact us via official LINE`,ko:`공식 LINE으로 문의`,zh:`通过官方LINE咨询`},
+      "ご希望の日時・人数・用途を公式LINEからお知らせください。現在、新規のご予約は公式LINEでのご相談のみ承っています。":{en:`Let us know your preferred date, time, group size and purpose via official LINE. New reservations are currently accepted by consultation on official LINE only.`,ko:`희망하시는 날짜·시간·인원·용도를 공식 LINE으로 알려 주세요. 현재 신규 예약은 공식 LINE 상담으로만 접수하고 있습니다.`,zh:`请通过官方LINE告知希望的日期、人数和用途。目前新预约仅通过官方LINE咨询受理。`},
+      "日程・人数の確定":{en:`Confirm date & group size`,ko:`일정·인원 확정`,zh:`确定日期和人数`},
+      "空き状況を確認し、ご予約が確定します。ご利用人数（お子様含む）を必ずお知らせください。特別なご利用・貸し切り・定期利用もご相談ください。":{en:`We check availability and confirm your reservation. Please be sure to tell us the number of guests (including children). Special uses, full buyouts and regular use can also be discussed.`,ko:`빈자리 현황을 확인하고 예약이 확정됩니다. 이용 인원(어린이 포함)을 반드시 알려 주세요. 특별한 이용·대관·정기 이용도 상담해 주세요.`,zh:`确认空位后，预约即确定。请务必告知使用人数（包括儿童）。特殊使用、包场、定期使用也可咨询。`},
+      "当日のご利用":{en:`On the day`,ko:`당일 이용`,zh:`当天使用`},
+      "ご入室はご予約の利用開始時間から。駐車場への乗り入れは開始時間の5分前からお願いいたします。":{en:`Entry is from your reserved start time. Please enter the parking area no earlier than 5 minutes before the start time.`,ko:`입실은 예약하신 이용 시작 시간부터입니다. 주차장 진입은 시작 시간 5분 전부터 부탁드립니다.`,zh:`请从预约的使用开始时间入场。车辆请从开始时间前5分钟起进入停车场。`},
+      "片付け・原状回復して退室":{en:`Tidy up, restore & leave`,ko:`정리·원상 회복 후 퇴실`,zh:`整理·恢复原状后退场`},
+      "ご利用終了時間までに、片付け・清掃・原状回復を済ませてご退室ください。準備・片付けも含め、すべての作業を予約時間内にお願いいたします。":{en:`By your end time, please finish tidying, cleaning and restoring the room to its original state, then leave. All work, including preparation and tidying, must be done within your reserved time.`,ko:`이용 종료 시간까지 정리·청소·원상 회복을 마치고 퇴실해 주세요. 준비·정리를 포함해 모든 작업을 예약 시간 내에 부탁드립니다.`,zh:`请在使用结束时间前完成整理、清洁和恢复原状后退场。包括准备和整理在内，所有工作请在预约时间内完成。`},
+      "いろいろな用途に使用可能":{en:`Suitable for many uses`,ko:`다양한 용도로 사용 가능`,zh:`适合多种用途`},
+      "楽器の演奏":{en:`Instrument practice`,ko:`악기 연주`,zh:`乐器演奏`},
+      "演劇の練習":{en:`Theater rehearsal`,ko:`연극 연습`,zh:`戏剧排练`},
+      "ボーカルレッスン":{en:`Vocal lessons`,ko:`보컬 레슨`,zh:`声乐课程`},
+      "ダンス":{en:`Dance`,ko:`댄스`,zh:`舞蹈`},
+      "ヨガ":{en:`Yoga`,ko:`요가`,zh:`瑜伽`},
+      "卓球":{en:`Table tennis`,ko:`탁구`,zh:`乒乓球`},
+      "空手":{en:`Karate`,ko:`가라테`,zh:`空手道`},
+      "撮影":{en:`Photo/video shoots`,ko:`촬영`,zh:`拍摄`},
+      "個展・ギャラリー":{en:`Solo exhibitions & galleries`,ko:`개인전·갤러리`,zh:`个人展·画廊`},
+      "勉強会":{en:`Study groups`,ko:`스터디 모임`,zh:`学习会`},
+      "パーティー":{en:`Parties`,ko:`파티`,zh:`派对`},
+      "会議室":{en:`Meetings`,ko:`회의실`,zh:`会议`},
+      "塾の開校":{en:`Cram school classes`,ko:`학원 개강`,zh:`补习班授课`},
+      "フリーマーケット・展示会":{en:`Flea markets & exhibitions`,ko:`플리마켓·전시회`,zh:`跳蚤市场·展览会`},
+      "1Day Market":{en:`1-Day Market`,ko:`원데이 마켓`,zh:`一日市集`},
+      "ママ会":{en:`Moms' gatherings`,ko:`맘 모임`,zh:`妈妈聚会`},
+      "瞑想":{en:`Meditation`,ko:`명상`,zh:`冥想`},
+      "お昼寝":{en:`Naps`,ko:`낮잠`,zh:`午睡`},
+      "余興の練習":{en:`Performance rehearsal`,ko:`여흥 연습`,zh:`节目排练`},
+      "様々なジャンルに対応可能な、広く快適な空間です。屋外を駐車以外でご利用の場合も、お問い合わせをお願いいたします。":{en:`A wide, comfortable space that suits many genres. If you wish to use the outdoor area for anything other than parking, please contact us.`,ko:`다양한 장르에 대응할 수 있는 넓고 쾌적한 공간입니다. 야외를 주차 이외로 이용하시는 경우에도 문의 부탁드립니다.`,zh:`适合各种类型的宽敞舒适空间。如果将室外用于停车以外的用途，也请与我们联系。`},
+      "写真をタップすると大きく表示されます。":{en:`Tap a photo to enlarge it.`,ko:`사진을 탭하면 크게 표시됩니다.`,zh:`点击照片可放大查看。`},
+      "広々80㎡（24坪・約50畳）":{en:`Spacious 80㎡ (24 tsubo · about 50 tatami)`,ko:`넓은 80㎡(24평·약 50조)`,zh:`宽敞的80㎡（24坪·约50张榻榻米）`},
+      "建物外観・看板":{en:`Building exterior & sign`,ko:`건물 외관·간판`,zh:`建筑外观·招牌`},
+      "玄関":{en:`Entrance`,ko:`현관`,zh:`玄关`},
+      "100インチ 4Kスクリーン":{en:`100-inch 4K screen`,ko:`100인치 4K 스크린`,zh:`100英寸4K屏幕`},
+      "YAMAHAアップライトピアノ":{en:`YAMAHA upright piano`,ko:`YAMAHA 업라이트 피아노`,zh:`YAMAHA立式钢琴`},
+      "卓球台 2台":{en:`2 table tennis tables`,ko:`탁구대 2대`,zh:`乒乓球台2张`},
+      "テーブル（3人掛6台）・イス":{en:`Tables (6 × 3-seater) · chairs`,ko:`테이블(3인용 6대)·의자`,zh:`桌子（3人桌6张）·椅子`},
+      "テーブル・イス配置例":{en:`Table & chair layout example`,ko:`테이블·의자 배치 예시`,zh:`桌椅布局示例`},
+      "会議・セミナー利用":{en:`Meetings & seminars`,ko:`회의·세미나 이용`,zh:`会议·研讨会使用`},
+      "プロジェクター（有料貸出）":{en:`Projector (paid rental)`,ko:`프로젝터(유료 대여)`,zh:`投影仪（收费租借）`},
+      "大型エアコン":{en:`Large air conditioner`,ko:`대형 에어컨`,zh:`大型空调`},
+      "オプション｜個室・サロン仕様":{en:`Option | Private Room / Salon Setup`,ko:`옵션 | 개인실·살롱 사양`,zh:`可选服务｜包间·沙龙规格`},
+      "ひらけた空間と、守られた個室。どちらも叶うレンタルスペースです。":{en:`An open space and a protected private room — a rental space that offers both.`,ko:`탁 트인 공간과 지켜지는 개인실. 둘 다 가능한 렌탈 스페이스입니다.`,zh:`开放的空间与受保护的包间，两者兼得的租赁空间。`},
+      "レンタルスペースGOODLUCKは、広い空間を吊り下げ壁で仕切ることで、約1/4サイズの個室空間としてもご利用いただけます。必要なときに空間を切り替えられるため、開放感のある雰囲気を保ちながら、しっかりとプライバシーが守られた個室利用が可能です。":{en:`Rental Space GOODLUCK can also be used as a private room of about 1/4 size by partitioning the wide space with a hanging wall. Because the space can be switched when needed, you can enjoy a private room with solid privacy while keeping an open atmosphere.`,ko:`렌탈 스페이스 GOODLUCK은 넓은 공간을 매달린 벽으로 나누어 약 1/4 크기의 개인실 공간으로도 이용하실 수 있습니다. 필요할 때 공간을 전환할 수 있어, 개방감 있는 분위기를 유지하면서도 프라이버시가 확실히 지켜지는 개인실 이용이 가능합니다.`,zh:`租赁空间GOODLUCK可以通过悬挂隔断墙将宽敞的空间分隔，用作约1/4大小的包间。由于可以按需切换空间，在保持开放氛围的同时，也能实现隐私得到充分保护的包间使用。`},
+      "完全な個室として使えるため、周囲を気にせず集中したい時間や、安心して人と向き合いたいシーンにも最適です。エステ・マツエク・ネイルなどのサロンワークをはじめ、占い・カウンセリングなどの個人セッション、コーチングやコンサルなどのマンツーマンセッション、マッサージやリラクゼーション施術など、用途を限定せず、さまざまな使い方に対応できる空間としてご利用いただいています。":{en:`As it can be used as a completely private room, it is ideal for times when you want to concentrate without worrying about your surroundings, or scenes where you want to face someone with peace of mind. It is used for a wide range of purposes: salon work such as esthetics, eyelash extensions and nails; personal sessions such as fortune-telling and counseling; one-on-one sessions such as coaching and consulting; and treatments such as massage and relaxation.`,ko:`완전한 개인실로 사용할 수 있어, 주변을 신경 쓰지 않고 집중하고 싶은 시간이나 안심하고 사람과 마주하고 싶은 장면에도 최적입니다. 에스테틱·속눈썹 연장·네일 등의 살롱 워크를 비롯해, 점·카운슬링 등의 개인 세션, 코칭이나 컨설팅 등의 맨투맨 세션, 마사지나 릴랙세이션 시술 등, 용도를 한정하지 않고 다양한 사용법에 대응할 수 있는 공간으로 이용되고 있습니다.`,zh:`由于可以作为完全独立的包间使用，非常适合想要不受周围影响专心致志的时间，或想安心与人面对面的场景。用途不限：美容、美睫、美甲等沙龙工作；占卜、咨询等个人会话；教练、顾问等一对一会话；按摩、放松护理等，适合多种使用方式。`},
+      "個室の設備":{en:`Private room equipment`,ko:`개인실 설비`,zh:`包间设备`},
+      "施術ベッド":{en:`Treatment bed`,ko:`시술 베드`,zh:`护理床`},
+      "施術用椅子":{en:`Treatment chair`,ko:`시술용 의자`,zh:`护理椅`},
+      "胸当てまくら":{en:`Chest pillow`,ko:`가슴 받침 베개`,zh:`胸枕`},
+      "顔まくら":{en:`Face pillow`,ko:`얼굴 베개`,zh:`脸枕`},
+      "お化粧台":{en:`Dressing table`,ko:`화장대`,zh:`梳妆台`},
+      "洗面台":{en:`Washstand`,ko:`세면대`,zh:`洗脸台`},
+      "ガラス棚":{en:`Glass shelf`,ko:`유리 선반`,zh:`玻璃架`},
+      "テーブル":{en:`Table`,ko:`테이블`,zh:`桌子`},
+      "アロマディフューザー":{en:`Aroma diffuser`,ko:`아로마 디퓨저`,zh:`香薰机`},
+      "エアコン":{en:`Air conditioner`,ko:`에어컨`,zh:`空调`},
+      "サロン仕様オプション料金":{en:`Salon option fee`,ko:`살롱 사양 옵션 요금`,zh:`沙龙规格可选费用`},
+      "ご利用時間に応じて、いずれか低い方の料金を適用いたします。サロン仕様オプションは、施術・セッション・リラクゼーション目的でのご利用が対象となります。":{en:`Whichever is lower for your hours will be applied. The salon option is for use for treatments, sessions and relaxation purposes.`,ko:`이용 시간에 따라 더 낮은 쪽의 요금이 적용됩니다. 살롱 사양 옵션은 시술·세션·릴랙세이션 목적의 이용이 대상입니다.`,zh:`根据使用时间，适用较低的一方费用。沙龙规格选项适用于护理、会话、放松等目的的使用。`},
+      '<strong>料金例</strong><br> 1時間利用の場合：基本料金 1,000円 ＋ サロン仕様 500円 ＝ <strong>1,500円</strong><br> 4時間利用の場合：基本料金 4,000円 ＋ サロン仕様 2,000円 ＝ <strong>6,000円</strong>':{en:`<strong>Example</strong><br> 1 hour: base fee ¥1,000 + salon ¥500 = <strong>¥1,500</strong><br> 4 hours: base fee ¥4,000 + salon ¥2,000 = <strong>¥6,000</strong>`,ko:`<strong>요금 예시</strong><br> 1시간 이용 시: 기본 요금 1,000엔 + 살롱 사양 500엔 = <strong>1,500엔</strong><br> 4시간 이용 시: 기본 요금 4,000엔 + 살롱 사양 2,000엔 = <strong>6,000엔</strong>`,zh:`<strong>价格示例</strong><br> 使用1小时：基本费用1,000日元 ＋ 沙龙规格500日元 ＝ <strong>1,500日元</strong><br> 使用4小时：基本费用4,000日元 ＋ 沙龙规格2,000日元 ＝ <strong>6,000日元</strong>`}
+      });
+    </script>
+    <script>
+      window.__T = Object.assign(window.__T || {}, {
+      "トークセン指導・シートエクステ":{en:`Tok Sen Instruction & Sheet Exte`,ko:`톡센 지도·시트 익스테`,zh:`托克森指导·接发片`},
+      "GOODLUCKでは、スペースの貸し出しのほか、トークセンの指導とシートエクステの体験・販売も行っています。":{en:`At GOODLUCK, in addition to renting the space, we also offer Tok Sen instruction and Sheet Exte trials and sales.`,ko:`GOODLUCK에서는 스페이스 대여 외에도 톡센 지도와 시트 익스테 체험·판매도 하고 있습니다.`,zh:`GOODLUCK除了出租空间外，还提供托克森指导以及接发片的体验和销售。`},
+      "トークセン指導":{en:`Tok Sen Instruction`,ko:`톡센 지도`,zh:`托克森指导`},
+      "音が、身体の奥へ届く。静かで、深く、確かな叡智。GOODLUCKではタイ伝統木槌療法「トークセン」の指導を行っています。トークセンセラピストを目指す方、将来的にトークセンを伝える立場（指導員）を目指す方へ向けた、少人数・完全予約制の指導です。":{en:`Sound reaches deep into the body. Quiet, deep and certain wisdom. At GOODLUCK, we teach Tok Sen, the traditional Thai wooden-mallet therapy. This is small-group, fully reservation-only instruction for those aiming to become Tok Sen therapists, and those aiming to eventually teach Tok Sen (instructors).`,ko:`소리가 몸 깊숙이 닿는다. 조용하고, 깊고, 확실한 지혜. GOODLUCK에서는 태국 전통 목추 요법 '톡센' 지도를 하고 있습니다. 톡센 테라피스트를 목표로 하는 분, 장래에 톡센을 전하는 입장(지도원)을 목표로 하는 분을 위한 소수 인원·완전 예약제 지도입니다.`,zh:`声音抵达身体深处。安静、深邃而确实的智慧。GOODLUCK提供泰国传统木槌疗法“托克森”的指导。这是面向希望成为托克森理疗师的人，以及将来希望传授托克森（指导员）的人的小班制、完全预约制指导。`},
+      "<strong>指導者：神吉 弘子</strong>（日本トークセン協会 岡山県支部長）<br>日本トークセン協会代表理事 森田純二先生に師事し、トークセンの技術と精神性を学びました。":{en:`<strong>Instructor: Hiroko Kanki</strong> (Okayama Branch Chief, Japan Tok Sen Association)<br>She studied the techniques and spirit of Tok Sen under Mr. Junji Morita, Representative Director of the Japan Tok Sen Association.`,ko:`<strong>지도자: 간키 히로코</strong>(일본 톡센 협회 오카야마현 지부장)<br>일본 톡센 협회 대표이사 모리타 준지 선생님께 사사하여 톡센의 기술과 정신성을 배웠습니다.`,zh:`<strong>指导者：神吉弘子</strong>（日本托克森协会冈山县支部长）<br>师从日本托克森协会代表理事森田纯二老师，学习了托克森的技术与精神。`},
+      "トークセンの基礎理論":{en:`Basic theory of Tok Sen`,ko:`톡센의 기초 이론`,zh:`托克森的基础理论`},
+      "道具の扱いと調整":{en:`Handling and adjusting the tools`,ko:`도구의 취급과 조정`,zh:`工具的使用与调整`},
+      "身体への当て方":{en:`How to apply to the body`,ko:`몸에 대는 방법`,zh:`在身体上的敲击方法`},
+      "音・振動・間の感覚":{en:`The feel of sound, vibration and timing`,ko:`소리·진동·간의 감각`,zh:`声音·振动·节奏的感觉`},
+      "実践につながる考え方":{en:`Thinking that leads to practice`,ko:`실천으로 이어지는 사고방식`,zh:`通向实践的思维方式`},
+      "トークセン道具代（木槌・杭セット）":{en:`Tok Sen tools (wooden mallet & peg set)`,ko:`톡센 도구 대금(목추·말뚝 세트)`,zh:`托克森工具费（木槌·木桩套装）`},
+      "17,380円（税込）":{en:`¥17,380 (tax incl.)`,ko:`17,380엔(세금 포함)`,zh:`17,380日元（含税）`},
+      "セラピスト養成講座（6,600円 × 9時間）":{en:`Therapist course (¥6,600 × 9 hours)`,ko:`테라피스트 양성 강좌(6,600엔 × 9시간)`,zh:`理疗师培训课程（6,600日元 × 9小时）`},
+      "59,400円（税込）":{en:`¥59,400 (tax incl.)`,ko:`59,400엔(세금 포함)`,zh:`59,400日元（含税）`},
+      "指導員養成講座（6,600円 × 20時間）":{en:`Instructor course (¥6,600 × 20 hours)`,ko:`지도원 양성 강좌(6,600엔 × 20시간)`,zh:`指导员培训课程（6,600日元 × 20小时）`},
+      "132,000円（税込）":{en:`¥132,000 (tax incl.)`,ko:`132,000엔(세금 포함)`,zh:`132,000日元（含税）`},
+      "認定料・ディプロマ発行（セラピスト認定／指導員認定）":{en:`Certification & diploma issuance (therapist / instructor)`,ko:`인정료·디플로마 발급(테라피스트 인정/지도원 인정)`,zh:`认定费·证书颁发（理疗师认定/指导员认定）`},
+      "各 5,500円（税込）":{en:`¥5,500 each (tax incl.)`,ko:`각 5,500엔(세금 포함)`,zh:`各5,500日元（含税）`},
+      "※指導員養成講座は、セラピスト講座9時間＋指導員講座11時間の合計20時間です。※日本トークセン協会の認定・ディプロマを発行します。":{en:`※ The instructor course totals 20 hours: the 9-hour therapist course plus an 11-hour instructor course. ※ Certifications and diplomas are issued by the Japan Tok Sen Association.`,ko:`※ 지도원 양성 강좌는 테라피스트 강좌 9시간 + 지도원 강좌 11시간의 합계 20시간입니다. ※ 일본 톡센 협회의 인정·디플로마를 발급합니다.`,zh:`※ 指导员培训课程共20小时：理疗师课程9小时＋指导员课程11小时。※ 颁发日本托克森协会的认定和证书。`},
+      "トークセン指導をLINEで相談":{en:`Ask about Tok Sen on LINE`,ko:`톡센 지도를 LINE으로 상담`,zh:`通过LINE咨询托克森指导`},
+      "シートエクステ 体験・販売":{en:`Sheet Exte Trials & Sales`,ko:`시트 익스테 체험·판매`,zh:`接发片体验·销售`},
+      "話題の「シートエクステ」を体験できます。切らない・傷めない・すぐ変われる、SNSで注目されている新感覚エクステです。GOODLUCKでは実際に<strong>見て・触れて・試着</strong>してからご購入いただけます。":{en:`You can try the popular "Sheet Exte". A new kind of extension that doesn't cut, doesn't damage, and changes your look instantly — a hot topic on social media. At GOODLUCK, you can actually <strong>see, touch and try</strong> them before purchasing.`,ko:`화제의 '시트 익스테'를 체험할 수 있습니다. 자르지 않고·상하게 하지 않고·바로 변신할 수 있는, SNS에서 주목받는 신감각 익스테입니다. GOODLUCK에서는 실제로 <strong>보고·만지고·착용해</strong> 본 후 구매하실 수 있습니다.`,zh:`可以体验热门的“接发片”。不剪、不伤发、立刻改变形象，在社交媒体上备受关注的新感觉接发。在GOODLUCK，您可以实际<strong>看、摸、试戴</strong>后再购买。`},
+      "カット不要、接着・編み込みなし、髪を傷めにくいシート状エクステ":{en:`Sheet-type extensions: no cutting, no glue or braiding, gentle on hair`,ko:`커트 불필요, 접착·땋기 없음, 머리카락을 상하게 하기 어려운 시트형 익스테`,zh:`无需剪发、无需粘合或编织、不易伤发的片状接发`},
+      "「ぺろりんちょ」と簡単に装着でき、短時間でイメージチェンジ":{en:`Easy to attach in a snap — change your image in a short time`,ko:`'페로린초' 하고 간단히 장착할 수 있어, 짧은 시간에 이미지 체인지`,zh:`“啪”地一下即可简单佩戴，短时间改变形象`},
+      "実際のシートエクステを試着し、鏡の前で装着感・長さ・ボリュームを確認":{en:`Try on real Sheet Exte and check the feel, length and volume in the mirror`,ko:`실제 시트 익스테를 착용하고 거울 앞에서 착용감·길이·볼륨을 확인`,zh:`试戴真实的接发片，在镜子前确认佩戴感、长度和发量`},
+      "写真・動画撮影OK":{en:`Photos & videos OK`,ko:`사진·동영상 촬영 OK`,zh:`可以拍照·录像`},
+      "在庫がある場合はその場で購入可能／ない場合は購入方法をご案内":{en:`If in stock, you can buy on the spot; if not, we will explain how to purchase`,ko:`재고가 있는 경우 그 자리에서 구매 가능/없는 경우 구매 방법을 안내`,zh:`有库存时可当场购买／无库存时告知购买方法`},
+      "体験・試着は<strong>完全予約制</strong>、GOODLUCKレンタルスペース内で実施します。試着のみOK、購入のみのご相談も可。詳細や空き状況は公式LINEよりお問い合わせください。":{en:`Trials and fittings are by <strong>full reservation only</strong>, held inside the GOODLUCK rental space. Trial only is OK, and purchase-only consultations are also welcome. For details and availability, please contact us via official LINE.`,ko:`체험·착용은 <strong>완전 예약제</strong>로, GOODLUCK 렌탈 스페이스 내에서 실시합니다. 착용만도 OK, 구매 상담만도 가능합니다. 자세한 내용과 빈자리 현황은 공식 LINE으로 문의해 주세요.`,zh:`体验·试戴为<strong>完全预约制</strong>，在GOODLUCK租赁空间内进行。可以只试戴，也可以只咨询购买。详情和空位情况请通过官方LINE咨询。`},
+      "公式LINEで予約・相談":{en:`Book / ask on LINE`,ko:`LINE으로 예약·상담`,zh:`通过LINE预约·咨询`},
+      "シートエクステ公式サイト":{en:`Sheet Exte official site`,ko:`시트 익스테 공식 사이트`,zh:`接发片官方网站`},
+      "本利用規約の各事項を遵守いただけない場合は、ご利用をお断りする場合がありますのでご了承ください。各項目をタップすると詳細が開きます。":{en:`If you cannot comply with these terms, we may refuse use. Tap each item to open the details.`,ko:`본 이용약관의 각 사항을 준수하지 않으실 경우, 이용을 거절할 수 있으니 양해 부탁드립니다. 각 항목을 탭하면 상세가 열립니다.`,zh:`如果无法遵守本使用条款的各项规定，我们可能会拒绝您的使用。点击每个项目可查看详情。`},
+      "ご利用料金・人数について":{en:`Fees & group size`,ko:`이용 요금·인원에 대하여`,zh:`关于使用费用和人数`},
+      "基本料金1,000円／1時間（10人まで）。11人以上（お子様含む）の場合、人数に応じて追加料金がございます（11〜20人：＋1,000円／21〜30人：＋2,000円／31〜50人：＋3,000円）。50人以上でご利用の場合は、ご見学後、要相談とさせていただきます。":{en:`Base fee ¥1,000/hour (up to 10 people). For 11 or more people (including children), additional fees apply by group size (11–20: +¥1,000 / 21–30: +¥2,000 / 31–50: +¥3,000). For groups over 50, please arrange a viewing and consult us.`,ko:`기본 요금 1,000엔/1시간(10명까지). 11명 이상(어린이 포함)의 경우 인원에 따라 추가 요금이 있습니다(11~20명: +1,000엔 / 21~30명: +2,000엔 / 31~50명: +3,000엔). 50명 이상으로 이용하시는 경우는 견학 후 상담으로 하겠습니다.`,zh:`基本费用1,000日元/1小时（10人以内）。11人以上（包括儿童）时，根据人数收取追加费用（11〜20人：＋1,000日元／21〜30人：＋2,000日元／31〜50人：＋3,000日元）。50人以上使用时，请参观后协商。`},
+      "ご予約の際は、ご利用人数を必ずお知らせください。予約時にお知らせいただいたご利用人数より実際のご利用人数が多かった場合、別途追加料金のお支払いをお願いいたします。ご予約の際にご連絡がないまま11人以上でご利用の場合は、規定料金と別途追加料金のお支払いをお願いいたしますので、ご了承の程よろしくお願いいたします。":{en:`Please always tell us your group size when booking. If the actual number of guests is larger than the number given at booking, we will ask you to pay the additional fee. If you use the space with 11 or more people without notifying us at booking, we will also ask you to pay the standard fee plus the additional fee. Thank you for your understanding.`,ko:`예약 시 이용 인원을 반드시 알려 주세요. 예약 시 알려 주신 이용 인원보다 실제 이용 인원이 많은 경우, 별도의 추가 요금을 지불해 주셔야 합니다. 예약 시 연락 없이 11명 이상으로 이용하시는 경우에는 규정 요금과 별도의 추가 요금을 지불해 주셔야 하니, 양해 부탁드립니다.`,zh:`预约时请务必告知使用人数。如果实际使用人数多于预约时告知的人数，需要另行支付追加费用。如果预约时未联系而以11人以上使用，需要支付规定费用和追加费用，敬请谅解。`},
+      "また、屋外を駐車以外でご利用の場合も、お問い合わせをお願いいたします。":{en:`Also, if you wish to use the outdoor area for anything other than parking, please contact us.`,ko:`또한, 야외를 주차 이외로 이용하시는 경우에도 문의 부탁드립니다.`,zh:`另外，如果将室外用于停车以外的用途，也请与我们联系。`},
+      "キャンセル料について":{en:`Cancellation fees`,ko:`취소 수수료에 대하여`,zh:`关于取消费用`},
+      "ご利用日の15日前まで":{en:`Up to 15 days before`,ko:`이용일 15일 전까지`,zh:`使用日期前15天为止`},
+      "無料":{en:`Free`,ko:`무료`,zh:`免费`},
+      "ご利用日の14日前〜8日前":{en:`14 to 8 days before`,ko:`이용일 14일 전~8일 전`,zh:`使用日期前14天〜前8天`},
+      "ご利用予定基本料金の50％":{en:`50% of the planned base fee`,ko:`이용 예정 기본 요금의 50%`,zh:`预定基本费用的50%`},
+      "ご利用日の7日前〜当日":{en:`7 days before to the day`,ko:`이용일 7일 전~당일`,zh:`使用日期前7天〜当天`},
+      "ご利用予定基本料金の100％":{en:`100% of the planned base fee`,ko:`이용 예정 기본 요금의 100%`,zh:`预定基本费用的100%`},
+      "※営業時間内・営業時間外を問わず、上記規定を適用いたします。<br>※ご予約後の日程変更・時間変更につきましても、キャンセル扱いとなる場合がございます。":{en:`※ The above rules apply regardless of whether the time is within or outside opening hours.<br>※ Changes to the date or time after booking may also be treated as a cancellation.`,ko:`※ 영업시간 내·외를 불문하고 위 규정을 적용합니다.<br>※ 예약 후 일정 변경·시간 변경에 대해서도 취소로 취급될 수 있습니다.`,zh:`※ 无论营业时间内外，均适用上述规定。<br>※ 预约后的日期变更、时间变更也可能按取消处理。`},
+      "時間変更について":{en:`Time changes`,ko:`시간 변경에 대하여`,zh:`关于时间变更`},
+      "ご利用予定時間基本料金の50％":{en:`50% of the planned base fee for the reserved time`,ko:`이용 예정 시간 기본 요금의 50%`,zh:`预定时间基本费用的50%`},
+      "キャンセル扱い（当初ご予約のご利用予定時間分の基本料金100％）":{en:`Treated as a cancellation (100% of the base fee for the originally reserved time)`,ko:`취소 취급(당초 예약하신 이용 예정 시간분의 기본 요금 100%)`,zh:`按取消处理（最初预约的使用时间的基本费用100%）`},
+      "※ご利用時間の短縮につきましても、変更扱いとなります。<br>※ご利用時間の延長につきましては、前後の空き状況により対応可能です。<br>※他のお客様からのお問い合わせ状況等により、変更を承ることができない場合がございますので、ご了承ください。":{en:`※ Shortening your usage time is also treated as a change.<br>※ Extensions may be possible depending on availability before and after your slot.<br>※ Please note that we may not be able to accept changes depending on inquiries from other guests.`,ko:`※ 이용 시간 단축에 대해서도 변경으로 취급합니다.<br>※ 이용 시간 연장에 대해서는 전후 빈자리 현황에 따라 대응 가능합니다.<br>※ 다른 고객님의 문의 상황 등에 따라 변경을 접수할 수 없는 경우가 있으니 양해 부탁드립니다.`,zh:`※ 缩短使用时间也按变更处理。<br>※ 延长使用时间可根据前后空位情况处理。<br>※ 根据其他客人的咨询情况等，可能无法受理变更，敬请谅解。`},
+      "ご利用時間・入退室について":{en:`Usage hours, entry & exit`,ko:`이용 시간·입퇴실에 대하여`,zh:`关于使用时间和进出场`},
+      "ご入室は、ご予約いただいた利用開始時間からお願いいたします。ご利用終了時間までに、片付け・清掃・原状回復を済ませ、ご退室ください。準備や片付けなども含め、すべての作業を予約時間内にお願いいたします。":{en:`Please enter from the start time you reserved. By the end time, please finish tidying, cleaning and restoring the room, and leave. All work, including preparation and tidying, must be done within your reserved time.`,ko:`입실은 예약하신 이용 시작 시간부터 부탁드립니다. 이용 종료 시간까지 정리·청소·원상 회복을 마치고 퇴실해 주세요. 준비와 정리를 포함해 모든 작업을 예약 시간 내에 부탁드립니다.`,zh:`请从预约的使用开始时间入场。请在使用结束时间前完成整理、清洁和恢复原状后退场。包括准备和整理在内，所有工作请在预约时间内完成。`},
+      "特別な利用、1日貸切利用については上記時間の限りではございませんので、別途お問い合わせください。":{en:`For special use or full-day rental, the above times do not apply, so please contact us separately.`,ko:`특별한 이용, 1일 대관 이용에 대해서는 위 시간에 한하지 않으니 별도로 문의해 주세요.`,zh:`特殊使用、整日包场使用不受上述时间限制，请另行咨询。`},
+      "駐車場のご利用について":{en:`Parking`,ko:`주차장 이용에 대하여`,zh:`关于停车场的使用`},
+      "駐車場への乗り入れは、ご利用開始時間の5分前からお願いいたします。車内でお待ちになる場合は、エンジンを停止していただきますようお願いいたします。ご利用終了後は、速やかにお車の移動をお願いいたします。駐車場での長時間の待機や立ち話、歓談などはご遠慮ください。ご利用時間前後の駐車場での滞在はお控えください。":{en:`Please enter the parking area from 5 minutes before your start time. If you wait in your car, please turn off the engine. After your use ends, please move your car promptly. Please refrain from waiting for long periods, standing and chatting, or socializing in the parking area. Please avoid staying in the parking area before or after your usage time.`,ko:`주차장 진입은 이용 시작 시간 5분 전부터 부탁드립니다. 차 안에서 기다리실 경우에는 엔진을 꺼 주시기 바랍니다. 이용 종료 후에는 신속히 차량을 이동해 주세요. 주차장에서의 장시간 대기나 서서 이야기하기, 환담 등은 삼가 주세요. 이용 시간 전후의 주차장 체류는 자제해 주세요.`,zh:`请从使用开始时间前5分钟起进入停车场。如果在车内等待，请熄火。使用结束后，请迅速移车。请勿在停车场长时间等待、站立交谈或闲聊。请避免在使用时间前后停留在停车场。`},
+      "時間外利用規約（23:00〜翌7:00）":{en:`After-hours terms (23:00–7:00)`,ko:`시간 외 이용 약관(23:00~다음 날 7:00)`,zh:`营业时间外使用条款（23:00〜次日7:00）`},
+      "基本営業時間を7:00〜23:00とし、それ以外の時間を時間外と定義づけします。":{en:`Regular opening hours are 7:00–23:00; all other times are defined as after-hours.`,ko:`기본 영업시간을 7:00~23:00으로 하고, 그 이외의 시간을 시간 외로 정의합니다.`,zh:`基本营业时间为7:00〜23:00，其他时间定义为营业时间外。`},
+      "23:00〜翌7:00までを時間外とし、1時間当たりの基本料金を2,000円（10人まで）とします。":{en:`From 23:00 to 7:00 is after-hours, and the base fee is ¥2,000 per hour (up to 10 people).`,ko:`23:00~다음 날 7:00까지를 시간 외로 하고, 1시간당 기본 요금을 2,000엔(10명까지)으로 합니다.`,zh:`23:00〜次日7:00为营业时间外，每小时基本费用为2,000日元（10人以内）。`},
+      "10人以上のご利用は1人につき1,000円（利用時間は関係なく）の追加料金をお支払いいただくこととします。":{en:`For more than 10 people, an additional fee of ¥1,000 per person applies (regardless of hours).`,ko:`10명 이상의 이용은 1인당 1,000엔(이용 시간과 무관)의 추가 요금을 지불하셔야 합니다.`,zh:`超过10人使用时，每人收取1,000日元的追加费用（与使用时间无关）。`},
+      "上記料金を定めた理由として、当施設は宿泊施設ではなく、安価で少数から大人数が泊まれるスペースとして常用化しないため、また営業時間外は特例とするためです。":{en:`The reason for these fees is that this facility is not a lodging facility, and to prevent it from being used regularly as a cheap place where small or large groups stay overnight; after-hours use is an exception.`,ko:`위 요금을 정한 이유는, 당 시설은 숙박 시설이 아니며, 저렴하게 소수부터 다수가 묵을 수 있는 스페이스로 상용화하지 않기 위함이며, 또한 영업시간 외는 특례로 하기 때문입니다.`,zh:`制定上述费用的原因是，本设施不是住宿设施，为了避免被常态化用作廉价的少数到多人住宿空间，且营业时间外属于特例。`},
+      "時間外のご利用の際は、以下のことを厳守することとします。":{en:`For after-hours use, the following must be strictly observed.`,ko:`시간 외 이용 시에는 다음 사항을 엄수해야 합니다.`,zh:`营业时间外使用时，必须严格遵守以下事项。`},
+      "事前にGOODLUCK運営者との面接（面談）し、本規約に同意すること":{en:`Meet with the GOODLUCK operator in advance and agree to these terms`,ko:`사전에 GOODLUCK 운영자와 면접(면담)하고 본 약관에 동의할 것`,zh:`事先与GOODLUCK运营者面谈，并同意本条款`},
+      "ご利用料金の支払いは事前の営業時間内に済ませること（当日延長分は別途支払い）":{en:`Pay the usage fee in advance during opening hours (same-day extensions are paid separately)`,ko:`이용 요금 지불은 사전 영업시간 내에 마칠 것(당일 연장분은 별도 지불)`,zh:`使用费用须在事前的营业时间内付清（当天延长部分另行支付）`},
+      "通常営業時間の利用規約に反しないこと（ホームページ記載の利用規約）":{en:`Do not violate the regular-hours terms of use (as stated on this website)`,ko:`통상 영업시간의 이용 약관에 반하지 않을 것(홈페이지 기재 이용 약관)`,zh:`不违反通常营业时间的使用条款（本网站记载的使用条款）`},
+      "駐車スペースは1列で駐車できる分だけ（3台〜4台まで）とすること":{en:`Parking is limited to one row (3–4 cars)`,ko:`주차 스페이스는 1열로 주차할 수 있는 만큼(3대~4대까지)으로 할 것`,zh:`停车位仅限一排可停放的数量（3〜4辆）`},
+      "ピアノを含む全ての楽器の演奏の不可・音楽機器の使用の不可":{en:`No playing of any instruments including piano, and no use of music equipment`,ko:`피아노를 포함한 모든 악기 연주 불가·음악 기기 사용 불가`,zh:`禁止演奏包括钢琴在内的所有乐器，禁止使用音乐设备`},
+      "除湿器を運転させること（長時間または大人数で使用の場合、結露が発生するため）":{en:`Run the dehumidifier (condensation occurs during long use or with many people)`,ko:`제습기를 운전할 것(장시간 또는 다수로 사용할 경우 결로가 발생하기 때문)`,zh:`运行除湿机（长时间或多人使用时会产生结露）`},
+      "換気をまめに行うこと（防音施工のため密室となっております）":{en:`Ventilate frequently (the room is airtight due to soundproofing)`,ko:`환기를 자주 할 것(방음 시공으로 밀실로 되어 있습니다)`,zh:`勤通风（因隔音施工，房间为密闭状态）`},
+      "レイアウト変更・原状回復・損害賠償":{en:`Layout changes, restoration & damages`,ko:`레이아웃 변경·원상 회복·손해 배상`,zh:`布局变更·恢复原状·损害赔偿`},
+      "<strong>レイアウトの変更：</strong>レイアウトを変更された場合は、元のレイアウトに戻していただきますようお願いいたします。":{en:`<strong>Layout changes:</strong> If you change the layout, please return it to the original layout.`,ko:`<strong>레이아웃 변경:</strong> 레이아웃을 변경하신 경우에는 원래 레이아웃으로 되돌려 주시기 바랍니다.`,zh:`<strong>布局变更：</strong>如果变更了布局，请恢复为原来的布局。`},
+      "<strong>原状回復義務・損害賠償：</strong>ご利用の方々は、設備、什器備品等を破損したり、損傷しないよう十分ご注意ください。万一、設備、什器備品に損傷等、損害が発生した場合は、当社の指示に従い速やかに修理を行うか、またはその損害賠償金をご負担いただきます。":{en:`<strong>Restoration duty & damages:</strong> Please take great care not to break or damage facilities, fixtures and equipment. If any damage occurs, please promptly repair it following our instructions, or bear the cost of compensation.`,ko:`<strong>원상 회복 의무·손해 배상:</strong> 이용하시는 분들은 설비, 비품 등을 파손하거나 손상하지 않도록 충분히 주의해 주세요. 만일 설비, 비품에 손상 등 손해가 발생한 경우, 당사의 지시에 따라 신속히 수리하거나 그 손해 배상금을 부담하셔야 합니다.`,zh:`<strong>恢复原状义务·损害赔偿：</strong>使用人员请充分注意不要损坏设备、器具备品等。万一设备、器具备品发生损坏等损害，请按照我方指示迅速修理，或承担损害赔偿金。`},
+      "<strong>クレーム対応について：</strong>ご利用後の片付け、清掃、電気機器類の電源オフの作業、原状回復義務等の怠慢により、次のご利用の方から報告やクレームがあった場合、ご利用時間の長短に関わらず一律3,000円のスタッフ対応料を徴収させていただきます。ご利用代表者様は退出前に必ずご確認をお願いいたします。":{en:`<strong>Complaints:</strong> If the next guests report or complain due to negligence in tidying, cleaning, turning off electrical equipment, or restoration after your use, a flat staff handling fee of ¥3,000 will be charged regardless of the length of use. The representative should always check before leaving.`,ko:`<strong>클레임 대응에 대하여:</strong> 이용 후 정리, 청소, 전기 기기류의 전원 끄기 작업, 원상 회복 의무 등의 태만으로 다음 이용객으로부터 보고나 클레임이 발생한 경우, 이용 시간의 장단에 관계없이 일률 3,000엔의 스태프 대응료를 징수합니다. 이용 대표자님은 퇴실 전에 반드시 확인해 주시기 바랍니다.`,zh:`<strong>关于投诉处理：</strong>如果因使用后的整理、清洁、关闭电气设备电源、恢复原状义务等疏忽而收到下一位客人的报告或投诉，无论使用时间长短，一律收取3,000日元的工作人员处理费。使用代表请在离开前务必确认。`},
+      "<strong>未払い・支払い不足に関する対応について：</strong>利用料金のお支払い忘れ、支払い不足、入金確認ができない場合など、利用者様の不備により、スタッフによる確認・連絡・再請求等の追加対応が必要となった場合は、スタッフ対応料として一律3,000円を申し受ける場合があります。":{en:`<strong>Unpaid or insufficient payment:</strong> If extra staff work such as checking, contacting or re-billing is required due to the user's shortcomings — such as forgotten payment, insufficient payment, or unconfirmable payment — we may charge a flat staff handling fee of ¥3,000.`,ko:`<strong>미지불·지불 부족에 관한 대응에 대하여:</strong> 이용 요금의 지불 누락, 지불 부족, 입금 확인 불가 등 이용자님의 미비로 인해 스태프의 확인·연락·재청구 등의 추가 대응이 필요해진 경우, 스태프 대응료로 일률 3,000엔을 받을 수 있습니다.`,zh:`<strong>关于未付款·付款不足的处理：</strong>如果因使用者的问题，如忘记支付使用费、付款不足、无法确认到账等，需要工作人员追加进行确认、联系、再次请求付款等处理时，可能会收取一律3,000日元的工作人员处理费。`},
+      "警報発令時のキャンセルについて":{en:`Cancellation when warnings are issued`,ko:`경보 발령 시 취소에 대하여`,zh:`关于警报发布时的取消`},
+      "ご利用当日、岡山市中区に大雨・洪水・暴風・大雪等の警報が発令されており、安全上の理由からご利用が困難と判断される場合は、下記の特例を適用いたします。":{en:`If, on the day of use, a warning such as heavy rain, flood, storm or heavy snow is issued for Naka Ward, Okayama City, and use is judged difficult for safety reasons, the following special rules apply.`,ko:`이용 당일, 오카야마시 나카구에 호우·홍수·폭풍·대설 등의 경보가 발령되어 안전상의 이유로 이용이 어렵다고 판단되는 경우, 아래 특례를 적용합니다.`,zh:`如果使用当天，冈山市中区发布了大雨、洪水、暴风、大雪等警报，且出于安全原因判断难以使用时，适用以下特例。`},
+      "ご利用開始時刻の3時間前までにキャンセルのご連絡をいただき、かつ、ご利用開始時刻の時点で対象の警報が発令されている場合 → キャンセル料はいただきません。":{en:`If you contact us to cancel at least 3 hours before the start time, and the warning is in effect at the start time → no cancellation fee.`,ko:`이용 시작 시각 3시간 전까지 취소 연락을 주시고, 이용 시작 시각 시점에 대상 경보가 발령되어 있는 경우 → 취소 수수료는 받지 않습니다.`,zh:`在开始时间前3小时以上联系取消，且开始时间时对象警报正在发布 → 不收取取消费用。`},
+      "ご利用開始時刻の3時間前を過ぎてからのキャンセル → 通常のキャンセル規定を適用いたします。":{en:`Cancellation after 3 hours before the start time → the normal cancellation rules apply.`,ko:`이용 시작 시각 3시간 전을 지난 후의 취소 → 통상 취소 규정을 적용합니다.`,zh:`开始时间前3小时以内取消 → 适用通常的取消规定。`},
+      "ご利用開始時刻までに警報が解除された場合 → 通常のキャンセル規定を適用いたします。":{en:`If the warning is lifted before the start time → the normal cancellation rules apply.`,ko:`이용 시작 시각까지 경보가 해제된 경우 → 통상 취소 규정을 적용합니다.`,zh:`开始时间前警报解除时 → 适用通常的取消规定。`},
+      "注意報のみが発令されている場合 → 警報発令時の特例の対象外となります。":{en:`If only an advisory is issued → the warning special rules do not apply.`,ko:`주의보만 발령되어 있는 경우 → 경보 발령 시 특례의 대상에서 제외됩니다.`,zh:`仅发布注意报时 → 不属于警报发布时特例的对象。`},
+      "※対象となる警報は、公的機関が発表する警報を基準とし、岡山市中区に発令されている場合を対象とします。※警報の発令・解除状況は、気象庁等の公的機関の発表を基準に判断いたします。":{en:`※ Applicable warnings are based on warnings announced by public institutions, for those issued for Naka Ward, Okayama City. ※ Whether a warning is in effect or lifted is judged based on announcements by public institutions such as the Japan Meteorological Agency.`,ko:`※ 대상 경보는 공적 기관이 발표하는 경보를 기준으로 하며, 오카야마시 나카구에 발령되어 있는 경우를 대상으로 합니다. ※ 경보의 발령·해제 상황은 기상청 등 공적 기관의 발표를 기준으로 판단합니다.`,zh:`※ 对象警报以公共机构发布的警报为准，以冈山市中区发布的警报为对象。※ 警报的发布、解除情况以气象厅等公共机构的发布为准判断。`},
+      "禁止事項・注意事項":{en:`Prohibited matters & notes`,ko:`금지 사항·주의 사항`,zh:`禁止事项·注意事项`},
+      "下記事項はお控えください。発見した場合、使用を中止していただく場合がございます。":{en:`Please refrain from the following. If discovered, we may stop your use.`,ko:`아래 사항은 삼가 주세요. 발견한 경우 사용을 중단시킬 수 있습니다.`,zh:`请避免以下事项。如被发现，可能会中止您的使用。`},
+      "禁止及び注意事項、または弊社の注意に従わない場合":{en:`Failing to follow the prohibitions, notes, or our instructions`,ko:`금지 및 주의 사항, 또는 당사의 주의를 따르지 않는 경우`,zh:`不遵守禁止及注意事项或我方提醒时`},
+      "近隣に迷惑を及ぼす行為":{en:`Acts that disturb the neighborhood`,ko:`근린에 폐를 끼치는 행위`,zh:`给邻居带来困扰的行为`},
+      "暴力団関係者、その他反社会的団体に属する者が利用していると認められた場合":{en:`Use by members of organized crime groups or other antisocial organizations`,ko:`폭력단 관계자, 기타 반사회적 단체에 속하는 자가 이용하고 있다고 인정된 경우`,zh:`被认定为黑社会相关人员或其他反社会团体成员使用时`},
+      "申込利用者が弊社の許可なく第三者に転貸する行為":{en:`Subletting to a third party without our permission`,ko:`신청 이용자가 당사의 허가 없이 제3자에게 전대하는 행위`,zh:`申请使用者未经我方许可向第三方转租的行为`},
+      "マルチ商法やネットワークビジネス、情報商材、投資の勧誘それに類する販売行為をしているとみなされる場合":{en:`Acts regarded as multi-level marketing, network business, information products, investment solicitation or similar sales activities`,ko:`다단계 판매나 네트워크 비즈니스, 정보 상품, 투자 권유 및 그와 유사한 판매 행위를 하고 있다고 간주되는 경우`,zh:`被视为进行传销、网络营销、信息产品、投资招揽或类似销售行为时`},
+      "強い臭気の発生する可能性のある行為":{en:`Acts that may produce strong odors`,ko:`강한 냄새가 발생할 가능성이 있는 행위`,zh:`可能产生强烈气味的行为`},
+      "防音室から漏れるような大音量の機材等を使用する行為":{en:`Using equipment at a volume that leaks from the soundproof room`,ko:`방음실에서 새어 나갈 정도의 큰 음량으로 기재 등을 사용하는 행위`,zh:`使用音量大到漏出隔音室的设备等行为`},
+      "犬、ネコ、その他の愛玩動物、家畜類等の持ち込み":{en:`Bringing dogs, cats, other pets or livestock`,ko:`개, 고양이, 기타 애완동물, 가축류 등의 반입`,zh:`携带狗、猫及其他宠物、家畜等`},
+      "発火または引火性の物品の持ち込み":{en:`Bringing flammable or ignitable items`,ko:`발화 또는 인화성 물품의 반입`,zh:`携带易燃或可燃物品`},
+      "常識を超えた備品のお持込または使用された場合":{en:`Bringing or using equipment beyond common sense`,ko:`상식을 벗어난 비품을 반입하거나 사용한 경우`,zh:`携带或使用超出常识范围的备品时`},
+      "賭博等、風紀を乱す行為、安全管理上不適当と認めた場合":{en:`Gambling or other acts that disturb public morals, or acts judged inappropriate for safety management`,ko:`도박 등 풍기를 어지럽히는 행위, 안전 관리상 부적절하다고 인정한 경우`,zh:`赌博等扰乱风纪的行为，或被认定为安全管理上不适当时`},
+      "他のお客様の迷惑になるような言動":{en:`Words or actions that disturb other guests`,ko:`다른 고객에게 폐가 되는 언행`,zh:`给其他客人带来困扰的言行`},
+      "当施設内には、喫煙所・喫煙スペースは設置されておりませんので、禁煙にご協力お願い申し上げます":{en:`There is no smoking area in this facility, so please cooperate with the no-smoking rule`,ko:`당 시설 내에는 흡연소·흡연 스페이스가 설치되어 있지 않으니, 금연에 협조 부탁드립니다`,zh:`本设施内没有吸烟区·吸烟空间，请配合禁烟`},
+      "天災、その他不可抗力によって生じた損害については一切責任を負いません。犯罪防止、施設利用状況の確認、施設管理等の観点から、施設内入口に防犯カメラを設置しておりますのでご了承ください。スタジオ内での事故は自己責任となります。スタジオ内での盗難や紛失物の責任は一切負いません。貴重品管理は各自でお願いいたします。":{en:`We accept no responsibility for damage caused by natural disasters or other force majeure. For crime prevention, confirmation of facility use, and facility management, security cameras are installed at the facility entrance; thank you for your understanding. Accidents inside the studio are at your own risk. We accept no responsibility for theft or lost items inside the studio. Please manage your valuables yourself.`,ko:`천재지변, 기타 불가항력으로 발생한 손해에 대해서는 일절 책임을 지지 않습니다. 범죄 방지, 시설 이용 상황 확인, 시설 관리 등의 관점에서 시설 내 입구에 방범 카메라를 설치하고 있으니 양해 부탁드립니다. 스튜디오 내 사고는 자기 책임입니다. 스튜디오 내 도난이나 분실물에 대한 책임은 일절 지지 않습니다. 귀중품 관리는 각자 부탁드립니다.`,zh:`对于自然灾害及其他不可抗力造成的损害，我们不承担任何责任。出于防犯、确认设施使用情况、设施管理等考虑，设施入口处安装了监控摄像头，敬请谅解。工作室内的事故由个人负责。工作室内的盗窃或遗失物我们不承担任何责任。贵重物品请各自保管。`},
+      "GOOD LUCK 管理人":{en:`GOOD LUCK Manager`,ko:`GOOD LUCK 관리자`}
+      });
+    </script>
+    <script>
+      window.__T = Object.assign(window.__T || {}, {
+      "住所":{en:`Address`,ko:`주소`,zh:`地址`},
+      "〒703-8203<br>岡山県岡山市中区国府市場331-3":{en:`331-3 Kokufuichiba, Naka Ward, Okayama City, Okayama 703-8203, Japan`,ko:`〒703-8203<br>오카야마현 오카야마시 나카구 고쿠후이치바 331-3`,zh:`〒703-8203<br>冈山县冈山市中区国府市场331-3`},
+      "お問い合わせは公式LINEからお願いいたします":{en:`Please contact us via official LINE`,ko:`문의는 공식 LINE으로 부탁드립니다`,zh:`咨询请通过官方LINE`},
+      "営業時間":{en:`Opening hours`,ko:`영업시간`,zh:`营业时间`},
+      "7:00〜23:00（最低ご利用時間 2時間〜）":{en:`7:00–23:00 (minimum rental: 2 hours)`,ko:`7:00~23:00(최소 이용 시간 2시간~)`,zh:`7:00〜23:00（最短使用时间2小时起）`},
+      "駐車場":{en:`Parking`,ko:`주차장`,zh:`停车场`},
+      "無料駐車場完備（普通車5台分）":{en:`Free parking available (5 standard cars)`,ko:`무료 주차장 완비(일반 차량 5대분)`,zh:`配备免费停车场（普通车辆5辆）`},
+      "Googleマップで経路を見る":{en:`Get directions on Google Maps`,ko:`Google 지도에서 경로 보기`,zh:`在Google地图上查看路线`},
+      "黒い建物に「GOOD LUCK」の看板が目印です":{en:`Look for the black building with the "GOOD LUCK" sign`,ko:`검은 건물에 'GOOD LUCK' 간판이 표식입니다`,zh:`黑色建筑上的“GOOD LUCK”招牌是标志`},
+      "ご予約・お問い合わせは公式LINEが確実です。お気軽にお問い合わせください。":{en:`Reservations and inquiries are most reliable via official LINE. Please feel free to contact us.`,ko:`예약·문의는 공식 LINE이 확실합니다. 편하게 문의해 주세요.`,zh:`预约·咨询通过官方LINE最可靠。请随时咨询。`},
+      "公式LINE（おすすめ）":{en:`Official LINE (recommended)`,ko:`공식 LINE(추천)`,zh:`官方LINE（推荐）`},
+      "QRコードを読み取るか、下のボタンから友だち追加してください。":{en:`Scan the QR code or add us as a friend from the button below.`,ko:`QR 코드를 스캔하거나 아래 버튼에서 친구 추가해 주세요.`,zh:`请扫描二维码或点击下方按钮添加好友。`},
+      "公式LINEを開く":{en:`Open official LINE`,ko:`공식 LINE 열기`,zh:`打开官方LINE`},
+      "スペースの様子を発信しています。":{en:`We post updates from the space.`,ko:`스페이스의 모습을 전하고 있습니다.`,zh:`发布空间的动态。`},
+      "Instagramを見る":{en:`View Instagram`,ko:`Instagram 보기`,zh:`查看Instagram`},
+      "所在地":{en:`Location`,ko:`소재지`,zh:`所在地`},
+      "〒703-8203 岡山県岡山市中区国府市場331-3":{en:`331-3 Kokufuichiba, Naka Ward, Okayama City, Okayama 703-8203`,ko:`〒703-8203 오카야마현 오카야마시 나카구 고쿠후이치바 331-3`},
+      "無料駐車場5台分完備。":{en:`Free parking for 5 cars.`,ko:`무료 주차장 5대분 완비.`,zh:`配备5辆车的免费停车场。`},
+      "アクセスを見る":{en:`See access`,ko:`오시는 길 보기`,zh:`查看交通`},
+      "レンタルスペース GOODLUCK<br> 〒703-8203 岡山県岡山市中区国府市場331-3<br> お問い合わせは公式LINEからお願いいたします<br> 営業時間：7:00〜23:00（最低ご利用時間 2時間）":{en:`Rental Space GOODLUCK<br> 331-3 Kokufuichiba, Naka Ward, Okayama City, Okayama 703-8203, Japan<br> Please contact us via official LINE<br> Opening hours: 7:00–23:00 (minimum rental: 2 hours)`,ko:`렌탈 스페이스 GOODLUCK<br> 〒703-8203 오카야마현 오카야마시 나카구 고쿠후이치바 331-3<br> 문의는 공식 LINE으로 부탁드립니다<br> 영업시간: 7:00~23:00(최소 이용 시간 2시간)`,zh:`租赁空间 GOODLUCK<br> 〒703-8203 冈山县冈山市中区国府市场331-3<br> 咨询请通过官方LINE<br> 营业时间：7:00〜23:00（最短使用时间2小时）`},
+      "<span>© レンタルスペース GOODLUCK</span><span>HP制作：HIROKO KANKI</span>":{en:`<span>© Rental Space GOODLUCK</span><span>Website by HIROKO KANKI</span>`,ko:`<span>© 렌탈 스페이스 GOODLUCK</span><span>홈페이지 제작: HIROKO KANKI</span>`,zh:`<span>© 租赁空间 GOODLUCK</span><span>网站制作：HIROKO KANKI</span>`},
+      "閉じる":{en:`Close`,ko:`닫기`,zh:`关闭`}
+      });
+    </script>
+    <script>
+      (function(){
+        "use strict";
+        var T = window.__T || {};
+        var H = {
+          chipPrice:{en:`Base fee <strong>¥1,000</strong> / hour (up to 10 people)`,ko:`기본 요금 <strong>1,000엔</strong> / 1시간 (10명까지)`,zh:`基本费用 <strong>1,000日元</strong> / 1小时（最多10人）`},
+          priceLines:{en:`<span class="nw">+¥500<small> / hour</small></span> <small>or</small> <span class="nw">+¥2,000<small> / visit</small></span>`,ko:`<span class="nw">+500<small>엔</small>/1시간</span> <small>또는</small> <span class="nw">+2,000<small>엔</small>/1회 이용</span>`,zh:`<span class="nw">＋500<small>日元</small>/1小时</span> <small>或</small> <span class="nw">＋2,000<small>日元</small>/1次</span>`}
+        };
+        var TITLES = {
+          ja:"レンタルスペース GOODLUCK｜岡山市中区の防音レンタルスペース",
+          en:"Rental Space GOODLUCK | Soundproof Rental Space in Naka Ward, Okayama",
+          ko:"렌탈 스페이스 GOODLUCK | 오카야마시 나카구의 방음 렌탈 스페이스",
+          zh:"租赁空间 GOODLUCK｜冈山市中区的隔音租赁空间"
+        };
+        var HOURS_LBL = {ja:"ご利用時間：",en:"Duration:",ko:"이용 시간:",zh:"使用时间："};
+        var PLACE_MAIN = {ja:"岡山県岡山市中区 ｜ 防音レンタルスペース",en:"Naka Ward, Okayama City, Okayama | Soundproof Rental Space",ko:"오카야마현 오카야마시 나카구 | 방음 렌탈 스페이스",zh:"冈山县冈山市中区｜隔音租赁空间"};
+        var ARIA_MENU = {ja:"メニューを開く",en:"Open menu",ko:"메뉴 열기",zh:"打开菜单"};
+        var ARIA_TOP = {ja:"トップへ戻る",en:"Back to top",ko:"맨 위로 돌아가기",zh:"回到顶部"};
+        var ARIA_PLACE = {ja:"地図を見る（アクセス欄へ移動します）",en:"View the map (goes to the Access section)",ko:"지도 보기(오시는 길로 이동합니다)",zh:"查看地图（前往交通部分）"};
+        function norm(s){ return s.replace(/\s+/g," ").trim(); }
+        var INLINE = {BR:1,SPAN:1,SMALL:1,STRONG:1,EM:1,B:1,A:1};
+        function isUnit(el){
+          var tag = (el.tagName || "").toUpperCase();
+          if(tag==="SCRIPT"||tag==="STYLE"||tag==="SVG"||tag==="NAV"||tag==="INPUT"||tag==="TEXTAREA"||tag==="SELECT"||tag==="IMG") return false;
+          if(el.hasAttribute("data-i18n-skip")||el.hasAttribute("data-i18n-skip-parent")||el.hasAttribute("data-i18n-html")) return false;
+          if(el.querySelector("[data-i18n-skip]")) return false;
+          if(!norm(el.textContent)) return false;
+          var kids = el.children;
+          for(var i=0;i<kids.length;i++){
+            var k = kids[i];
+            var kt = (k.tagName || "").toUpperCase();
+            if(kt==="SVG") continue;
+            if(!INLINE[kt]) return false;
+            if(k.children.length) return false;
+          }
+          return true;
+        }
+        var units = [], unitSet = [];
+        function hasUnitAncestor(el){ for(var i=0;i<unitSet.length;i++){ if(unitSet[i].contains(el)) return true; } return false; }
+        var all = document.body.querySelectorAll("*");
+        for(var i=0;i<all.length;i++){
+          var el = all[i];
+          if(hasUnitAncestor(el)) continue;
+          if(!isUnit(el)) continue;
+          var hasSvg = false;
+          for(var c=0;c<el.children.length;c++){ if((el.children[c].tagName || "").toUpperCase()==="SVG") hasSvg = true; }
+          var mode = hasSvg ? "text" : "html";
+          var key = mode==="text" ? norm(el.textContent) : norm(el.innerHTML);
+          if(!key) continue;
+          units.push({el:el, mode:mode, key:key, orig: mode==="html" ? el.innerHTML : null});
+          unitSet.push(el);
+        }
+        var htmlUnits = [];
+        Array.prototype.forEach.call(document.querySelectorAll("[data-i18n-html]"), function(el){
+          htmlUnits.push({el:el, key:el.getAttribute("data-i18n-html"), orig:el.innerHTML});
+        });
+        function applyText(el, txt){
+          var nodes = el.childNodes;
+          for(var i=0;i<nodes.length;i++){
+            if(nodes[i].nodeType===3 && norm(nodes[i].nodeValue)){ nodes[i].nodeValue = txt; return; }
+          }
+        }
+        function setLang(lang){
+          document.documentElement.lang = (lang==="zh" ? "zh-CN" : lang);
+          document.documentElement.setAttribute("data-lang", lang);
+          document.title = TITLES[lang];
+          units.forEach(function(u){
+            if(u.mode==="html"){
+              u.el.innerHTML = (lang==="ja") ? u.orig : ((T[u.key] && T[u.key][lang]) || u.orig);
+            }else{
+              applyText(u.el, (lang==="ja") ? u.key : ((T[u.key] && T[u.key][lang]) || u.key));
+            }
+          });
+          htmlUnits.forEach(function(u){
+            u.el.innerHTML = (lang==="ja") ? u.orig : ((H[u.key] && H[u.key][lang]) || u.orig);
+          });
+          var hl = document.querySelector('label[for="simHours"]');
+          if(hl && hl.childNodes[0] && hl.childNodes[0].nodeType===3){ hl.childNodes[0].nodeValue = HOURS_LBL[lang]; }
+          var hp = document.getElementById("heroPlace");
+          if(hp){
+            hp.setAttribute("aria-label", ARIA_PLACE[lang]);
+            var nodes = hp.childNodes;
+            for(var n=0;n<nodes.length;n++){
+              if(nodes[n].nodeType===3 && norm(nodes[n].nodeValue)){ nodes[n].nodeValue = " " + PLACE_MAIN[lang] + " "; break; }
+            }
+          }
+          var mb = document.getElementById("menuBtn");
+          if(mb) mb.setAttribute("aria-label", ARIA_MENU[lang]);
+          var tt = document.getElementById("toTop");
+          if(tt) tt.setAttribute("aria-label", ARIA_TOP[lang]);
+          Array.prototype.forEach.call(document.querySelectorAll("[data-lang-btn]"), function(b){
+            var on = b.getAttribute("data-lang-btn")===lang;
+            b.classList.toggle("on", on);
+            b.setAttribute("aria-pressed", on ? "true" : "false");
+          });
+          if(window.__simCalc) window.__simCalc();
+        }
+        Array.prototype.forEach.call(document.querySelectorAll("[data-lang-btn]"), function(b){
+          b.addEventListener("click", function(){ setLang(b.getAttribute("data-lang-btn")); });
+        });
+        /* back to top */
+        var toTop = document.getElementById("toTop");
+        function onScroll(){
+          if(window.scrollY > 420){ toTop.classList.add("show"); } else { toTop.classList.remove("show"); }
+        }
+        window.addEventListener("scroll", onScroll, {passive:true});
+        onScroll();
+        toTop.addEventListener("click", function(){
+          var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          window.scrollTo({top:0, behavior: reduce ? "auto" : "smooth"});
+        });
+      })();
+    </script>
+  </body>
+</html>
