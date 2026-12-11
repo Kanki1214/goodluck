@@ -449,6 +449,9 @@
         .arcade-body{padding:24px 20px}
       }
 
+      /* hemp panel inside the services section */
+      .hemp-panel{background:var(--mint);border-radius:24px;padding:clamp(26px,4vw,44px);margin-bottom:44px}
+      .hemp-panel .sec-head{margin-bottom:30px}
       /* option / salon */
       .salon-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:start}
       .salon-grid p{font-size:15.5px;margin:0 0 14px}
@@ -588,36 +591,26 @@
         font-weight:800;font-size:19px;line-height:1.5;color:var(--ink);
       }
       .ehon-banner .eb-sub{margin:3px 0 0;font-size:13.5px;color:var(--ink-soft)}
-      .ehon-banner .eb-btn{flex:none}
       @media (max-width:720px){
         .ehon-entry{padding-top:40px}
         .ehon-banner{padding:18px}
-        .ehon-banner .eb-btn{width:100%}
       }
 
-      /* ---------- ehon (picture book) ---------- */
-      .ehon{
-        position:fixed;inset:0;z-index:200;display:none;flex-direction:column;
-        background:linear-gradient(180deg,#fffdf4 0%,#faf3dc 55%,#f3ecd9 100%);
-        color:#262a38;
+      /* ---------- ehon (picture book, inline — sits on the page as a book) ---------- */
+      .ehon-inline{margin-top:26px;color:#262a38}
+      .ehon-cover{
+        max-width:692px;margin:0 auto;padding:13px 13px 16px 17px;
+        background:linear-gradient(140deg,#6d8a52 0%,var(--moss) 45%,var(--moss-deep) 100%);
+        border-radius:10px 22px 22px 10px;
+        box-shadow:0 26px 50px rgba(76,104,57,.30),0 6px 14px rgba(76,104,57,.20),
+          inset 0 1px 0 rgba(255,255,255,.35),inset 0 0 0 1px rgba(60,80,40,.25);
       }
-      .ehon.open{display:flex}
-      .ehon-top{
-        flex:none;display:flex;align-items:center;gap:10px;
-        padding:10px 14px;border-bottom:1px solid #ddd2b8;background:rgba(255,253,244,.94);
+      .ehon-book{position:relative;width:100%;max-width:640px;height:clamp(500px,80svh,660px);margin:0 auto;perspective:1800px}
+      .ehon-hint{margin:12px 0 0;text-align:center;font-size:13px;color:var(--ink-soft)}
+      @media (max-width:720px){
+        .ehon-cover{padding:10px 10px 13px 13px}
+        .ehon-book{height:min(78svh,600px)}
       }
-      .ehon-back{
-        display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;
-        border-radius:999px;border:1px solid #ddd2b8;background:#fff;color:#262a38;
-        font-family:inherit;font-weight:900;font-size:14.5px;cursor:pointer;
-      }
-      .ehon-title{
-        font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800;color:#1b2a4a;font-size:15.5px;
-        white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-      }
-      .ehon-count{margin-left:auto;font-weight:900;color:#8a6d1f;font-size:14px;white-space:nowrap}
-      .ehon-stage{flex:1;min-height:0;display:flex;padding:18px 16px 16px}
-      .ehon-book{position:relative;flex:1;width:100%;max-width:640px;margin:0 auto;perspective:1800px}
       .ehon-page{
         position:absolute;inset:0;display:none;overflow-y:auto;-webkit-overflow-scrolling:touch;
         background:linear-gradient(90deg,#f3ead2 0,#fffdf4 4.5%,#fffdf4 96%,#efe4c8 100%);
@@ -649,7 +642,7 @@
       .ehon-page .eh-img img{width:100%;aspect-ratio:3/2;object-fit:cover}
       .ehon-page .eh-img.portrait{display:flex;justify-content:center;background:transparent;box-shadow:none;overflow:visible}
       .ehon-page .eh-img.portrait img{
-        width:auto;height:min(50dvh,470px);max-width:100%;aspect-ratio:auto;object-fit:contain;
+        width:auto;height:min(44svh,430px);max-width:100%;aspect-ratio:auto;object-fit:contain;
         border-radius:22px;box-shadow:0 14px 34px rgba(27,42,74,.16);
       }
       .ehon-page .eh-img.portrait.small img{height:min(30dvh,260px)}
@@ -681,12 +674,10 @@
       }
       .eh-end img.qr{width:118px;height:118px;border-radius:12px;border:1px solid #b9ecc9;background:#fff;margin:16px auto 4px}
       .eh-end .eh-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
-      .ehon .btn-ghost{color:#262a38;border-color:#a37f22;background:transparent}
-      .ehon .btn-ghost:hover{background:rgba(201,162,39,.12)}
+      .ehon-inline .btn-ghost{color:#262a38;border-color:#a37f22;background:transparent}
+      .ehon-inline .btn-ghost:hover{background:rgba(201,162,39,.12)}
       .ehon-nav{
-        flex:none;display:flex;align-items:center;gap:12px;
-        padding:12px 16px calc(12px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
-        border-top:1px solid #ddd2b8;background:rgba(255,253,244,.96);
+        display:flex;align-items:center;gap:12px;max-width:692px;margin:18px auto 0;padding:0 2px;
       }
       .ehon-nav button{
         flex:1;min-height:54px;border-radius:999px;border:2px solid transparent;cursor:pointer;
@@ -844,7 +835,7 @@
         <a href="#flow">ご利用の流れ・用途</a>
         <a href="#gallery">ギャラリー</a>
         <a href="#option">オプション（個室・サロン仕様）</a>
-        <a href="#service">トークセン・シートエクステ</a>
+        <a href="#service">サービス紹介</a>
         <a href="#rules">利用規約</a>
         <a href="#access">アクセス</a>
         <a href="#contact">お問い合わせ</a>
@@ -1037,7 +1028,201 @@
               <p class="eb-title">GOODLUCKの座敷童子ちゃん</p>
               <p class="eb-sub">〜ちょっと不思議で、ちょっと幸せな物語〜を、水彩の絵本でお読みいただけます。</p>
             </div>
-            <button type="button" class="btn btn-gold eb-btn" id="ehonOpen">🍀 座敷童子ちゃんの絵本を読む</button>
+          </div>
+          <!-- picture book : always open on the page, in the shape of a book -->
+          <div class="ehon-inline" id="ehon" aria-label="絵本「GOODLUCKの座敷童子ちゃん」">
+            <div class="ehon-cover">
+            <div class="ehon-book" id="ehonBook">
+             <!-- cover -->
+             <article class="ehon-page">
+               <div class="eh-img portrait">
+                 <img src="assets/story-cover.webp" alt="四つ葉のクローバーを掲げる座敷童子ちゃんの水彩イラスト" />
+               </div>
+               <div class="eh-cover-title">
+                 <h2>🍀 GOODLUCKの<br />座敷童子ちゃん</h2>
+                 <p>〜ちょっと不思議で、ちょっと幸せな物語〜</p>
+               </div>
+             </article>
+
+             <!-- 1 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-room.webp" alt="鏡の壁と黄色い壁のあるGOODLUCKの部屋に、小さな足あとが光る水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
+                 <p>GOODLUCKには、<br />以前からたくさんの「不思議な出来事」があります。</p>
+                 <p>誰もいないのに、突然……</p>
+               </div>
+             </article>
+
+             <!-- 2 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-bin.webp" alt="勝手に開くゴミ箱と光る入口センサー、海の中みたいなトイレに渦巻く水の水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
+                 <p>🗑️ 手をかざして開けるゴミ箱が開いたり</p>
+                 <p>📹 入口のセンサーが、誰もいないのに反応したり</p>
+                 <p>🚽 誰もトイレに入っていないのに、自動で水が流れたり</p>
+               </div>
+             </article>
+
+             <!-- 3 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-mirror.webp" alt="鏡に光る6つの小さな手あとと、横から顔を出す座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
+                 <p>そして最近では……</p>
+                 <p>ピカピカに磨いた鏡に、なぜか手あとが。</p>
+                 <p>一度きれいにしたはずなのに、<br />また現れた手あと。</p>
+                 <p>その数、なんと……</p>
+                 <p class="eh-big">6か所。👣</p>
+                 <p class="eh-center">「どうしてだろう？」</p>
+               </div>
+             </article>
+
+             <!-- 4 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-peek.webp" alt="扉の陰から顔を出す座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
+                 <p>そんな不思議な出来事が重なるたびに、<br />私たちはいつしか、こう思うようになりました。</p>
+                 <p class="eh-big">「もしかして……座敷童子ちゃんがいるのかも？」🍀</p>
+               </div>
+             </article>
+
+             <!-- 5 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-house.webp" alt="GOODLUCKの鏡の壁の前で木の床に座る座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
+                 <h3>👧 座敷童子って？</h3>
+                 <p>座敷童子（ざしきわらし）は、<br />日本の昔話や伝承に登場する、<br />家に住みつく子どもの姿をした存在として知られています。</p>
+                 <p>座敷童子がいる家は栄え、<br />そこに住む人に幸運や福をもたらすと昔から言われています。</p>
+                 <p>姿を見た人には幸運が訪れる――<br />そんな言い伝えもあります。</p>
+               </div>
+             </article>
+
+             <!-- 6 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-wave.webp" alt="GOODLUCKの部屋で手を振る座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
+                 <p>だからGOODLUCKでは、</p>
+                 <p>「怖い存在」ではなく、<br />幸せを運んでくれる小さな存在。</p>
+                 <p>そんなふうに、親しみを込めて</p>
+                 <p class="eh-big">「GOODLUCKの座敷童子ちゃん」</p>
+                 <p class="eh-center">と呼んでいます🍀</p>
+               </div>
+             </article>
+
+             <!-- 7 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-sign.webp" alt="光る小さな足あとと、白いパーテーションの陰から顔を出す座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
+                 <h3>✨ GOODLUCKで起こる小さな不思議</h3>
+                 <p>もしかしたら、</p>
+                 <p>ゴミ箱が勝手に開いたのも……</p>
+                 <p>誰もいないのにセンサーが鳴ったのも……</p>
+                 <p>誰も入っていないトイレの水が流れたのも……</p>
+                 <p>鏡に手あとが残っていたのも……</p>
+                 <p>座敷童子ちゃんが<br />「ここにいるよ♪」と<br />遊びに来ているサインなのかもしれません。</p>
+               </div>
+             </article>
+
+             <!-- 8 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-room.webp" alt="鏡の壁と黄色い壁のあるGOODLUCKの部屋に、小さな足あとが光る水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
+                 <p>もちろん、その原因は分かりません。</p>
+                 <p>でも、</p>
+                 <p>「今の何だったんだろう？」</p>
+                 <p>と笑いながら話せるような、<br />そんな小さな不思議がGOODLUCKにはあります。</p>
+               </div>
+             </article>
+
+             <!-- 9 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-peek.webp" alt="扉の陰から顔を出す座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
+                 <h3>🍀 座敷童子ちゃんを感じたら……</h3>
+                 <p>もしGOODLUCKに来て、</p>
+                 <p>「今、誰もいないのに何か反応した？」</p>
+                 <p>「なんだか不思議なことが起こった！」</p>
+                 <p>そんな瞬間があったら……</p>
+                 <p>もしかすると、座敷童子ちゃんが遊びに来ているのかもしれません😊</p>
+               </div>
+             </article>
+
+             <!-- 10 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-gather.webp" alt="GOODLUCKで楽しく集まる人々と、それを見守る座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
+                 <p>そして、</p>
+                 <p>座敷童子ちゃんを感じたあなたに<br />小さな幸せが訪れますように。</p>
+                 <p>素敵なご縁がありますように。</p>
+                 <p>楽しい時間になりますように。</p>
+                 <p>GOODLUCKで過ごした時間が、<br />あなたにとって幸運のきっかけになりますように。</p>
+                 <div class="eh-trio">
+                   <span>🌱 人が集まり</span>
+                   <span>🍀 ご縁が生まれ</span>
+                   <span>✨ 幸せが広がる</span>
+                 </div>
+                 <p class="eh-big">それが、GOODLUCKです。</p>
+               </div>
+             </article>
+
+             <!-- 11 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-steps.webp" alt="明るい扉口へ続く、小さな光る足あとの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
+                 <h3>👣 あなたは何か感じる？</h3>
+                 <p>GOODLUCKを訪れた際に、<br />もし「ちょっと不思議だな」と思う出来事があったら、<br />ぜひ教えてください。</p>
+               </div>
+             </article>
+
+             <!-- back cover -->
+             <article class="ehon-page">
+               <div class="eh-img portrait small">
+                 <img src="assets/story-cover.webp" alt="四つ葉のクローバーを掲げる座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text eh-end">
+                 <p class="eh-owari">おわり</p>
+                 <p>あなたが出会った「GOODLUCKの不思議」も、<br />この物語に加わるかもしれません。🍀</p>
+                 <p>不思議な出来事のご報告や、GOODLUCKへのご相談は、公式LINEからどうぞ。</p>
+                 <img class="qr" src="assets/line-qr-s107315227.jpg" alt="公式LINEのQRコード" loading="lazy" />
+                 <p style="margin-top:14px">
+                   <a class="btn btn-line" href="https://lin.ee/SzAqWNC" target="_blank" rel="noopener">公式LINEを開く</a>
+                 </p>
+                 <div class="eh-actions">
+                   <button type="button" class="btn btn-ghost" id="ehRestart">はじめから読む</button>
+                 </div>
+               </div>
+             </article>
+             <button type="button" class="eh-edge eh-edge-prev" id="ehEdgePrev" aria-label="まえのページ"></button>
+             <button type="button" class="eh-edge eh-edge-next" id="ehEdgeNext" aria-label="つぎのページ"></button>
+            </div>
+            </div>
+            <div class="ehon-nav">
+              <button type="button" class="eh-prev" id="ehPrev">← まえのページ</button>
+              <span class="eh-dots" id="ehDots">1 / 13</span>
+              <button type="button" class="eh-next" id="ehNext">つぎのページ →</button>
+            </div>
+            <p class="ehon-hint">ページのはしをタップ、またはスワイプでもめくれます。</p>
           </div>
         </div>
       </div>
@@ -1257,11 +1442,72 @@
         <div class="wrap">
           <div class="sec-head">
             <span class="en">Services</span>
-            <h2>トークセン指導・シートエクステ</h2>
+            <h2>サービス紹介</h2>
             <div class="orn"><svg viewBox="-25 -25 50 52" aria-hidden="true"><use href="#clover-brand"/></svg></div>
-            <p>GOODLUCKでは、スペースの貸し出しのほか、トークセンの指導とシートエクステの体験・販売も行っています。</p>
+            <p>GOODLUCKでは、スペースの貸し出しのほか、麻製品の販売、シートエクステ、トークセンの指導も行っています。</p>
           </div>
+          <div class="hemp-panel" id="hemp">
+            <div class="sec-head">
+              <span class="en">Hemp Products</span>
+              <h2>いま注目の『麻』製品、購入できます</h2>
+              <div class="orn"><svg viewBox="-25 -25 50 52" aria-hidden="true"><use href="#clover-brand"/></svg></div>
+              <p>いまとても注目を浴びている麻（ヘンプ）の製品を、レンタルスペースGOODLUCKで購入できます。実際に試してから購入できるので、初めての方も安心です。</p>
+            </div>
+            <div class="salon-grid">
+              <div>
+                <h3 class="mini-title">取り扱い製品（キャナウェイ）</h3>
+                <p>キャナウェイで日本で販売されている製品は、すべてGOODLUCKで実際に試してから購入できます。気になる製品がありましたら、お気軽にお声がけください。</p>
+              </div>
+              <img class="main" src="assets/hemp-showcase.jpg" alt="ガラスショーケースに並ぶ麻（ヘンプ）製品" loading="lazy" />
+            </div>
+            <ul class="hemp-list">
+              <li>サルヴェ</li>
+              <li>トラベルサルヴェ（10個入り）</li>
+              <li>トラベルサルベとピュアゴールド3mlのミニセット</li>
+              <li>ピュアゴールド2000mg</li>
+              <li>ピュアゴールド1000mg</li>
+              <li>ピュアゴールド ソフトジェル</li>
+              <li>ピュアCBDリキッド500mg</li>
+              <li>高麗人参とヘンプの保湿剤</li>
+              <li>ゴボウとヘンプのクレンザー</li>
+              <li>白牡丹とヘンプの美容液</li>
+              <li>アクティブ3 ヘンプオイル</li>
+              <li>Hemp+Vape（使い切りタイプ）</li>
+              <li>キャナウェイ ロールオン</li>
+              <li>ハイドロラックス ボディクリーム</li>
+            </ul>
+            <p class="hemp-note">お問い合わせ・ご購入は公式LINEからお気軽にどうぞ。</p>
+            <div class="hemp-cta">
+              <a class="btn btn-line" href="https://lin.ee/SzAqWNC" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.5 7.9.3.1.8.2.9.5l.4 1.6c.1.3.3 1 .9.6.1 0 2.4-1.7 3.3-2.9 2.4-1.3 4-3.6 4-6.7C20 6.6 17.5 3 12 3Z"/></svg>
+                公式LINEで相談
+              </a>
+            </div>
+          </div>
+
           <div class="svc-grid">
+            <article class="svc">
+              <span class="svc-tag">SHEET EXTE</span>
+              <h3>シートエクステ 体験・販売</h3>
+              <p>話題の「シートエクステ」を体験できます。切らない・傷めない・すぐ変われる、SNSで注目されている新感覚エクステです。GOODLUCKでは実際に<strong>見て・触れて・試着</strong>してからご購入いただけます。</p>
+              <ul>
+                <li>カット不要、接着・編み込みなし、髪を傷めにくいシート状エクステ</li>
+                <li>「ぺろりんちょ」と簡単に装着でき、短時間でイメージチェンジ</li>
+                <li>実際のシートエクステを試着し、鏡の前で装着感・長さ・ボリュームを確認</li>
+                <li>写真・動画撮影OK</li>
+                <li>在庫がある場合はその場で購入可能／ない場合は購入方法をご案内</li>
+              </ul>
+              <p>体験・試着は<strong>完全予約制</strong>、GOODLUCKレンタルスペース内で実施します。試着のみOK、購入のみのご相談も可。詳細や空き状況は公式LINEよりお問い合わせください。</p>
+              <div class="spacer"></div>
+              <div class="btn-row">
+                <a class="btn btn-line" href="https://lin.ee/SzAqWNC" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.5 7.9.3.1.8.2.9.5l.4 1.6c.1.3.3 1 .9.6.1 0 2.4-1.7 3.3-2.9 2.4-1.3 4-3.6 4-6.7C20 6.6 17.5 3 12 3Z"/></svg>
+                  公式LINEで予約・相談
+                </a>
+                <a class="btn btn-ghost" href="https://www.sheetexte.com" target="_blank" rel="noopener">シートエクステ公式サイト</a>
+              </div>
+            </article>
+
             <article class="svc">
               <span class="svc-tag">TOKSEN</span>
               <h3>トークセン指導</h3>
@@ -1287,74 +1533,6 @@
                 トークセン指導をLINEで相談
               </a>
             </article>
-
-            <article class="svc">
-              <span class="svc-tag">SHEET EXTE</span>
-              <h3>シートエクステ 体験・販売</h3>
-              <p>話題の「シートエクステ」を体験できます。切らない・傷めない・すぐ変われる、SNSで注目されている新感覚エクステです。GOODLUCKでは実際に<strong>見て・触れて・試着</strong>してからご購入いただけます。</p>
-              <ul>
-                <li>カット不要、接着・編み込みなし、髪を傷めにくいシート状エクステ</li>
-                <li>「ぺろりんちょ」と簡単に装着でき、短時間でイメージチェンジ</li>
-                <li>実際のシートエクステを試着し、鏡の前で装着感・長さ・ボリュームを確認</li>
-                <li>写真・動画撮影OK</li>
-                <li>在庫がある場合はその場で購入可能／ない場合は購入方法をご案内</li>
-              </ul>
-              <p>体験・試着は<strong>完全予約制</strong>、GOODLUCKレンタルスペース内で実施します。試着のみOK、購入のみのご相談も可。詳細や空き状況は公式LINEよりお問い合わせください。</p>
-              <div class="spacer"></div>
-              <div class="btn-row">
-                <a class="btn btn-line" href="https://lin.ee/SzAqWNC" target="_blank" rel="noopener">
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.5 7.9.3.1.8.2.9.5l.4 1.6c.1.3.3 1 .9.6.1 0 2.4-1.7 3.3-2.9 2.4-1.3 4-3.6 4-6.7C20 6.6 17.5 3 12 3Z"/></svg>
-                  公式LINEで予約・相談
-                </a>
-                <a class="btn btn-ghost" href="https://www.sheetexte.com" target="_blank" rel="noopener">シートエクステ公式サイト</a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===== HEMP ===== -->
-      <section class="sec hemp-sec" id="hemp">
-        <div class="wrap">
-          <div class="sec-head">
-            <span class="en">Hemp Products</span>
-            <h2>いま注目の『麻』製品、購入できます</h2>
-            <div class="orn"><svg viewBox="-25 -25 50 52" aria-hidden="true"><use href="#clover-brand"/></svg></div>
-            <p>いまとても注目を浴びている麻（ヘンプ）の製品を、レンタルスペースGOODLUCKで購入できます。実際に試してから購入できるので、初めての方も安心です。</p>
-          </div>
-          <div class="salon-grid">
-            <div>
-              <h3 class="mini-title">取り扱い製品（キャナウェイ）</h3>
-              <p>キャナウェイで日本で販売されている製品は、すべてGOODLUCKで実際に試してから購入できます。気になる製品がありましたら、お気軽にお声がけください。</p>
-            </div>
-            <img class="main" src="assets/hemp-showcase.jpg" alt="ガラスショーケースに並ぶ麻（ヘンプ）製品" loading="lazy" />
-          </div>
-          <ul class="hemp-list">
-            <li>サルヴェ</li>
-            <li>トラベルサルヴェ（10個入り）</li>
-            <li>ピュアゴールド2000mg</li>
-            <li>ピュアゴールド1000mg</li>
-            <li>ピュアゴールド ソフトジェル</li>
-            <li>ピュアCBDリキッド500mg</li>
-            <li>高麗人参とヘンプの保湿剤</li>
-            <li>ゴボウとヘンプのクレンザー</li>
-            <li>白牡丹とヘンプの美容液</li>
-            <li>アクティブ3 ヘンプオイル</li>
-            <li>Hemp+Vape（使い切りタイプ）</li>
-            <li>キャナウェイ ロールオン</li>
-            <li>ハイドロラックス ボディクリーム</li>
-            <li>プレミアムフォーカス（10本）</li>
-            <li>プレミアムフォーカス（20本）</li>
-            <li>プレミアムフォーカス（40本）</li>
-            <li>プレミアムフォーカス（50本）</li>
-            <li>プレミアムフォーカス（200本）</li>
-          </ul>
-          <p class="hemp-note">お問い合わせ・ご購入は公式LINEからお気軽にどうぞ。</p>
-          <div class="hemp-cta">
-            <a class="btn btn-line" href="https://lin.ee/SzAqWNC" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.5 7.9.3.1.8.2.9.5l.4 1.6c.1.3.3 1 .9.6.1 0 2.4-1.7 3.3-2.9 2.4-1.3 4-3.6 4-6.7C20 6.6 17.5 3 12 3Z"/></svg>
-              公式LINEで相談
-            </a>
           </div>
         </div>
       </section>
@@ -1572,7 +1750,7 @@
             <a href="#price">料金</a>
             <a href="#gallery">ギャラリー</a>
             <a href="#option">オプション</a>
-            <a href="#service">トークセン・シートエクステ</a>
+            <a href="#service">サービス紹介</a>
             <a href="#rules">利用規約</a>
             <a href="#access">アクセス</a>
             <a href="#contact">お問い合わせ</a>
@@ -1601,209 +1779,6 @@
       <svg viewBox="-25 -25 50 52" aria-hidden="true"><use href="#clover-brand"/></svg>
       <span>TOP</span>
     </button>
-
-    <!-- picture book overlay -->
-    <div class="ehon" id="ehon" role="dialog" aria-modal="true" aria-label="絵本「GOODLUCKの座敷童子ちゃん」">
-      <div class="ehon-top">
-        <button type="button" class="ehon-back" data-ehon-close>← HPにもどる</button>
-        <span class="ehon-title">🍀 GOODLUCKの座敷童子ちゃん</span>
-        <span class="ehon-count" id="ehCount">1 / 13</span>
-      </div>
-
-      <div class="ehon-stage" id="ehonStage">
-       <div class="ehon-book" id="ehonBook">
-        <!-- cover -->
-        <article class="ehon-page">
-          <div class="eh-img portrait">
-            <img src="assets/story-cover.webp" alt="四つ葉のクローバーを掲げる座敷童子ちゃんの水彩イラスト" />
-          </div>
-          <div class="eh-cover-title">
-            <h2>🍀 GOODLUCKの<br />座敷童子ちゃん</h2>
-            <p>〜ちょっと不思議で、ちょっと幸せな物語〜</p>
-          </div>
-        </article>
-
-        <!-- 1 -->
-        <article class="ehon-page">
-          <div class="eh-img">
-            <img src="assets/story-room.webp" alt="鏡の壁と黄色い壁のあるGOODLUCKの部屋に、小さな足あとが光る水彩イラスト" loading="lazy" />
-          </div>
-          <div class="eh-text">
-            <p>GOODLUCKには、<br />以前からたくさんの「不思議な出来事」があります。</p>
-            <p>誰もいないのに、突然……</p>
-          </div>
-        </article>
-
-        <!-- 2 -->
-        <article class="ehon-page">
-          <div class="eh-img">
-            <img src="assets/story-bin.webp" alt="勝手に開くゴミ箱と光る入口センサー、海の中みたいなトイレに渦巻く水の水彩イラスト" loading="lazy" />
-          </div>
-          <div class="eh-text">
-            <p>🗑️ 手をかざして開けるゴミ箱が開いたり</p>
-            <p>📹 入口のセンサーが、誰もいないのに反応したり</p>
-            <p>🚽 誰もトイレに入っていないのに、自動で水が流れたり</p>
-          </div>
-        </article>
-
-        <!-- 3 -->
-        <article class="ehon-page">
-          <div class="eh-img">
-            <img src="assets/story-mirror.webp" alt="鏡に光る6つの小さな手あとと、横から顔を出す座敷童子ちゃんの水彩イラスト" loading="lazy" />
-          </div>
-          <div class="eh-text">
-            <p>そして最近では……</p>
-            <p>ピカピカに磨いた鏡に、なぜか手あとが。</p>
-            <p>一度きれいにしたはずなのに、<br />また現れた手あと。</p>
-            <p>その数、なんと……</p>
-            <p class="eh-big">6か所。👣</p>
-            <p class="eh-center">「どうしてだろう？」</p>
-          </div>
-        </article>
-
-        <!-- 4 -->
-        <article class="ehon-page">
-          <div class="eh-img">
-            <img src="assets/story-peek.webp" alt="扉の陰から顔を出す座敷童子ちゃんの水彩イラスト" loading="lazy" />
-          </div>
-          <div class="eh-text">
-            <p>そんな不思議な出来事が重なるたびに、<br />私たちはいつしか、こう思うようになりました。</p>
-            <p class="eh-big">「もしかして……座敷童子ちゃんがいるのかも？」🍀</p>
-          </div>
-        </article>
-
-        <!-- 5 -->
-        <article class="ehon-page">
-          <div class="eh-img">
-            <img src="assets/story-house.webp" alt="GOODLUCKの鏡の壁の前で木の床に座る座敷童子ちゃんの水彩イラスト" loading="lazy" />
-          </div>
-          <div class="eh-text">
-            <h3>👧 座敷童子って？</h3>
-            <p>座敷童子（ざしきわらし）は、<br />日本の昔話や伝承に登場する、<br />家に住みつく子どもの姿をした存在として知られています。</p>
-            <p>座敷童子がいる家は栄え、<br />そこに住む人に幸運や福をもたらすと昔から言われています。</p>
-            <p>姿を見た人には幸運が訪れる――<br />そんな言い伝えもあります。</p>
-          </div>
-        </article>
-
-        <!-- 6 -->
-        <article class="ehon-page">
-          <div class="eh-img">
-            <img src="assets/story-wave.webp" alt="GOODLUCKの部屋で手を振る座敷童子ちゃんの水彩イラスト" loading="lazy" />
-          </div>
-          <div class="eh-text">
-            <p>だからGOODLUCKでは、</p>
-            <p>「怖い存在」ではなく、<br />幸せを運んでくれる小さな存在。</p>
-            <p>そんなふうに、親しみを込めて</p>
-            <p class="eh-big">「GOODLUCKの座敷童子ちゃん」</p>
-            <p class="eh-center">と呼んでいます🍀</p>
-          </div>
-        </article>
-
-        <!-- 7 -->
-        <article class="ehon-page">
-          <div class="eh-img">
-            <img src="assets/story-sign.webp" alt="光る小さな足あとと、白いパーテーションの陰から顔を出す座敷童子ちゃんの水彩イラスト" loading="lazy" />
-          </div>
-          <div class="eh-text">
-            <h3>✨ GOODLUCKで起こる小さな不思議</h3>
-            <p>もしかしたら、</p>
-            <p>ゴミ箱が勝手に開いたのも……</p>
-            <p>誰もいないのにセンサーが鳴ったのも……</p>
-            <p>誰も入っていないトイレの水が流れたのも……</p>
-            <p>鏡に手あとが残っていたのも……</p>
-            <p>座敷童子ちゃんが<br />「ここにいるよ♪」と<br />遊びに来ているサインなのかもしれません。</p>
-          </div>
-        </article>
-
-        <!-- 8 -->
-        <article class="ehon-page">
-          <div class="eh-img">
-            <img src="assets/story-room.webp" alt="鏡の壁と黄色い壁のあるGOODLUCKの部屋に、小さな足あとが光る水彩イラスト" loading="lazy" />
-          </div>
-          <div class="eh-text">
-            <p>もちろん、その原因は分かりません。</p>
-            <p>でも、</p>
-            <p>「今の何だったんだろう？」</p>
-            <p>と笑いながら話せるような、<br />そんな小さな不思議がGOODLUCKにはあります。</p>
-          </div>
-        </article>
-
-        <!-- 9 -->
-        <article class="ehon-page">
-          <div class="eh-img">
-            <img src="assets/story-peek.webp" alt="扉の陰から顔を出す座敷童子ちゃんの水彩イラスト" loading="lazy" />
-          </div>
-          <div class="eh-text">
-            <h3>🍀 座敷童子ちゃんを感じたら……</h3>
-            <p>もしGOODLUCKに来て、</p>
-            <p>「今、誰もいないのに何か反応した？」</p>
-            <p>「なんだか不思議なことが起こった！」</p>
-            <p>そんな瞬間があったら……</p>
-            <p>もしかすると、座敷童子ちゃんが遊びに来ているのかもしれません😊</p>
-          </div>
-        </article>
-
-        <!-- 10 -->
-        <article class="ehon-page">
-          <div class="eh-img">
-            <img src="assets/story-gather.webp" alt="GOODLUCKで楽しく集まる人々と、それを見守る座敷童子ちゃんの水彩イラスト" loading="lazy" />
-          </div>
-          <div class="eh-text">
-            <p>そして、</p>
-            <p>座敷童子ちゃんを感じたあなたに<br />小さな幸せが訪れますように。</p>
-            <p>素敵なご縁がありますように。</p>
-            <p>楽しい時間になりますように。</p>
-            <p>GOODLUCKで過ごした時間が、<br />あなたにとって幸運のきっかけになりますように。</p>
-            <div class="eh-trio">
-              <span>🌱 人が集まり</span>
-              <span>🍀 ご縁が生まれ</span>
-              <span>✨ 幸せが広がる</span>
-            </div>
-            <p class="eh-big">それが、GOODLUCKです。</p>
-          </div>
-        </article>
-
-        <!-- 11 -->
-        <article class="ehon-page">
-          <div class="eh-img">
-            <img src="assets/story-steps.webp" alt="明るい扉口へ続く、小さな光る足あとの水彩イラスト" loading="lazy" />
-          </div>
-          <div class="eh-text">
-            <h3>👣 あなたは何か感じる？</h3>
-            <p>GOODLUCKを訪れた際に、<br />もし「ちょっと不思議だな」と思う出来事があったら、<br />ぜひ教えてください。</p>
-          </div>
-        </article>
-
-        <!-- back cover -->
-        <article class="ehon-page">
-          <div class="eh-img portrait small">
-            <img src="assets/story-cover.webp" alt="四つ葉のクローバーを掲げる座敷童子ちゃんの水彩イラスト" loading="lazy" />
-          </div>
-          <div class="eh-text eh-end">
-            <p class="eh-owari">おわり</p>
-            <p>あなたが出会った「GOODLUCKの不思議」も、<br />この物語に加わるかもしれません。🍀</p>
-            <p>不思議な出来事のご報告や、GOODLUCKへのご相談は、公式LINEからどうぞ。</p>
-            <img class="qr" src="assets/line-qr-s107315227.jpg" alt="公式LINEのQRコード" loading="lazy" />
-            <p style="margin-top:14px">
-              <a class="btn btn-line" href="https://lin.ee/SzAqWNC" target="_blank" rel="noopener">公式LINEを開く</a>
-            </p>
-            <div class="eh-actions">
-              <button type="button" class="btn btn-ghost" id="ehRestart">はじめから読む</button>
-              <button type="button" class="btn btn-navy" data-ehon-close>HPにもどる</button>
-            </div>
-          </div>
-        </article>
-        <button type="button" class="eh-edge eh-edge-prev" id="ehEdgePrev" aria-label="まえのページ"></button>
-        <button type="button" class="eh-edge eh-edge-next" id="ehEdgeNext" aria-label="つぎのページ"></button>
-       </div>
-      </div>
-
-      <div class="ehon-nav">
-        <button type="button" class="eh-prev" id="ehPrev">← まえのページ</button>
-        <span class="eh-dots" id="ehDots">1 / 13</span>
-        <button type="button" class="eh-next" id="ehNext">つぎのページ →</button>
-      </div>
-    </div>
 
     <!-- lightbox -->
     <dialog id="lightbox" aria-label="ギャラリー拡大表示">
@@ -1941,7 +1916,7 @@
             ehPages=ehon.querySelectorAll(".ehon-page"),
             ehPrev=document.getElementById("ehPrev"), ehNext=document.getElementById("ehNext"),
             ehEdgePrev=document.getElementById("ehEdgePrev"), ehEdgeNext=document.getElementById("ehEdgeNext"),
-            ehCount=document.getElementById("ehCount"), ehDots=document.getElementById("ehDots"),
+            ehDots=document.getElementById("ehDots"),
             ehCur=0, ehFlipping=false,
             ehReduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         function ehSetPage(i){
@@ -1950,7 +1925,6 @@
             ehPages[k].classList.toggle("active",k===ehCur);
           }
           ehPages[ehCur].scrollTop=0;
-          ehCount.textContent=(ehCur+1)+" / "+ehPages.length;
           ehDots.textContent=(ehCur+1)+" / "+ehPages.length;
           ehPrev.disabled=(ehCur===0);
           ehNext.disabled=(ehCur===ehPages.length-1);
@@ -2005,20 +1979,7 @@
           if(i===ehCur) return;
           ehFlip(i, dir||(i>ehCur?1:-1));
         }
-        function ehOpen(){
-          ehon.classList.add("open");
-          document.body.style.overflow="hidden";
-          ehSetPage(0);
-          try{ history.replaceState(null,"","#ehon"); }catch(err){}
-        }
-        function ehClose(){
-          ehon.classList.remove("open");
-          document.body.style.overflow="";
-          try{ history.replaceState(null,"","#ehon-entry"); }catch(err){}
-        }
-        document.getElementById("ehonOpen").addEventListener("click",ehOpen);
-        var ehClosers=ehon.querySelectorAll("[data-ehon-close]");
-        for(var ci=0;ci<ehClosers.length;ci++){ ehClosers[ci].addEventListener("click",ehClose); }
+        ehSetPage(0);
         ehPrev.addEventListener("click",function(){ ehShow(ehCur-1,-1); });
         ehNext.addEventListener("click",function(){ ehShow(ehCur+1,1); });
         ehEdgePrev.addEventListener("click",function(){ ehShow(ehCur-1,-1); });
@@ -2033,13 +1994,17 @@
           if(Math.abs(dx)<52||Math.abs(dx)<Math.abs(dy)*1.3) return;
           if(dx<0) ehShow(ehCur+1,1); else ehShow(ehCur-1,-1);
         },{passive:true});
+        var ehVisible=false;
+        if("IntersectionObserver" in window){
+          new IntersectionObserver(function(entries){
+            ehVisible=entries[0].isIntersecting;
+          },{threshold:.25}).observe(ehBook);
+        }
         document.addEventListener("keydown",function(e){
-          if(!ehon.classList.contains("open")) return;
-          if(e.key==="Escape") ehClose();
-          else if(e.key==="ArrowRight") ehShow(ehCur+1,1);
+          if(!ehVisible) return;
+          if(e.key==="ArrowRight") ehShow(ehCur+1,1);
           else if(e.key==="ArrowLeft") ehShow(ehCur-1,-1);
         });
-        if(location.hash==="#ehon"){ ehOpen(); }
 
         /* map */
         var place={ venue:"レンタルスペース GOODLUCK", address:"国府市場331-3", locality:"岡山市中区", region:"岡山県", lat:34.6551456, lng:133.9195019 };
@@ -2233,7 +2198,6 @@
       "アクセス":{en:`Access`,ko:`오시는 길`,zh:`交通`},
       "ご利用の流れ・用途":{en:`How to Use & Uses`,ko:`이용 흐름·용도`,zh:`使用流程·用途`},
       "オプション（個室・サロン仕様）":{en:`Options (Private Room / Salon)`,ko:`옵션(개인실·살롱 사양)`,zh:`可选服务（包间·沙龙规格）`},
-      "トークセン・シートエクステ":{en:`Tok Sen & Sheet Exte`,ko:`톡센·시트 익스테`,zh:`托克森·接发片`},
       "お問い合わせ":{en:`Contact`,ko:`문의`,zh:`联系我们`},
       "公式LINEで相談":{en:`Ask on LINE`,ko:`LINE으로 상담`,zh:`通过LINE咨询`},
       "地図を見る":{en:`View map`,ko:`지도 보기`,zh:`查看地图`},
@@ -2394,8 +2358,8 @@
     </script>
     <script>
       window.__T = Object.assign(window.__T || {}, {
-      "トークセン指導・シートエクステ":{en:`Tok Sen Instruction & Sheet Exte`,ko:`톡센 지도·시트 익스테`,zh:`托克森指导·接发片`},
-      "GOODLUCKでは、スペースの貸し出しのほか、トークセンの指導とシートエクステの体験・販売も行っています。":{en:`At GOODLUCK, in addition to renting the space, we also offer Tok Sen instruction and Sheet Exte trials and sales.`,ko:`GOODLUCK에서는 스페이스 대여 외에도 톡센 지도와 시트 익스테 체험·판매도 하고 있습니다.`,zh:`GOODLUCK除了出租空间外，还提供托克森指导以及接发片的体验和销售。`},
+      "サービス紹介":{en:`Our Services`,ko:`서비스 소개`,zh:`服务介绍`},
+      "GOODLUCKでは、スペースの貸し出しのほか、麻製品の販売、シートエクステ、トークセンの指導も行っています。":{en:`At GOODLUCK, in addition to renting the space, we offer three separate services: hemp product sales, Sheet Exte, and Tok Sen instruction.`,ko:`GOODLUCK에서는 스페이스 대여 외에도 햄프 제품 판매, 시트 익스테, 톡센 지도라는 세 가지 서비스를 각각 별도로 제공하고 있습니다.`,zh:`GOODLUCK除了出租空间外，还分别提供麻类产品销售、接发片、托克森指导三项服务。`},
       "トークセン指導":{en:`Tok Sen Instruction`,ko:`톡센 지도`,zh:`托克森指导`},
       "音が、身体の奥へ届く。静かで、深く、確かな叡智。GOODLUCKではタイ伝統木槌療法「トークセン」の指導を行っています。トークセンセラピストを目指す方、将来的にトークセンを伝える立場（指導員）を目指す方へ向けた、少人数・完全予約制の指導です。":{en:`Sound reaches deep into the body. Quiet, deep and certain wisdom. At GOODLUCK, we teach Tok Sen, the traditional Thai wooden-mallet therapy. This is small-group, fully reservation-only instruction for those aiming to become Tok Sen therapists, and those aiming to eventually teach Tok Sen (instructors).`,ko:`소리가 몸 깊숙이 닿는다. 조용하고, 깊고, 확실한 지혜. GOODLUCK에서는 태국 전통 목추 요법 '톡센' 지도를 하고 있습니다. 톡센 테라피스트를 목표로 하는 분, 장래에 톡센을 전하는 입장(지도원)을 목표로 하는 분을 위한 소수 인원·완전 예약제 지도입니다.`,zh:`声音抵达身体深处。安静、深邃而确实的智慧。GOODLUCK提供泰国传统木槌疗法“托克森”的指导。这是面向希望成为托克森理疗师的人，以及将来希望传授托克森（指导员）的人的小班制、完全预约制指导。`},
       "<strong>指導者：神吉 弘子</strong>（日本トークセン協会 岡山県支部長）<br>日本トークセン協会代表理事 森田純二先生に師事し、トークセンの技術と精神性を学びました。":{en:`<strong>Instructor: Hiroko Kanki</strong> (Okayama Branch Chief, Japan Tok Sen Association)<br>She studied the techniques and spirit of Tok Sen under Mr. Junji Morita, Representative Director of the Japan Tok Sen Association.`,ko:`<strong>지도자: 간키 히로코</strong>(일본 톡센 협회 오카야마현 지부장)<br>일본 톡센 협회 대표이사 모리타 준지 선생님께 사사하여 톡센의 기술과 정신성을 배웠습니다.`,zh:`<strong>指导者：神吉弘子</strong>（日本托克森协会冈山县支部长）<br>师从日本托克森协会代表理事森田纯二老师，学习了托克森的技术与精神。`},
