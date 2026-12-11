@@ -658,9 +658,13 @@
       /* One fixed layout for every page: the illustration box is always the
          same size (full width, 3:2), the text size / line-height / spacing
          never change per page. Long pages were split into two pages rather
-         than shrunk, so the book reads uniformly from cover to cover. */
+         than shrunk, so the book reads uniformly from cover to cover.
+         The illustration is capped at 30% of the page height so the text
+         area keeps a generous margin even on short in-app-browser
+         viewports with enlarged fonts: every page's text is kept to
+         about 80% or less of the text area's capacity. */
       .ehon-page .eh-img{
-        flex:none;width:100%;aspect-ratio:3/2;max-height:38%;
+        flex:none;width:100%;aspect-ratio:3/2;max-height:30%;
         border-radius:22px;overflow:hidden;box-shadow:0 14px 34px rgba(27,42,74,.16);background:#fff;
       }
       .ehon-page .eh-img img{width:100%;height:100%;object-fit:cover;display:block}
@@ -1097,6 +1101,15 @@
                  <p>そして最近では……</p>
                  <p>ピカピカに磨いた鏡に、なぜか手あとが。</p>
                  <p>一度きれいにしたはずなのに、<br />また現れた手あと。</p>
+               </div>
+             </article>
+
+             <!-- 3-2 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-count.webp" alt="鏡に光る6つの小さな手あとを、指で数える座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
                  <p>その数、なんと……</p>
                  <p class="eh-big">6か所。👣</p>
                  <p class="eh-center">「どうしてだろう？」</p>
@@ -1122,6 +1135,15 @@
                <div class="eh-text">
                  <h3>👧 座敷童子って？</h3>
                  <p>座敷童子（ざしきわらし）は、<br />日本の昔話や伝承に登場する、<br />家に住みつく子どもの姿をした存在として知られています。</p>
+               </div>
+             </article>
+
+             <!-- 5-2 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-luck.webp" alt="金の光と四つ葉のクローバーのきらめきの中で、木の床に座る座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
                  <p>座敷童子がいる家は栄え、<br />そこに住む人に幸運や福をもたらすと昔から言われています。</p>
                  <p>姿を見た人には幸運が訪れる――<br />そんな言い伝えもあります。</p>
                </div>
@@ -1136,6 +1158,15 @@
                  <p>だからGOODLUCKでは、</p>
                  <p>「怖い存在」ではなく、<br />幸せを運んでくれる小さな存在。</p>
                  <p>そんなふうに、親しみを込めて</p>
+               </div>
+             </article>
+
+             <!-- 6-2 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-name.webp" alt="GOODLUCKの部屋で両手を大きく振る座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
                  <p class="eh-big">「GOODLUCKの座敷童子ちゃん」</p>
                  <p class="eh-center">と呼んでいます🍀</p>
                </div>
@@ -1162,6 +1193,15 @@
                <div class="eh-text">
                  <p>誰も入っていないトイレの水が流れたのも……</p>
                  <p>鏡に手あとが残っていたのも……</p>
+               </div>
+             </article>
+
+             <!-- 7-3 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-sign2.webp" alt="白いパーテーションの陰から顔を出して手を振る座敷童子ちゃんと、光る小さな足あとの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
                  <p>座敷童子ちゃんが<br />「ここにいるよ♪」と<br />遊びに来ているサインなのかもしれません。</p>
                </div>
              </article>
@@ -1188,6 +1228,15 @@
                  <h3>🍀 座敷童子ちゃんを感じたら……</h3>
                  <p>もしGOODLUCKに来て、</p>
                  <p>「今、誰もいないのに何か反応した？」</p>
+               </div>
+             </article>
+
+             <!-- 9-2 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-visit.webp" alt="部屋の中で不思議そうに驚く来客と、障子の陰から顔を出して笑う座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
                  <p>「なんだか不思議なことが起こった！」</p>
                  <p>そんな瞬間があったら……</p>
                  <p>もしかすると、座敷童子ちゃんが遊びに来ているのかもしれません😊</p>
@@ -1202,6 +1251,15 @@
                <div class="eh-text">
                  <p>そして、</p>
                  <p>座敷童子ちゃんを感じたあなたに<br />小さな幸せが訪れますように。</p>
+               </div>
+             </article>
+
+             <!-- 10-1-2 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-bond.webp" alt="入口で笑顔で握手する2人の来客と、ご縁の赤い糸を見守る座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
                  <p>素敵なご縁がありますように。</p>
                  <p>楽しい時間になりますように。</p>
                </div>
@@ -1210,10 +1268,19 @@
              <!-- 10-2 -->
              <article class="ehon-page">
                <div class="eh-img">
-                 <img src="assets/story-blessing.webp" alt="夕日の金色の光の中、四つ葉のクローバーのきらめきをまく座敷童子ちゃんと、楽しく過ごす人々の水彩イラスト" loading="lazy" />
+                 <img src="assets/story-time.webp" alt="入口の光の中で、四つ葉のクローバーを来客に手渡す座敷童子ちゃんの水彩イラスト" loading="lazy" />
                </div>
                <div class="eh-text">
                  <p>GOODLUCKで過ごした時間が、<br />あなたにとって幸運のきっかけになりますように。</p>
+               </div>
+             </article>
+
+             <!-- 10-3 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-blessing.webp" alt="夕日の金色の光の中、四つ葉のクローバーのきらめきをまく座敷童子ちゃんと、楽しく過ごす人々の水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
                  <div class="eh-trio">
                    <span>🌱 人が集まり</span>
                    <span>🍀 ご縁が生まれ</span>
@@ -1245,7 +1312,7 @@
                </div>
              </article>
 
-             <!-- last page : LINE guide -->
+             <!-- last pages : LINE guide -->
              <article class="ehon-page">
                <div class="eh-img">
                  <img src="assets/story-welcome.webp" alt="入口のドアの前で、四つ葉のクローバーを持って手を振る座敷童子ちゃんの水彩イラスト" loading="lazy" />
@@ -1253,6 +1320,14 @@
                <div class="eh-text eh-end">
                  <p>不思議な出来事のご報告や、GOODLUCKへのご相談は、公式LINEからどうぞ。</p>
                  <img class="qr" src="assets/line-qr-s107315227.jpg" alt="公式LINEのQRコード" loading="lazy" />
+               </div>
+             </article>
+
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-door.webp" alt="四つ葉のクローバーのリースがかかる入口のドアのそばで、手を振る座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text eh-end">
                  <p style="margin-top:10px">
                    <a class="btn btn-line" href="https://lin.ee/SzAqWNC" target="_blank" rel="noopener">公式LINEを開く</a>
                  </p>
@@ -1267,7 +1342,7 @@
             </div>
             <div class="ehon-nav">
               <button type="button" class="eh-prev" id="ehPrev">← まえのページ</button>
-              <span class="eh-dots" id="ehDots">1 / 16</span>
+              <span class="eh-dots" id="ehDots">1 / 24</span>
               <button type="button" class="eh-next" id="ehNext">つぎのページ →</button>
             </div>
             <p class="ehon-hint">ページのはしをタップ、またはスワイプでもめくれます。</p>
@@ -2001,8 +2076,11 @@
            a single phone viewport. Every page shares the same layout (same
            illustration box, same text size and spacing) and nothing is ever
            shrunk per page — pages whose text was too long for the frame
-           were split into two pages instead. This code only sets the book
-           height; the page layout itself is pure CSS. */
+           were split into more pages instead, keeping every page's text
+           at roughly 80% or less of the text area so the last line never
+           clips even in short in-app-browser viewports with enlarged
+           fonts. This code only sets the book height; the page layout
+           itself is pure CSS. */
         function ehCapHeight(){
           var vw=window.innerWidth||390, vh=window.innerHeight||740;
           var cap;
