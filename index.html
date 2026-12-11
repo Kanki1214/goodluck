@@ -616,20 +616,20 @@
         box-shadow:0 26px 50px rgba(76,104,57,.30),0 6px 14px rgba(76,104,57,.20),
           inset 0 1px 0 rgba(255,255,255,.35),inset 0 0 0 1px rgba(60,80,40,.25);
       }
-      .ehon-book{position:relative;width:100%;max-width:640px;height:clamp(500px,80svh,660px);margin:0 auto;perspective:1800px}
+      .ehon-book{position:relative;width:100%;max-width:640px;margin:0 auto;perspective:1800px}
       .ehon-hint{margin:12px 0 0;text-align:center;font-size:13px;color:var(--ink-soft)}
       @media (max-width:720px){
         .ehon-cover{padding:10px 10px 13px 13px}
-        .ehon-book{height:min(78svh,600px)}
       }
       .ehon-page{
-        position:absolute;inset:0;display:none;overflow-y:auto;-webkit-overflow-scrolling:touch;
+        position:relative;display:none;
         background:linear-gradient(90deg,#f3ead2 0,#fffdf4 4.5%,#fffdf4 96%,#efe4c8 100%);
         border:1px solid #e2d5b4;border-radius:6px 16px 16px 6px;
         box-shadow:0 16px 38px rgba(120,100,50,.22),inset 12px 0 24px -14px rgba(120,100,50,.4);
         padding:20px 20px 26px;
       }
-      .ehon-page.active{display:block}
+      .ehon-page.active{display:block;height:100%}
+      .ehon-page.eh-measure{position:absolute;left:0;top:0;width:100%;height:auto;display:block;visibility:hidden;pointer-events:none}
       .eh-sheet{position:absolute;inset:0;z-index:6;transform-origin:left center;transform-style:preserve-3d;pointer-events:none;will-change:transform}
       .eh-sheet .eh-face{
         position:absolute;inset:0;overflow:hidden;border-radius:6px 16px 16px 6px;
@@ -1961,6 +1961,44 @@
           ehEdgePrev.disabled=(ehCur===0);
           ehEdgeNext.disabled=(ehCur===ehPages.length-1);
         }
+        /* size the book to its tallest page, so every page (illustration,
+           heading and full text) is always completely inside the frame —
+           no fixed height, no inner scrolling, nothing clipped */
+        var ehObs=null, ehFitTimer=null;
+        function ehMeasure(idx){
+          var c=ehPages[idx].cloneNode(true);
+          c.classList.remove("active");
+          c.classList.add("eh-measure");
+          ehBook.appendChild(c);
+          var h=c.offsetHeight;
+          ehBook.removeChild(c);
+          return h;
+        }
+        function ehFit(){
+          if(ehObs) ehObs.disconnect();
+          var max=0;
+          for(var k=0;k<ehPages.length;k++){
+            var h=ehMeasure(k);
+            if(h>max) max=h;
+          }
+          if(max>0) ehBook.style.height=max+"px";
+          if(ehObs) ehObs.observe(ehBook,{childList:true,subtree:true,characterData:true});
+        }
+        function ehFitSoon(){
+          if(ehFitTimer) return;
+          ehFitTimer=setTimeout(function(){ ehFitTimer=null; ehFit(); },80);
+        }
+        if("MutationObserver" in window){
+          ehObs=new MutationObserver(ehFitSoon);
+          ehObs.observe(ehBook,{childList:true,subtree:true,characterData:true});
+        }
+        var ehResizeTimer=null;
+        window.addEventListener("resize",function(){
+          if(ehResizeTimer) clearTimeout(ehResizeTimer);
+          ehResizeTimer=setTimeout(ehFit,160);
+        });
+        window.addEventListener("load",ehFit);
+        if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){ ehFit(); });
         function ehClone(idx){
           var c=ehPages[idx].cloneNode(true);
           c.classList.remove("active","back");
@@ -2010,6 +2048,7 @@
           ehFlip(i, dir||(i>ehCur?1:-1));
         }
         ehSetPage(0);
+        ehFit();
         ehPrev.addEventListener("click",function(){ ehShow(ehCur-1,-1); });
         ehNext.addEventListener("click",function(){ ehShow(ehCur+1,1); });
         ehEdgePrev.addEventListener("click",function(){ ehShow(ehCur-1,-1); });
