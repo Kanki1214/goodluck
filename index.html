@@ -628,7 +628,7 @@
         box-shadow:0 16px 38px rgba(120,100,50,.22),inset 12px 0 24px -14px rgba(120,100,50,.4);
         padding:20px 20px 26px;
       }
-      .ehon-page.active{display:block;height:100%}
+      .ehon-page.active{display:flex;flex-direction:column;height:100%}
       @media (max-width:720px){
         .ehon-page{padding:14px 14px 16px}
         .eh-text{padding:16px 15px;margin-top:12px;border-radius:16px}
@@ -636,14 +636,13 @@
         .eh-cover-title{padding:16px 6px 2px}
         .eh-end img.qr{width:96px;height:96px}
       }
-      .ehon-page.eh-measure{position:absolute;left:0;top:0;width:100%;height:auto;display:block;visibility:hidden;pointer-events:none}
       .eh-sheet{position:absolute;inset:0;z-index:6;transform-origin:left center;transform-style:preserve-3d;pointer-events:none;will-change:transform}
       .eh-sheet .eh-face{
         position:absolute;inset:0;overflow:hidden;border-radius:6px 16px 16px 6px;
         backface-visibility:hidden;-webkit-backface-visibility:hidden;
       }
       .eh-sheet .eh-face.back{transform:rotateY(180deg)}
-      .eh-sheet .eh-face .ehon-page{position:relative;inset:auto;display:block;height:100%;overflow:hidden}
+      .eh-sheet .eh-face .ehon-page{position:relative;inset:auto;display:flex;flex-direction:column;height:100%;overflow:hidden}
       .eh-sheet .eh-face::after{
         content:"";position:absolute;inset:0;pointer-events:none;
         background:linear-gradient(90deg,rgba(120,100,50,.18),transparent 16%);
@@ -656,26 +655,29 @@
       .eh-edge-prev{left:0}
       .eh-edge-next{right:0}
       .eh-edge:disabled{cursor:default}
-      .ehon-page .eh-img{border-radius:22px;overflow:hidden;box-shadow:0 14px 34px rgba(27,42,74,.16);background:#fff}
-      .ehon-page .eh-img img{width:100%;aspect-ratio:3/2;object-fit:cover}
-      .ehon-page .eh-img.portrait{display:flex;justify-content:center;background:transparent;box-shadow:none;overflow:visible}
-      .ehon-page .eh-img.portrait img{
-        width:auto;height:min(44svh,430px);max-width:100%;aspect-ratio:auto;object-fit:contain;
-        border-radius:22px;box-shadow:0 14px 34px rgba(27,42,74,.16);
+      /* One fixed layout for every page: the illustration box is always the
+         same size (full width, 3:2), the text size / line-height / spacing
+         never change per page. Long pages were split into two pages rather
+         than shrunk, so the book reads uniformly from cover to cover. */
+      .ehon-page .eh-img{
+        flex:none;width:100%;aspect-ratio:3/2;max-height:38%;
+        border-radius:22px;overflow:hidden;box-shadow:0 14px 34px rgba(27,42,74,.16);background:#fff;
       }
-      .ehon-page .eh-img.portrait.small img{height:min(30dvh,260px)}
+      .ehon-page .eh-img img{width:100%;height:100%;object-fit:cover;display:block}
+      .ehon-page .eh-img.portrait img{object-fit:contain}
       .eh-text{
+        flex:1 1 auto;min-height:0;
         background:rgba(255,253,246,.95);border:1px solid #e7ddc4;border-radius:20px;
-        padding:clamp(18px,4vw,28px);margin-top:16px;
-        font-size:clamp(16px,2.6vw,18.5px);line-height:2;color:#333a4d;
+        padding:18px 20px;margin-top:12px;
+        font-size:16px;line-height:1.85;color:#333a4d;
       }
-      .eh-text p{margin:0 0 .9em}
+      .eh-text p{margin:0 0 .75em}
       .eh-text p:last-child{margin-bottom:0}
-      .eh-text .eh-big{font-size:clamp(19px,3.6vw,24px);font-weight:900;color:#1b2a4a;line-height:1.8;text-align:center}
+      .eh-text .eh-big{font-size:22px;font-weight:900;color:#1b2a4a;line-height:1.7;text-align:center}
       .eh-text .eh-center{text-align:center}
       .eh-text h3{
         font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800;
-        font-size:clamp(19px,3.4vw,23px);color:#1b2a4a;margin:0 0 12px;line-height:1.55;
+        font-size:21px;color:#1b2a4a;margin:0 0 10px;line-height:1.55;
       }
       .eh-cover-title{text-align:center;padding:24px 10px 4px}
       .eh-cover-title h2{
@@ -683,15 +685,15 @@
         font-size:clamp(25px,5.4vw,38px);color:#1b2a4a;line-height:1.5;margin:0;
       }
       .eh-cover-title p{margin:10px 0 0;font-size:clamp(14.5px,2.6vw,17px);color:#8a6d1f;font-weight:700;letter-spacing:.04em}
-      .eh-trio{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:16px 0 6px}
-      .eh-trio span{background:#f3ecd9;color:#1b2a4a;font-weight:900;font-size:15px;border-radius:999px;padding:9px 18px;border:1px solid #e9d9a8}
+      .eh-trio{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:10px 0 4px}
+      .eh-trio span{background:#f3ecd9;color:#1b2a4a;font-weight:900;font-size:14.5px;border-radius:999px;padding:8px 14px;border:1px solid #e9d9a8}
       .eh-end{text-align:center}
       .eh-end .eh-owari{
-        font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800;font-size:26px;
-        color:#1b2a4a;letter-spacing:.3em;margin-bottom:14px;
+        font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800;font-size:24px;
+        color:#1b2a4a;letter-spacing:.3em;margin-bottom:10px;
       }
-      .eh-end img.qr{width:118px;height:118px;border-radius:12px;border:1px solid #b9ecc9;background:#fff;margin:16px auto 4px}
-      .eh-end .eh-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+      .eh-end img.qr{width:100px;height:100px;border-radius:12px;border:1px solid #b9ecc9;background:#fff;margin:12px auto 2px}
+      .eh-end .eh-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:12px}
       .ehon-inline .btn-ghost{color:#262a38;border-color:#a37f22;background:transparent}
       .ehon-inline .btn-ghost:hover{background:rgba(201,162,39,.12)}
       .ehon-nav{
@@ -1149,6 +1151,15 @@
                  <p>もしかしたら、</p>
                  <p>ゴミ箱が勝手に開いたのも……</p>
                  <p>誰もいないのにセンサーが鳴ったのも……</p>
+               </div>
+             </article>
+
+             <!-- 7-2 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-mischief.webp" alt="鏡に光る6つの小さな手あとと水の渦巻くきらめきの中、両手を振る座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
                  <p>誰も入っていないトイレの水が流れたのも……</p>
                  <p>鏡に手あとが残っていたのも……</p>
                  <p>座敷童子ちゃんが<br />「ここにいるよ♪」と<br />遊びに来ているサインなのかもしれません。</p>
@@ -1193,6 +1204,15 @@
                  <p>座敷童子ちゃんを感じたあなたに<br />小さな幸せが訪れますように。</p>
                  <p>素敵なご縁がありますように。</p>
                  <p>楽しい時間になりますように。</p>
+               </div>
+             </article>
+
+             <!-- 10-2 -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-blessing.webp" alt="夕日の金色の光の中、四つ葉のクローバーのきらめきをまく座敷童子ちゃんと、楽しく過ごす人々の水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text">
                  <p>GOODLUCKで過ごした時間が、<br />あなたにとって幸運のきっかけになりますように。</p>
                  <div class="eh-trio">
                    <span>🌱 人が集まり</span>
@@ -1216,15 +1236,24 @@
 
              <!-- back cover -->
              <article class="ehon-page">
-               <div class="eh-img portrait small">
+               <div class="eh-img portrait">
                  <img src="assets/story-farewell.webp" alt="夕日のドア口で、小さな四つ葉のクローバーを持って手を振る座敷童子ちゃんの水彩イラスト" loading="lazy" />
                </div>
                <div class="eh-text eh-end">
                  <p class="eh-owari">おわり</p>
                  <p>あなたが出会った「GOODLUCKの不思議」も、<br />この物語に加わるかもしれません。🍀</p>
+               </div>
+             </article>
+
+             <!-- last page : LINE guide -->
+             <article class="ehon-page">
+               <div class="eh-img">
+                 <img src="assets/story-welcome.webp" alt="入口のドアの前で、四つ葉のクローバーを持って手を振る座敷童子ちゃんの水彩イラスト" loading="lazy" />
+               </div>
+               <div class="eh-text eh-end">
                  <p>不思議な出来事のご報告や、GOODLUCKへのご相談は、公式LINEからどうぞ。</p>
                  <img class="qr" src="assets/line-qr-s107315227.jpg" alt="公式LINEのQRコード" loading="lazy" />
-                 <p style="margin-top:14px">
+                 <p style="margin-top:10px">
                    <a class="btn btn-line" href="https://lin.ee/SzAqWNC" target="_blank" rel="noopener">公式LINEを開く</a>
                  </p>
                  <div class="eh-actions">
@@ -1238,7 +1267,7 @@
             </div>
             <div class="ehon-nav">
               <button type="button" class="eh-prev" id="ehPrev">← まえのページ</button>
-              <span class="eh-dots" id="ehDots">1 / 13</span>
+              <span class="eh-dots" id="ehDots">1 / 16</span>
               <button type="button" class="eh-next" id="ehNext">つぎのページ →</button>
             </div>
             <p class="ehon-hint">ページのはしをタップ、またはスワイプでもめくれます。</p>
@@ -1968,13 +1997,12 @@
           ehEdgePrev.disabled=(ehCur===0);
           ehEdgeNext.disabled=(ehCur===ehPages.length-1);
         }
-        /* Fit the WHOLE book inside one phone viewport, with no page clipped.
-           The book height is capped from the viewport height (not from the
-           tallest page). Any page taller than the cap is shrunk per-page:
-           first its illustration becomes a shorter band, then (only if
-           needed) its text steps down — never below 13px — until the full
-           text fits inside the capped frame. */
-        var ehObs=null, ehFitTimer=null;
+        /* The book has ONE fixed size, chosen so the whole book fits inside
+           a single phone viewport. Every page shares the same layout (same
+           illustration box, same text size and spacing) and nothing is ever
+           shrunk per page — pages whose text was too long for the frame
+           were split into two pages instead. This code only sets the book
+           height; the page layout itself is pure CSS. */
         function ehCapHeight(){
           var vw=window.innerWidth||390, vh=window.innerHeight||740;
           var cap;
@@ -1989,168 +2017,16 @@
           }
           return Math.floor(cap);
         }
-        var EH_TEXT_STEPS=[
-          null,
-          {fs:15,  lh:1.78,pad:15,big:20,h3:19,pm:.65},
-          {fs:14.5,lh:1.68,pad:14,big:19,h3:18,pm:.6},
-          {fs:14,  lh:1.62,pad:13,big:18,h3:17,pm:.55},
-          {fs:13.5,lh:1.57,pad:12,big:17,h3:16.5,pm:.5},
-          {fs:13,  lh:1.52,pad:11,big:16,h3:16,pm:.45}
-        ];
-        var EH_IMG_SCALES=[1,.78,.6,.46,.36,.28,.21];
-        function ehResetFit(root){
-          root.style.padding="";
-          var w=root.querySelector(".eh-img");
-          if(w){ w.style.height=""; w.style.maxHeight=""; }
-          var im=w?w.querySelector("img"):null;
-          if(im){ im.style.height=""; im.style.width=""; im.style.maxHeight=""; im.style.objectFit=""; im.style.objectPosition=""; }
-          var btns=root.querySelectorAll(".eh-end .btn");
-          for(var b=0;b<btns.length;b++){ btns[b].style.minHeight=""; btns[b].style.padding=""; }
-          var t=root.querySelector(".eh-text");
-          if(t){ t.style.fontSize=""; t.style.lineHeight=""; t.style.padding=""; t.style.marginTop=""; }
-          var ps=root.querySelectorAll(".eh-text p");
-          for(var i=0;i<ps.length;i++){ ps[i].style.marginBottom=""; }
-          var bigs=root.querySelectorAll(".eh-big");
-          for(var j=0;j<bigs.length;j++){ bigs[j].style.fontSize=""; bigs[j].style.lineHeight=""; }
-          var h3s=root.querySelectorAll(".eh-text h3");
-          for(var k=0;k<h3s.length;k++){ h3s[k].style.fontSize=""; h3s[k].style.marginBottom=""; }
-          var h2=root.querySelector(".eh-cover-title h2");
-          if(h2){ h2.style.fontSize=""; }
-          var ct=root.querySelector(".eh-cover-title");
-          if(ct){ ct.style.padding=""; }
-          var qr=root.querySelector("img.qr");
-          if(qr){ qr.style.width=""; qr.style.height=""; }
-          var trio=root.querySelectorAll(".eh-trio span");
-          for(var m=0;m<trio.length;m++){ trio[m].style.fontSize=""; trio[m].style.padding=""; }
-          var ow=root.querySelector(".eh-owari");
-          if(ow){ ow.style.fontSize=""; ow.style.marginBottom=""; }
-        }
-        function ehApplyFit(root,baseImgH,imgScale,tIdx){
-          ehResetFit(root);
-          var w=root.querySelector(".eh-img");
-          if(w&&baseImgH>0&&imgScale<0.999){
-            var nh=Math.max(44,Math.round(baseImgH*imgScale));
-            w.style.height=nh+"px";
-            var im=w.querySelector("img");
-            if(im){
-              if(w.classList.contains("portrait")){
-                im.style.height="100%"; im.style.width="auto"; im.style.objectFit="contain";
-              }else{
-                im.style.height="100%"; im.style.width="100%"; im.style.objectFit="cover";
-                im.style.objectPosition="center 30%";
-              }
-            }
-          }
-          var st=EH_TEXT_STEPS[tIdx];
-          if(st){
-            var t=root.querySelector(".eh-text");
-            if(t){ t.style.fontSize=st.fs+"px"; t.style.lineHeight=String(st.lh); t.style.padding=st.pad+"px"; t.style.marginTop="10px"; }
-            var ps=root.querySelectorAll(".eh-text p");
-            for(var i=0;i<ps.length;i++){ ps[i].style.marginBottom=st.pm+"em"; }
-            var bigs=root.querySelectorAll(".eh-big");
-            for(var j=0;j<bigs.length;j++){ bigs[j].style.fontSize=st.big+"px"; bigs[j].style.lineHeight="1.6"; }
-            var h3s=root.querySelectorAll(".eh-text h3");
-            for(var k=0;k<h3s.length;k++){ h3s[k].style.fontSize=st.h3+"px"; h3s[k].style.marginBottom="8px"; }
-            if(tIdx>=1){
-              var qr=root.querySelector("img.qr");
-              if(qr){ var qs=tIdx>=4?78:(tIdx>=2?84:92); qr.style.width=qs+"px"; qr.style.height=qs+"px"; }
-            }
-            if(tIdx>=2){
-              var trio=root.querySelectorAll(".eh-trio span");
-              for(var m=0;m<trio.length;m++){ trio[m].style.fontSize="13px"; trio[m].style.padding="6px 12px"; }
-              var ow=root.querySelector(".eh-owari");
-              if(ow){ ow.style.fontSize="21px"; ow.style.marginBottom="8px"; }
-              var h2=root.querySelector(".eh-cover-title h2");
-              if(h2){ h2.style.fontSize=(tIdx>=4?23:26)+"px"; }
-              root.style.padding="12px 12px 14px";
-            }
-          }
-          /* back-cover buttons are tall: tighten them only when shrinking */
-          if(tIdx>=2){
-            var acts=root.querySelectorAll(".eh-end .btn");
-            for(var n=0;n<acts.length;n++){ acts[n].style.minHeight="46px"; acts[n].style.padding="8px 18px"; }
-          }else{
-            var acts2=root.querySelectorAll(".eh-end .btn");
-            for(var q=0;q<acts2.length;q++){ acts2[q].style.minHeight=""; acts2[q].style.padding=""; }
-          }
-        }
-        function ehMeasureClone(idx,imgScale,tIdx,baseImgH){
-          var c=ehPages[idx].cloneNode(true);
-          c.classList.remove("active");
-          c.classList.add("eh-measure");
-          ehApplyFit(c,baseImgH,imgScale,tIdx);
-          ehBook.appendChild(c);
-          var h=c.offsetHeight;
-          ehBook.removeChild(c);
-          return h;
-        }
-        function ehBaseImgH(idx){
-          var c=ehPages[idx].cloneNode(true);
-          c.classList.remove("active");
-          c.classList.add("eh-measure");
-          ehResetFit(c);
-          ehBook.appendChild(c);
-          var w=c.querySelector(".eh-img");
-          var h=w?w.offsetHeight:0;
-          ehBook.removeChild(c);
-          return h;
-        }
-        function ehFit(){
-          if(ehObs) ehObs.disconnect();
-          var cap=ehCapHeight();
-          var maxFit=0;
-          for(var k=0;k<ehPages.length;k++){
-            var baseH=ehBaseImgH(k);
-            var natural=ehMeasureClone(k,1,0,baseH);
-            var chosen={s:1,t:0,h:natural};
-            if(natural>cap){
-              var found=false;
-              /* portrait illustrations keep a minimum size on the first pass,
-                 so a face never collapses to a thumbnail unless unavoidable */
-              var wrap0=ehPages[k].querySelector(".eh-img");
-              var isPortrait=wrap0&&wrap0.classList.contains("portrait");
-              var passes=isPortrait?[0.42,0]:[0];
-              for(var p=0;p<passes.length&&!found;p++){
-                for(var t=0;t<EH_TEXT_STEPS.length&&!found;t++){
-                  for(var s=0;s<EH_IMG_SCALES.length;s++){
-                    if(EH_IMG_SCALES[s]<passes[p]) continue;
-                    if(t===0&&s===0) continue;
-                    var hh=ehMeasureClone(k,EH_IMG_SCALES[s],t,baseH);
-                    if(hh<=cap){ chosen={s:EH_IMG_SCALES[s],t:t,h:hh}; found=true; break; }
-                  }
-                }
-              }
-              if(!found){
-                /* most aggressive setting, even if still a touch tall */
-                chosen={s:EH_IMG_SCALES[EH_IMG_SCALES.length-1],t:EH_TEXT_STEPS.length-1,
-                        h:ehMeasureClone(k,EH_IMG_SCALES[EH_IMG_SCALES.length-1],EH_TEXT_STEPS.length-1,baseH)};
-              }
-            }
-            ehApplyFit(ehPages[k],baseH,chosen.s,chosen.t);
-            if(chosen.h>maxFit) maxFit=chosen.h;
-          }
-          var bookH=Math.min(cap,Math.max(maxFit,280));
-          /* if the most aggressive page still overflows the cap, keep the cap
-             (its text was shrunk to the 13px floor) rather than growing the book */
-          ehBook.style.height=bookH+"px";
-          ehBook.style.maxHeight=cap+"px";
-          if(ehObs) ehObs.observe(ehBook,{childList:true,subtree:true,characterData:true});
-        }
-        function ehFitSoon(){
-          if(ehFitTimer) return;
-          ehFitTimer=setTimeout(function(){ ehFitTimer=null; ehFit(); },80);
-        }
-        if("MutationObserver" in window){
-          ehObs=new MutationObserver(ehFitSoon);
-          ehObs.observe(ehBook,{childList:true,subtree:true,characterData:true});
+        function ehSizeBook(){
+          ehBook.style.height=ehCapHeight()+"px";
         }
         var ehResizeTimer=null;
         window.addEventListener("resize",function(){
           if(ehResizeTimer) clearTimeout(ehResizeTimer);
-          ehResizeTimer=setTimeout(ehFit,160);
+          ehResizeTimer=setTimeout(ehSizeBook,160);
         });
-        window.addEventListener("load",ehFit);
-        if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){ ehFit(); });
+        window.addEventListener("load",ehSizeBook);
+        if(document.fonts&&document.fonts.ready) document.fonts.ready.then(ehSizeBook);
         function ehClone(idx){
           var c=ehPages[idx].cloneNode(true);
           c.classList.remove("active","back");
@@ -2200,7 +2076,7 @@
           ehFlip(i, dir||(i>ehCur?1:-1));
         }
         ehSetPage(0);
-        ehFit();
+        ehSizeBook();
         ehPrev.addEventListener("click",function(){ ehShow(ehCur-1,-1); });
         ehNext.addEventListener("click",function(){ ehShow(ehCur+1,1); });
         ehEdgePrev.addEventListener("click",function(){ ehShow(ehCur-1,-1); });
