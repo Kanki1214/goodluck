@@ -189,7 +189,7 @@
       }
       .sec-head h2{
         font-family:"Shippori Mincho B1",serif;font-weight:700;letter-spacing:.06em;
-        font-size:clamp(25px,4.4vw,35px);margin:10px 0 0;
+        font-size:clamp(25px,4.4vw,35px);margin:10px 0 0;text-wrap:balance;
       }
       .sec-head .orn{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:16px}
       .sec-head .orn::before,.sec-head .orn::after{
@@ -734,6 +734,7 @@
         nav.main,.header-cta{display:none}
         .menu-btn{display:inline-flex}
         .sec{padding:60px 0}
+        .sec-head h2{font-size:23px}
         .hero-in{padding:62px 0 70px}
         .hero .cta-row{flex-direction:column}
         .hero .cta-row .btn{width:100%}
@@ -1139,7 +1140,7 @@
              <!-- 8 -->
              <article class="ehon-page">
                <div class="eh-img">
-                 <img src="assets/story-room.webp" alt="鏡の壁と黄色い壁のあるGOODLUCKの部屋に、小さな足あとが光る水彩イラスト" loading="lazy" />
+                 <img src="assets/story-wonder.webp" alt="GOODLUCKの鏡の壁と山吹色の壁の前で、光る小さな足あとを見て笑い合う2人の水彩イラスト" loading="lazy" />
                </div>
                <div class="eh-text">
                  <p>もちろん、その原因は分かりません。</p>
@@ -1152,7 +1153,7 @@
              <!-- 9 -->
              <article class="ehon-page">
                <div class="eh-img">
-                 <img src="assets/story-peek.webp" alt="扉の陰から顔を出す座敷童子ちゃんの水彩イラスト" loading="lazy" />
+                 <img src="assets/story-sense.webp" alt="勝手に開いたゴミ箱と光る入口センサーに驚く来客と、障子の陰から顔を出す座敷童子ちゃんの水彩イラスト" loading="lazy" />
                </div>
                <div class="eh-text">
                  <h3>🍀 座敷童子ちゃんを感じたら……</h3>
@@ -1198,7 +1199,7 @@
              <!-- back cover -->
              <article class="ehon-page">
                <div class="eh-img portrait small">
-                 <img src="assets/story-cover.webp" alt="四つ葉のクローバーを掲げる座敷童子ちゃんの水彩イラスト" loading="lazy" />
+                 <img src="assets/story-farewell.webp" alt="夕日のドア口で、小さな四つ葉のクローバーを持って手を振る座敷童子ちゃんの水彩イラスト" loading="lazy" />
                </div>
                <div class="eh-text eh-end">
                  <p class="eh-owari">おわり</p>
@@ -1408,7 +1409,7 @@
         <div class="wrap">
           <div class="sec-head">
             <span class="en">Option</span>
-            <h2>オプション｜個室・サロン仕様</h2>
+            <h2><span class="nw">オプション｜</span><span class="nw">個室・サロン仕様</span></h2>
             <div class="orn"><svg viewBox="-25 -25 50 52" aria-hidden="true"><use href="#clover-brand"/></svg></div>
             <p>ひらけた空間と、守られた個室。どちらも叶うレンタルスペースです。</p>
           </div>
@@ -1457,6 +1458,7 @@
               <div>
                 <h3 class="mini-title">取り扱い製品（キャナウェイ）</h3>
                 <p>キャナウェイで日本で販売されている製品は、すべてGOODLUCKで実際に試してから購入できます。気になる製品がありましたら、お気軽にお声がけください。</p>
+                <p>世界47カ国で販売されている製品です。成分は、日本で許可されているものだけを使用していますので、安心してお試しいただけます。</p>
               </div>
               <img class="main" src="assets/hemp-showcase.jpg" alt="ガラスショーケースに並ぶ麻（ヘンプ）製品" loading="lazy" />
             </div>
@@ -2336,7 +2338,7 @@
       "会議・セミナー利用":{en:`Meetings & seminars`,ko:`회의·세미나 이용`,zh:`会议·研讨会使用`},
       "プロジェクター（有料貸出）":{en:`Projector (paid rental)`,ko:`프로젝터(유료 대여)`,zh:`投影仪（收费租借）`},
       "大型エアコン":{en:`Large air conditioner`,ko:`대형 에어컨`,zh:`大型空调`},
-      "オプション｜個室・サロン仕様":{en:`Option | Private Room / Salon Setup`,ko:`옵션 | 개인실·살롱 사양`,zh:`可选服务｜包间·沙龙规格`},
+      '<span class="nw">オプション｜</span><span class="nw">個室・サロン仕様</span>':{en:`<span class="nw">Option |</span><span class="nw">Private Room / Salon Setup</span>`,ko:`<span class="nw">옵션 |</span><span class="nw">개인실·살롱 사양</span>`,zh:`<span class="nw">可选服务｜</span><span class="nw">包间·沙龙规格</span>`},
       "ひらけた空間と、守られた個室。どちらも叶うレンタルスペースです。":{en:`An open space and a protected private room — a rental space that offers both.`,ko:`탁 트인 공간과 지켜지는 개인실. 둘 다 가능한 렌탈 스페이스입니다.`,zh:`开放的空间与受保护的包间，两者兼得的租赁空间。`},
       "レンタルスペースGOODLUCKは、広い空間を吊り下げ壁で仕切ることで、約1/4サイズの個室空間としてもご利用いただけます。必要なときに空間を切り替えられるため、開放感のある雰囲気を保ちながら、しっかりとプライバシーが守られた個室利用が可能です。":{en:`Rental Space GOODLUCK can also be used as a private room of about 1/4 size by partitioning the wide space with a hanging wall. Because the space can be switched when needed, you can enjoy a private room with solid privacy while keeping an open atmosphere.`,ko:`렌탈 스페이스 GOODLUCK은 넓은 공간을 매달린 벽으로 나누어 약 1/4 크기의 개인실 공간으로도 이용하실 수 있습니다. 필요할 때 공간을 전환할 수 있어, 개방감 있는 분위기를 유지하면서도 프라이버시가 확실히 지켜지는 개인실 이용이 가능합니다.`,zh:`租赁空间GOODLUCK可以通过悬挂隔断墙将宽敞的空间分隔，用作约1/4大小的包间。由于可以按需切换空间，在保持开放氛围的同时，也能实现隐私得到充分保护的包间使用。`},
       "完全な個室として使えるため、周囲を気にせず集中したい時間や、安心して人と向き合いたいシーンにも最適です。エステ・マツエク・ネイルなどのサロンワークをはじめ、占い・カウンセリングなどの個人セッション、コーチングやコンサルなどのマンツーマンセッション、マッサージやリラクゼーション施術など、用途を限定せず、さまざまな使い方に対応できる空間としてご利用いただいています。":{en:`As it can be used as a completely private room, it is ideal for times when you want to concentrate without worrying about your surroundings, or scenes where you want to face someone with peace of mind. It is used for a wide range of purposes: salon work such as esthetics, eyelash extensions and nails; personal sessions such as fortune-telling and counseling; one-on-one sessions such as coaching and consulting; and treatments such as massage and relaxation.`,ko:`완전한 개인실로 사용할 수 있어, 주변을 신경 쓰지 않고 집중하고 싶은 시간이나 안심하고 사람과 마주하고 싶은 장면에도 최적입니다. 에스테틱·속눈썹 연장·네일 등의 살롱 워크를 비롯해, 점·카운슬링 등의 개인 세션, 코칭이나 컨설팅 등의 맨투맨 세션, 마사지나 릴랙세이션 시술 등, 용도를 한정하지 않고 다양한 사용법에 대응할 수 있는 공간으로 이용되고 있습니다.`,zh:`由于可以作为完全独立的包间使用，非常适合想要不受周围影响专心致志的时间，或想安心与人面对面的场景。用途不限：美容、美睫、美甲等沙龙工作；占卜、咨询等个人会话；教练、顾问等一对一会话；按摩、放松护理等，适合多种使用方式。`},
@@ -2497,6 +2499,7 @@
       "いまとても注目を浴びている麻（ヘンプ）の製品を、レンタルスペースGOODLUCKで購入できます。実際に試してから購入できるので、初めての方も安心です。":{en:`Hemp products, which are attracting a great deal of attention right now, are available for purchase at Rental Space GOODLUCK. You can try them in person before buying, so first-time customers can feel at ease.`,ko:`지금 많은 주목을 받고 있는 대마(헴프) 제품을 렌탈 스페이스 GOODLUCK에서 구매할 수 있습니다. 실제로 사용해 보고 구매할 수 있어 처음이신 분도 안심하실 수 있습니다.`,zh:`现在备受瞩目的麻（汉麻）产品，可以在租赁空间GOODLUCK购买。可以先亲自试用再购买，初次接触的朋友也能放心。`},
       "取り扱い製品（キャナウェイ）":{en:`Products Available (Kannaway)`,ko:`취급 제품(카나웨이)`,zh:`在售产品（Kannaway）`},
       "キャナウェイで日本で販売されている製品は、すべてGOODLUCKで実際に試してから購入できます。気になる製品がありましたら、お気軽にお声がけください。":{en:`Every product Kannaway sells in Japan can be tried in person at GOODLUCK before you buy. If there is a product you are interested in, please feel free to ask us.`,ko:`카나웨이에서 일본에서 판매되는 제품은 모두 GOODLUCK에서 실제로 사용해 보고 구매할 수 있습니다. 관심 있는 제품이 있으시면 편하게 말씀해 주세요.`,zh:`Kannaway在日本销售的所有产品，都可以在GOODLUCK先亲自试用再购买。如果有感兴趣的产品，请随时向我们咨询。`},
+      "世界47カ国で販売されている製品です。成分は、日本で許可されているものだけを使用していますので、安心してお試しいただけます。":{en:`These products are sold in 47 countries around the world. Only ingredients permitted in Japan are used, so you can try them with confidence.`,ko:`전 세계 47개국에서 판매되고 있는 제품입니다. 일본에서 허가된 성분만 사용하고 있어 안심하고 체험해 보실 수 있습니다.`,zh:`这些产品在全球47个国家销售。仅使用日本许可的成分，您可以放心试用。`},
       "お問い合わせ・ご購入は公式LINEからお気軽にどうぞ。":{en:`For inquiries and purchases, please feel free to contact us via our official LINE.`,ko:`문의·구매는 공식 LINE으로 편하게 연락 주세요.`,zh:`咨询和购买请通过官方LINE随时联系我们。`}
       });
     </script>
