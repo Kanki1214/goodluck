@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="light" />
     <meta name="description" content="岡山市中区の防音レンタルスペースGOODLUCK。80㎡・約50畳の完全プライベートルーム。基本料金1,000円/1時間（10人まで）、営業時間7:00〜23:00、無料駐車場5台完備。楽器演奏・ダンス・卓球・会議・パーティーなど多用途に。" />
     <link rel="icon" href="data:," />
     <title>レンタルスペース GOODLUCK｜岡山市中区の防音レンタルスペース</title>
@@ -13,43 +13,31 @@
     <link rel="stylesheet" href="assets/hatch-maps.css" />
     <style>
       :root{
-        --bg:#f6f1e3;
-        --bg-soft:#efe7d3;
-        --surface:#fffdf6;
-        --ink:#262a38;
-        --ink-soft:#5c6070;
-        --navy:#1b2a4a;
+        --bg:#faf6ec;
+        --bg-soft:#f3edda;
+        --surface:#fffef9;
+        --ink:#333947;
+        --ink-soft:#646a78;
+        --navy:#3d4a63;
         --navy-deep:#121e38;
         --navy-ink:#f3ecd7;
         --navy-ink-soft:#c9c2ab;
         --gold:#a37f22;
+        --gold-dark:#8a6d1f;
         --gold-bright:#c9a227;
         --gold-pale:#e9d9a8;
         --gold-grad:linear-gradient(180deg,#d9b64a,#b28c26);
         --line:#ddd2b8;
         --line-soft:#e7ddc4;
-        --price-bg:#f3ecd9;
+        --price-bg:#f6efdb;
+        --moss:#5c7a45;
+        --moss-deep:#4c6839;
+        --mint:#eef3e0;
         --line-green:#06c755;
         --line-green-dark:#05a847;
-        --shadow:0 10px 30px rgba(27,42,74,.10);
-        --shadow-lg:0 18px 44px rgba(18,30,56,.16);
+        --shadow:0 10px 30px rgba(120,100,50,.10);
+        --shadow-lg:0 18px 44px rgba(120,100,50,.15);
         --radius:10px;
-      }
-      @media (prefers-color-scheme: dark){
-        :root{
-          --bg:#0f1420;
-          --bg-soft:#151c2e;
-          --surface:#1a2236;
-          --ink:#ece4cf;
-          --ink-soft:#b3ab97;
-          --navy:#1b2a4a;
-          --navy-deep:#0a101d;
-          --line:#33405c;
-          --line-soft:#28324a;
-          --price-bg:#232c44;
-          --shadow:0 10px 30px rgba(0,0,0,.45);
-          --shadow-lg:0 18px 44px rgba(0,0,0,.5);
-        }
       }
       *{box-sizing:border-box}
       html{scroll-behavior:smooth}
@@ -127,47 +115,47 @@
       .btn-gold:hover{filter:brightness(1.06)}
       .btn-line{background:var(--line-green);color:#fff;box-shadow:0 8px 22px rgba(6,199,85,.28)}
       .btn-line:hover{background:var(--line-green-dark)}
-      .btn-navy{background:var(--navy);color:#f3ecd7}
-      .btn-navy:hover{background:var(--navy-deep)}
+      .btn-navy{background:var(--moss);color:#fff}
+      .btn-navy:hover{background:var(--moss-deep)}
       .btn-ghost{background:transparent;color:var(--ink);border-color:var(--gold)}
       .btn-ghost:hover{background:rgba(201,162,39,.12)}
-      .btn-ghost-light{background:rgba(255,255,255,.05);color:#f3ecd7;border-color:rgba(233,217,168,.75)}
-      .btn-ghost-light:hover{background:rgba(233,217,168,.16)}
+      .btn-ghost-light{background:rgba(255,254,249,.88);color:var(--ink);border-color:rgba(163,127,34,.55)}
+      .btn-ghost-light:hover{background:#fff}
       .btn-sm{min-height:46px;padding:8px 20px;font-size:14px}
 
       /* ---------- hero ---------- */
-      .hero{position:relative;color:#f3ecd7;overflow:hidden;background:var(--navy-deep)}
-      .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+      .hero{position:relative;color:var(--ink);overflow:hidden;background:var(--bg)}
+      .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.08) saturate(1.03)}
       .hero::after{
         content:"";position:absolute;inset:0;
-        background:linear-gradient(100deg,rgba(13,20,38,.88) 0%,rgba(18,30,56,.68) 48%,rgba(18,30,56,.22) 80%),
-                   linear-gradient(to top,rgba(10,16,29,.6),transparent 46%);
+        background:linear-gradient(100deg,rgba(250,246,236,.96) 0%,rgba(250,246,236,.85) 48%,rgba(250,246,236,.32) 80%),
+                   linear-gradient(to top,rgba(250,246,236,.92),transparent 46%);
       }
       .hero-in{position:relative;z-index:2;padding:92px 0 100px;max-width:700px}
       .hero .place{
         display:inline-flex;align-items:center;gap:9px;
-        border:1px solid rgba(233,217,168,.55);border-radius:999px;padding:7px 18px;
-        font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--gold-pale);
-        background:rgba(10,16,29,.35);
+        border:1px solid rgba(163,127,34,.45);border-radius:999px;padding:7px 18px;
+        font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--ink);
+        background:rgba(255,254,249,.88);
       }
-      .hero .place svg{width:15px;height:15px;color:var(--gold-bright)}
+      .hero .place svg{width:15px;height:15px;color:var(--gold)}
       .hero a.place{text-decoration:none;cursor:pointer;transition:background .15s ease,border-color .15s ease}
-      .hero a.place:hover,.hero a.place:focus-visible{background:rgba(10,16,29,.6);border-color:var(--gold-bright)}
+      .hero a.place:hover,.hero a.place:focus-visible{background:#fff;border-color:var(--gold)}
       .hero a.place:active{transform:scale(.98)}
       .hero .place .place-hint{
         display:inline-flex;align-items:center;gap:3px;white-space:nowrap;
-        font-size:11.5px;letter-spacing:.06em;color:var(--gold-bright);
+        font-size:11.5px;letter-spacing:.06em;color:var(--gold-dark);
         text-decoration:underline;text-underline-offset:3px;
       }
-      .hero .place .place-hint svg{width:12px;height:12px;color:var(--gold-bright)}
+      .hero .place .place-hint svg{width:12px;height:12px;color:var(--gold-dark)}
       .hero h1{
-        color:#f7f1de;font-family:"Shippori Mincho B1",serif;font-weight:700;
+        color:var(--ink);font-family:"Shippori Mincho B1",serif;font-weight:700;
         font-size:clamp(32px,6.2vw,54px);line-height:1.45;letter-spacing:.05em;
-        margin:26px 0 4px;text-shadow:0 2px 22px rgba(0,0,0,.45);
+        margin:26px 0 4px;text-shadow:0 1px 14px rgba(255,254,249,.65);
       }
-      .hero h1 .hl{color:var(--gold-bright)}
+      .hero h1 .hl{color:var(--gold)}
       .hero .rule{width:64px;height:1px;background:linear-gradient(90deg,var(--gold-bright),transparent);margin:20px 0}
-      .hero .sub{font-size:clamp(14.5px,2.5vw,16.5px);margin:0;max-width:36em;color:#e6dfc9}
+      .hero .sub{font-size:clamp(14.5px,2.5vw,16.5px);margin:0;max-width:36em;color:#454b59}
       .hero .specs{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
       .hero .chip{
         background:rgba(255,253,246,.97);color:#262a38;border-radius:8px;
@@ -180,20 +168,20 @@
       .hero .cta-row .btn{min-width:228px}
 
       /* ---------- notice ---------- */
-      .notice{background:var(--navy-deep);color:var(--navy-ink);border-bottom:2px solid var(--gold)}
+      .notice{background:var(--mint);color:var(--ink);border-bottom:2px solid var(--gold-pale)}
       .notice-in{display:flex;gap:16px;align-items:flex-start;padding:20px 0}
       .notice .tag{
         flex:none;background:var(--gold-grad);color:#1d2440;font-weight:900;font-size:12.5px;
         border-radius:6px;padding:5px 14px;margin-top:4px;letter-spacing:.16em;
       }
-      .notice p{margin:0;font-size:14.5px;color:var(--navy-ink-soft)}
-      .notice p strong{color:#f3ecd7}
+      .notice p{margin:0;font-size:14.5px;color:var(--ink-soft)}
+      .notice p strong{color:var(--ink)}
 
       /* ---------- sections ---------- */
       .sec{padding:84px 0}
       .sec.soft{background:var(--bg-soft)}
-      .sec.navy{background:var(--navy);color:var(--navy-ink)}
-      .sec.navy h2,.sec.navy h3{color:#f3ecd7}
+      .sec.navy{background:var(--mint);color:var(--ink)}
+      .sec.navy h2,.sec.navy h3{color:var(--ink)}
       .sec-head{text-align:center;max-width:760px;margin:0 auto 44px}
       .sec-head .en{
         font-family:"Shippori Mincho B1",serif;font-weight:700;color:var(--gold);
@@ -211,7 +199,7 @@
       .sec-head .orn::after{background:linear-gradient(90deg,var(--gold-bright),transparent)}
       .sec-head .orn svg{width:27px;height:28px}
       .sec-head p{margin:16px 0 0;color:var(--ink-soft);font-size:15px}
-      .sec.navy .sec-head p{color:var(--navy-ink-soft)}
+      .sec.navy .sec-head p{color:var(--ink-soft)}
 
       /* about */
       .about-lead{display:grid;grid-template-columns:1.02fr .98fr;gap:40px;align-items:center}
@@ -248,12 +236,12 @@
       /* facility */
       .spec-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:28px}
       .spec{
-        border:1px solid rgba(233,217,168,.4);border-radius:var(--radius);padding:24px 14px;text-align:center;
-        background:rgba(255,255,255,.03);
+        border:1px solid var(--line);border-radius:var(--radius);padding:24px 14px;text-align:center;
+        background:var(--surface);box-shadow:var(--shadow);
       }
-      .spec .num{font-family:"Shippori Mincho B1",serif;font-size:31px;font-weight:800;color:var(--gold-bright);line-height:1.25}
-      .spec .num em{font-style:normal;font-size:15px;color:var(--gold-pale)}
-      .spec .lbl{font-size:12.5px;color:var(--navy-ink-soft);margin-top:5px}
+      .spec .num{font-family:"Shippori Mincho B1",serif;font-size:31px;font-weight:800;color:var(--gold);line-height:1.25}
+      .spec .num em{font-style:normal;font-size:15px;color:var(--ink-soft)}
+      .spec .lbl{font-size:12.5px;color:var(--ink-soft);margin-top:5px}
       .equip{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);color:var(--ink)}
       .equip h3{font-size:18px;font-weight:900;margin-bottom:18px;color:var(--ink)}
       .equip h3 .gold{color:var(--gold)}
@@ -266,21 +254,21 @@
 
       /* pricing */
       .price-hero{
-        background:linear-gradient(120deg,var(--navy) 0%,var(--navy-deep) 100%);color:#f3ecd7;
-        border:1px solid rgba(201,162,39,.5);border-radius:var(--radius);padding:34px 36px;
+        background:linear-gradient(120deg,#fdf8ea 0%,#f3e9cd 100%);color:var(--ink);
+        border:1px solid var(--gold-pale);border-radius:var(--radius);padding:34px 36px;
         display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center;box-shadow:var(--shadow-lg);margin-bottom:24px;
       }
-      .price-hero .lbl{font-size:12.5px;letter-spacing:.3em;color:var(--gold-pale);font-weight:700}
-      .price-hero .amt{font-family:"Shippori Mincho B1",serif;font-size:clamp(34px,5.4vw,50px);font-weight:800;line-height:1.15;color:#fff}
-      .price-hero .amt .yen{color:var(--gold-bright)}
-      .price-hero .amt small{font-size:17px;font-weight:700;color:var(--gold-pale)}
-      .price-hero p{margin:5px 0 0;color:var(--navy-ink-soft);font-size:14px}
-      .price-hero .ph-right{margin-left:auto;text-align:right;font-size:14px;color:var(--navy-ink-soft)}
-      .price-hero .ph-right strong{display:block;color:#f3ecd7;font-size:18px;font-family:"Shippori Mincho B1",serif;letter-spacing:.06em}
+      .price-hero .lbl{font-size:12.5px;letter-spacing:.3em;color:var(--gold);font-weight:700}
+      .price-hero .amt{font-family:"Shippori Mincho B1",serif;font-size:clamp(34px,5.4vw,50px);font-weight:800;line-height:1.15;color:var(--ink)}
+      .price-hero .amt .yen{color:var(--gold)}
+      .price-hero .amt small{font-size:17px;font-weight:700;color:var(--ink-soft)}
+      .price-hero p{margin:5px 0 0;color:var(--ink-soft);font-size:14px}
+      .price-hero .ph-right{margin-left:auto;text-align:right;font-size:14px;color:var(--ink-soft)}
+      .price-hero .ph-right strong{display:block;color:var(--ink);font-size:18px;font-family:"Shippori Mincho B1",serif;letter-spacing:.06em}
       .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow)}
       table.price{border-collapse:collapse;width:100%;min-width:520px}
       table.price th,table.price td{padding:15px 20px;text-align:left;font-size:15px}
-      table.price thead th{background:var(--navy);color:var(--gold-pale);font-weight:700;letter-spacing:.08em;font-size:13.5px}
+      table.price thead th{background:var(--price-bg);color:var(--ink);font-weight:700;letter-spacing:.08em;font-size:13.5px}
       table.price thead th:last-child{text-align:right}
       table.price tbody tr+tr td,table.price tbody tr+tr th{border-top:1px solid var(--line-soft)}
       table.price td.amt{text-align:right;font-weight:900;color:var(--ink);white-space:nowrap;font-family:"Shippori Mincho B1",serif;font-size:16.5px;letter-spacing:.03em}
@@ -299,26 +287,26 @@
       /* simulator */
       .sim{
         scroll-margin-top:100px;
-        margin-top:26px;background:linear-gradient(150deg,var(--navy) 0%,var(--navy-deep) 100%);color:#e9e2cd;
-        border:1px solid rgba(201,162,39,.5);border-radius:var(--radius);padding:34px 36px;box-shadow:var(--shadow-lg);
+        margin-top:26px;background:linear-gradient(150deg,#fdf9ee 0%,#f3ead2 100%);color:var(--ink);
+        border:1px solid var(--gold-pale);border-radius:var(--radius);padding:34px 36px;box-shadow:var(--shadow-lg);
       }
-      .sim h3{color:#f3ecd7;font-family:"Shippori Mincho B1",serif;font-size:21px;font-weight:700;letter-spacing:.06em}
-      .sim p.lead{color:var(--navy-ink-soft);font-size:14px;margin:6px 0 24px}
+      .sim h3{color:var(--ink);font-family:"Shippori Mincho B1",serif;font-size:21px;font-weight:700;letter-spacing:.06em}
+      .sim p.lead{color:var(--ink-soft);font-size:14px;margin:6px 0 24px}
       .sim-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px 36px}
-      .sim label.flabel,.sim span.flabel{display:block;font-size:13px;font-weight:700;color:var(--gold-pale);letter-spacing:.08em;margin-bottom:9px}
-      .seg{display:flex;background:rgba(255,255,255,.07);border:1px solid rgba(233,217,168,.3);border-radius:999px;padding:4px;gap:4px}
+      .sim label.flabel,.sim span.flabel{display:block;font-size:13px;font-weight:700;color:var(--gold-dark);letter-spacing:.08em;margin-bottom:9px}
+      .seg{display:flex;background:rgba(255,254,249,.85);border:1px solid var(--line);border-radius:999px;padding:4px;gap:4px}
       .seg button{
-        flex:1;border:none;background:transparent;color:var(--navy-ink-soft);font-family:inherit;font-weight:700;
+        flex:1;border:none;background:transparent;color:var(--ink-soft);font-family:inherit;font-weight:700;
         font-size:14px;min-height:44px;border-radius:999px;cursor:pointer;padding:8px 6px;
       }
       .seg button.on{background:var(--gold-grad);color:#1d2440}
       .sim input[type=number]{
-        width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(233,217,168,.3);color:#fff;border-radius:8px;
+        width:100%;background:#fff;border:1px solid var(--line);color:var(--ink);border-radius:8px;
         font-family:inherit;font-size:17px;font-weight:700;padding:12px 14px;min-height:50px;
       }
       .sim input[type=date],.sim input[type=time]{
-        width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(233,217,168,.3);color:#fff;border-radius:8px;
-        font-family:inherit;font-size:16px;font-weight:700;padding:12px;min-height:50px;color-scheme:dark;
+        width:100%;background:#fff;border:1px solid var(--line);color:var(--ink);border-radius:8px;
+        font-family:inherit;font-size:16px;font-weight:700;padding:12px;min-height:50px;color-scheme:light;
       }
       .dt-fields{display:flex;gap:10px}
       .dt-fields input[type=date]{flex:1 1 auto;min-width:0}
@@ -326,18 +314,17 @@
       .sim-result .row.period-row{border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:6px}
       .sim-result .row.period-row span:first-child{font-weight:700;color:var(--ink)}
       .sim input[type=range]{width:100%;accent-color:var(--gold-bright);height:36px}
-      .sim .hours-val{font-family:"Shippori Mincho B1",serif;font-size:19px;font-weight:800;color:#fff}
+      .sim .hours-val{font-family:"Shippori Mincho B1",serif;font-size:19px;font-weight:800;color:var(--ink)}
       .sim-result{margin-top:26px;background:var(--surface);color:var(--ink);border-radius:8px;padding:22px 24px}
       .sim-result .row{display:flex;justify-content:space-between;gap:8px 14px;font-size:14.5px;padding:5px 0;color:var(--ink-soft);flex-wrap:wrap}
       .sim-result .row span:first-child{min-width:0}
       .sim-result .row span:last-child{font-weight:700;color:var(--ink);white-space:nowrap}
       .sim-result .total{display:flex;justify-content:space-between;align-items:baseline;gap:14px;border-top:1px solid var(--line);margin-top:12px;padding-top:14px}
       .sim-result .total .t-lbl{font-weight:900;font-size:16px;color:var(--ink)}
-      .sim-result .total .t-amt{font-family:"Shippori Mincho B1",serif;font-size:33px;font-weight:800;color:var(--navy)}
-      @media (prefers-color-scheme: dark){ .sim-result .total .t-amt{color:var(--gold-bright)} }
+      .sim-result .total .t-amt{font-family:"Shippori Mincho B1",serif;font-size:33px;font-weight:800;color:var(--gold)}
       .sim-result .total .t-amt small{font-size:14px}
-      .sim .warn{color:#ffb4b4;font-size:14px;font-weight:700;margin-top:14px;display:none}
-      .sim .sim-note{font-size:12.5px;color:#9aa08e;margin-top:14px}
+      .sim .warn{color:#c23b2e;font-size:14px;font-weight:700;margin-top:14px;display:none}
+      .sim .sim-note{font-size:12.5px;color:var(--ink-soft);margin-top:14px}
 
       /* flow & uses */
       .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:42px}
@@ -377,28 +364,28 @@
       /* panorama viewer & ocean toilet (inside facility) */
       .sub-head{text-align:center;max-width:720px;margin:0 auto 26px}
       .sub-head .en{
-        font-family:"Shippori Mincho B1",serif;font-weight:700;color:var(--gold-bright);
+        font-family:"Shippori Mincho B1",serif;font-weight:700;color:var(--gold);
         letter-spacing:.4em;font-size:12px;text-transform:uppercase;text-indent:.4em;display:block;
       }
       .sub-head h3{
         font-family:"Shippori Mincho B1",serif;font-weight:700;letter-spacing:.05em;
-        font-size:clamp(22px,3.8vw,30px);margin:10px 0 0;color:#f3ecd7;
+        font-size:clamp(22px,3.8vw,30px);margin:10px 0 0;color:var(--ink);
       }
-      .sub-head p{margin:13px 0 0;color:var(--navy-ink-soft);font-size:14.5px}
+      .sub-head p{margin:13px 0 0;color:var(--ink-soft);font-size:14.5px}
       .pano-block{margin-top:60px}
       .pano-switch{
-        display:flex;background:rgba(255,255,255,.06);border:1px solid rgba(233,217,168,.35);
+        display:flex;background:rgba(255,254,249,.8);border:1px solid var(--line);
         border-radius:999px;padding:4px;gap:4px;max-width:400px;margin:0 auto 16px;
       }
       .pano-switch button{
-        flex:1;border:none;background:transparent;color:var(--navy-ink-soft);font-family:inherit;font-weight:700;
+        flex:1;border:none;background:transparent;color:var(--ink-soft);font-family:inherit;font-weight:700;
         font-size:14.5px;min-height:46px;border-radius:999px;cursor:pointer;padding:8px 6px;letter-spacing:.04em;
       }
       .pano-switch button.on{background:var(--gold-grad);color:#1d2440}
       .pano-switch button:focus-visible{outline:2px solid var(--gold-bright);outline-offset:1px}
       .pano-frame{
         position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/9;
-        border:1px solid rgba(201,162,39,.55);box-shadow:var(--shadow-lg);background:#0a101d;
+        border:1px solid rgba(201,162,39,.55);box-shadow:var(--shadow-lg);background:#e8dfc8;
       }
       .pano-frame:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px}
       .pano-frame canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
@@ -412,7 +399,7 @@
       .pano-hint.hide{opacity:0}
       .pano-loading{
         position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
-        color:var(--navy-ink-soft);font-size:14px;letter-spacing:.08em;pointer-events:none;
+        color:var(--ink-soft);font-size:14px;letter-spacing:.08em;pointer-events:none;
       }
       .pano-loading.done{display:none}
       .wc-card{
@@ -440,6 +427,28 @@
         .wc-grid img,.pano-hint{transition:none}
       }
 
+      /* arcade highlight */
+      .arcade-card{
+        margin-top:28px;background:var(--surface);color:var(--ink);border-radius:var(--radius);
+        border:1px solid rgba(201,162,39,.45);box-shadow:var(--shadow-lg);overflow:hidden;
+        display:grid;grid-template-columns:.92fr 1.08fr;
+      }
+      .arcade-card img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+      .arcade-body{padding:34px;display:flex;flex-direction:column;justify-content:center}
+      .arcade-body .en{
+        font-family:"Shippori Mincho B1",serif;font-weight:700;color:var(--gold);
+        letter-spacing:.4em;font-size:12px;text-transform:uppercase;display:block;
+      }
+      .arcade-body h3{
+        font-family:"Shippori Mincho B1",serif;font-weight:700;letter-spacing:.04em;
+        font-size:clamp(21px,3.4vw,27px);margin:10px 0 0;color:var(--ink);line-height:1.55;
+      }
+      .arcade-body p{margin:14px 0 0;color:var(--ink-soft);font-size:15px}
+      @media (max-width:720px){
+        .arcade-card{grid-template-columns:1fr}
+        .arcade-body{padding:24px 20px}
+      }
+
       /* option / salon */
       .salon-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:start}
       .salon-grid p{font-size:15.5px;margin:0 0 14px}
@@ -459,7 +468,7 @@
       }
       .svc::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold-grad)}
       .svc .svc-tag{
-        align-self:flex-start;background:var(--navy-deep);color:var(--gold-pale);font-weight:700;font-size:11.5px;
+        align-self:flex-start;background:var(--mint);color:var(--moss-deep);font-weight:700;font-size:11.5px;
         letter-spacing:.24em;border-radius:5px;padding:5px 13px;margin-bottom:16px;
         font-family:"Shippori Mincho B1",serif;
       }
@@ -473,6 +482,21 @@
       .svc .spacer{flex:1}
       .svc .btn{align-self:flex-start}
       .svc .btn-row{display:flex;flex-wrap:wrap;gap:10px}
+
+      /* hemp products */
+      .sec.hemp-sec{background:var(--mint)}
+      .hemp-list{
+        list-style:none;margin:30px 0 0;padding:26px 30px;background:var(--surface);
+        border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+        display:grid;grid-template-columns:1fr 1fr;gap:10px 34px;
+      }
+      .hemp-list li{display:flex;gap:10px;align-items:flex-start;font-size:15px;font-weight:700;color:var(--ink)}
+      .hemp-list li::before{content:"";width:8px;height:8px;flex:none;background:var(--gold-bright);transform:rotate(45deg);margin-top:10px}
+      .hemp-note{text-align:center;margin:26px 0 0;font-size:15px}
+      .hemp-cta{text-align:center;margin-top:16px}
+      @media (max-width:720px){
+        .hemp-list{grid-template-columns:1fr;padding:20px 22px}
+      }
 
       /* rules */
       .rules details{background:var(--surface);border:1px solid var(--line);border-radius:8px;margin-bottom:10px;overflow:hidden}
@@ -530,13 +554,13 @@
       .contact-card img.qr{width:118px;height:118px;border-radius:8px;border:1px solid var(--line);background:#fff}
 
       /* footer */
-      footer.site{background:var(--navy-deep);color:var(--navy-ink-soft);padding:56px 0 40px}
+      footer.site{background:#f1ead6;color:var(--ink-soft);padding:56px 0 40px}
       footer.site .f-top{display:flex;flex-wrap:wrap;gap:26px;align-items:flex-start;justify-content:space-between}
       footer.site nav{display:flex;flex-wrap:wrap;gap:4px 18px}
-      footer.site nav a{color:var(--navy-ink-soft);text-decoration:none;font-size:13.5px;font-weight:700;padding:8px 2px;min-height:40px;display:inline-flex;align-items:center}
-      footer.site nav a:hover{color:var(--gold-bright)}
+      footer.site nav a{color:var(--ink-soft);text-decoration:none;font-size:13.5px;font-weight:700;padding:8px 2px;min-height:40px;display:inline-flex;align-items:center}
+      footer.site nav a:hover{color:var(--gold)}
       footer.site .f-info{font-size:13.5px;margin-top:24px;line-height:2}
-      footer.site .copy{margin-top:28px;padding-top:20px;border-top:1px solid rgba(233,217,168,.18);font-size:12.5px;color:#8b8fa3;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between}
+      footer.site .copy{margin-top:28px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between}
 
       /* fixed mobile CTA */
       .fixed-cta{
@@ -592,10 +616,35 @@
         white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
       }
       .ehon-count{margin-left:auto;font-weight:900;color:#8a6d1f;font-size:14px;white-space:nowrap}
-      .ehon-stage{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:18px 16px 14px}
-      .ehon-page{display:none;max-width:620px;margin:0 auto}
-      .ehon-page.active{display:block;animation:ehIn .3s ease}
-      .ehon-page.active.back{animation-name:ehInBack}
+      .ehon-stage{flex:1;min-height:0;display:flex;padding:18px 16px 16px}
+      .ehon-book{position:relative;flex:1;width:100%;max-width:640px;margin:0 auto;perspective:1800px}
+      .ehon-page{
+        position:absolute;inset:0;display:none;overflow-y:auto;-webkit-overflow-scrolling:touch;
+        background:linear-gradient(90deg,#f3ead2 0,#fffdf4 4.5%,#fffdf4 96%,#efe4c8 100%);
+        border:1px solid #e2d5b4;border-radius:6px 16px 16px 6px;
+        box-shadow:0 16px 38px rgba(120,100,50,.22),inset 12px 0 24px -14px rgba(120,100,50,.4);
+        padding:20px 20px 26px;
+      }
+      .ehon-page.active{display:block}
+      .eh-sheet{position:absolute;inset:0;z-index:6;transform-origin:left center;transform-style:preserve-3d;pointer-events:none;will-change:transform}
+      .eh-sheet .eh-face{
+        position:absolute;inset:0;overflow:hidden;border-radius:6px 16px 16px 6px;
+        backface-visibility:hidden;-webkit-backface-visibility:hidden;
+      }
+      .eh-sheet .eh-face.back{transform:rotateY(180deg)}
+      .eh-sheet .eh-face .ehon-page{position:relative;inset:auto;display:block;height:100%;overflow:hidden}
+      .eh-sheet .eh-face::after{
+        content:"";position:absolute;inset:0;pointer-events:none;
+        background:linear-gradient(90deg,rgba(120,100,50,.18),transparent 16%);
+      }
+      .eh-sheet .eh-face.back::after{background:linear-gradient(270deg,rgba(120,100,50,.18),transparent 16%)}
+      .eh-edge{
+        position:absolute;top:0;bottom:0;width:46px;z-index:5;border:none;background:transparent;
+        cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent;
+      }
+      .eh-edge-prev{left:0}
+      .eh-edge-next{right:0}
+      .eh-edge:disabled{cursor:default}
       .ehon-page .eh-img{border-radius:22px;overflow:hidden;box-shadow:0 14px 34px rgba(27,42,74,.16);background:#fff}
       .ehon-page .eh-img img{width:100%;aspect-ratio:3/2;object-fit:cover}
       .ehon-page .eh-img.portrait{display:flex;justify-content:center;background:transparent;box-shadow:none;overflow:visible}
@@ -645,15 +694,9 @@
         display:inline-flex;align-items:center;justify-content:center;gap:8px;
       }
       .ehon-nav .eh-prev{background:#fff;color:#262a38;border-color:#ddd2b8}
-      .ehon-nav .eh-next{background:#1b2a4a;color:#f3ecd7;box-shadow:0 8px 20px rgba(27,42,74,.3)}
+      .ehon-nav .eh-next{background:var(--gold-grad);color:#1d2440;box-shadow:0 8px 20px rgba(163,127,34,.3)}
       .ehon-nav button:disabled{opacity:.35;cursor:default;box-shadow:none}
       .ehon-nav .eh-dots{font-weight:900;color:#8a6d1f;font-size:14px;white-space:nowrap;min-width:52px;text-align:center}
-      @keyframes ehIn{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
-      @keyframes ehInBack{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
-      @media (prefers-reduced-motion:reduce){
-        .ehon-page.active{animation:none}
-      }
-
       /* ---------- language switch ---------- */
       .lang-switch{display:flex;gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px;flex:none}
       .lang-switch button{border:none;background:transparent;font-family:inherit;font-weight:700;font-size:12px;color:var(--ink-soft);padding:7px 10px;min-height:36px;border-radius:999px;cursor:pointer;letter-spacing:.02em;white-space:nowrap}
@@ -663,12 +706,12 @@
       /* ---------- back to top ---------- */
       .to-top{
         position:fixed;right:16px;bottom:24px;z-index:80;width:58px;height:58px;border-radius:50%;
-        background:var(--navy-deep);border:1px solid var(--gold-bright);box-shadow:var(--shadow-lg);
+        background:var(--surface);border:1px solid var(--gold-bright);box-shadow:var(--shadow-lg);
         display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;cursor:pointer;
         transition:transform .15s ease;
       }
       .to-top svg{width:27px;height:auto;display:block}
-      .to-top span{font-size:9px;font-weight:900;letter-spacing:.2em;text-indent:.2em;line-height:1;color:var(--gold-pale);font-family:"Shippori Mincho B1",serif}
+      .to-top span{font-size:9px;font-weight:900;letter-spacing:.2em;text-indent:.2em;line-height:1;color:var(--gold-dark);font-family:"Shippori Mincho B1",serif}
       .to-top:active{transform:scale(.96)}
 
       /* ---------- multilingual fonts ---------- */
@@ -973,6 +1016,15 @@
               <figure><img src="assets/toilet-sea-3.jpg" alt="海の底のようなサンゴの床のトイレ" loading="lazy" /><figcaption>床は海の底の景色</figcaption></figure>
             </div>
           </div>
+
+          <div class="arcade-card">
+            <img src="assets/arcade-game.jpg" alt="昔懐かしのアーケードゲーム機" loading="lazy" />
+            <div class="arcade-body">
+              <span class="en">Arcade Game</span>
+              <h3>昔懐かしのアーケードゲーム、無料で遊べます</h3>
+              <p>昔懐かしのアーケードゲーム（501種類）が無料で遊べます。ゲームをしに遊びに来る方もいるほどの人気です。休憩時間や、イベントの合間のひとときにもどうぞ。</p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -1042,7 +1094,7 @@
             <div class="price-card">
               <h3>スタッフ対応料</h3>
               <p class="big">3,000<small>円</small></p>
-              <p>お支払い忘れ・不足等でスタッフの追加対応が必要となった場合、または片付け・清掃・原状回復の不備により次のご利用の方からクレームがあった場合に申し受ける場合があります。</p>
+              <p>お支払い忘れ・不足等でスタッフの追加対応が必要となった場合、退室時のエアコン・電気（照明）等の消し忘れでスタッフの追加対応が必要となった場合、または片付け・清掃・原状回復の不備により次のご利用の方からクレームがあった場合に申し受ける場合があります。</p>
             </div>
             <div class="price-card">
               <h3>料金の例</h3>
@@ -1147,10 +1199,10 @@
             <p>写真をタップすると大きく表示されます。</p>
           </div>
           <div class="gal" id="galGrid">
-            <figure><img src="assets/room-wide-80sqm.jpg" alt="広々80㎡の室内" loading="lazy" /><figcaption>広々80㎡（24坪・約50畳）</figcaption></figure>
+            <figure><img src="assets/gallery-room-wide.jpg" alt="広々80㎡の室内" loading="lazy" /><figcaption>広々80㎡（24坪・約50畳）</figcaption></figure>
             <figure><img src="assets/room-overview.jpg" alt="GOODLUCKの建物外観と看板" loading="lazy" /><figcaption>建物外観・看板</figcaption></figure>
             <figure><img src="assets/entrance.jpg" alt="玄関" loading="lazy" /><figcaption>玄関</figcaption></figure>
-            <figure><img src="assets/mirror-wall.jpg" alt="壁一面の鏡" loading="lazy" /><figcaption>鏡（4.6m × 1.8m）</figcaption></figure>
+            <figure><img src="assets/gallery-mirror.jpg" alt="壁一面の鏡" loading="lazy" /><figcaption>鏡（4.6m × 1.8m）</figcaption></figure>
             <figure><img src="assets/screen-100inch.jpg" alt="100インチ4Kスクリーン" loading="lazy" /><figcaption>100インチ 4Kスクリーン</figcaption></figure>
             <figure><img src="assets/yamaha-piano.jpg" alt="YAMAHAアップライトピアノ" loading="lazy" /><figcaption>YAMAHAアップライトピアノ</figcaption></figure>
             <figure><img src="assets/table-tennis.jpg" alt="卓球台2台" loading="lazy" /><figcaption>卓球台 2台</figcaption></figure>
@@ -1257,6 +1309,52 @@
                 <a class="btn btn-ghost" href="https://www.sheetexte.com" target="_blank" rel="noopener">シートエクステ公式サイト</a>
               </div>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== HEMP ===== -->
+      <section class="sec hemp-sec" id="hemp">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="en">Hemp Products</span>
+            <h2>いま注目の『麻』製品、購入できます</h2>
+            <div class="orn"><svg viewBox="-25 -25 50 52" aria-hidden="true"><use href="#clover-brand"/></svg></div>
+            <p>いまとても注目を浴びている麻（ヘンプ）の製品を、レンタルスペースGOODLUCKで購入できます。実際に試してから購入できるので、初めての方も安心です。</p>
+          </div>
+          <div class="salon-grid">
+            <div>
+              <h3 class="mini-title">取り扱い製品（キャナウェイ）</h3>
+              <p>キャナウェイで日本で販売されている製品は、すべてGOODLUCKで実際に試してから購入できます。気になる製品がありましたら、お気軽にお声がけください。</p>
+            </div>
+            <img class="main" src="assets/hemp-showcase.jpg" alt="ガラスショーケースに並ぶ麻（ヘンプ）製品" loading="lazy" />
+          </div>
+          <ul class="hemp-list">
+            <li>サルヴェ</li>
+            <li>トラベルサルヴェ（10個入り）</li>
+            <li>ピュアゴールド2000mg</li>
+            <li>ピュアゴールド1000mg</li>
+            <li>ピュアゴールド ソフトジェル</li>
+            <li>ピュアCBDリキッド500mg</li>
+            <li>高麗人参とヘンプの保湿剤</li>
+            <li>ゴボウとヘンプのクレンザー</li>
+            <li>白牡丹とヘンプの美容液</li>
+            <li>アクティブ3 ヘンプオイル</li>
+            <li>Hemp+Vape（使い切りタイプ）</li>
+            <li>キャナウェイ ロールオン</li>
+            <li>ハイドロラックス ボディクリーム</li>
+            <li>プレミアムフォーカス（10本）</li>
+            <li>プレミアムフォーカス（20本）</li>
+            <li>プレミアムフォーカス（40本）</li>
+            <li>プレミアムフォーカス（50本）</li>
+            <li>プレミアムフォーカス（200本）</li>
+          </ul>
+          <p class="hemp-note">お問い合わせ・ご購入は公式LINEからお気軽にどうぞ。</p>
+          <div class="hemp-cta">
+            <a class="btn btn-line" href="https://lin.ee/SzAqWNC" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.5 7.9.3.1.8.2.9.5l.4 1.6c.1.3.3 1 .9.6.1 0 2.4-1.7 3.3-2.9 2.4-1.3 4-3.6 4-6.7C20 6.6 17.5 3 12 3Z"/></svg>
+              公式LINEで相談
+            </a>
           </div>
         </div>
       </section>
@@ -1464,7 +1562,7 @@
     <footer class="site">
       <div class="wrap">
         <div class="f-top">
-          <a class="logo on-dark" href="#top" aria-label="レンタルスペース GOODLUCK">
+          <a class="logo" href="#top" aria-label="レンタルスペース GOODLUCK">
             <svg class="logo-img" viewBox="0 0 480 100" role="img" aria-label="GOOD LUCK"><use href="#goodluck-logo"/></svg>
             <span class="word"><span class="jp">レンタルスペース</span></span>
           </a>
@@ -1513,6 +1611,7 @@
       </div>
 
       <div class="ehon-stage" id="ehonStage">
+       <div class="ehon-book" id="ehonBook">
         <!-- cover -->
         <article class="ehon-page">
           <div class="eh-img portrait">
@@ -1694,6 +1793,9 @@
             </div>
           </div>
         </article>
+        <button type="button" class="eh-edge eh-edge-prev" id="ehEdgePrev" aria-label="まえのページ"></button>
+        <button type="button" class="eh-edge eh-edge-next" id="ehEdgeNext" aria-label="つぎのページ"></button>
+       </div>
       </div>
 
       <div class="ehon-nav">
@@ -1833,29 +1935,80 @@
         document.getElementById("lbClose").addEventListener("click",function(){ dlg.close(); });
         dlg.addEventListener("click",function(e){ if(e.target===dlg) dlg.close(); });
 
-        /* picture book (ehon) */
+        /* picture book (ehon) — page-flip book */
         var ehon=document.getElementById("ehon"),
+            ehBook=document.getElementById("ehonBook"),
             ehPages=ehon.querySelectorAll(".ehon-page"),
-            ehStage=document.getElementById("ehonStage"),
             ehPrev=document.getElementById("ehPrev"), ehNext=document.getElementById("ehNext"),
+            ehEdgePrev=document.getElementById("ehEdgePrev"), ehEdgeNext=document.getElementById("ehEdgeNext"),
             ehCount=document.getElementById("ehCount"), ehDots=document.getElementById("ehDots"),
-            ehCur=0;
-        function ehShow(i,dir){
+            ehCur=0, ehFlipping=false,
+            ehReduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        function ehSetPage(i){
           ehCur=Math.max(0,Math.min(ehPages.length-1,i));
           for(var k=0;k<ehPages.length;k++){
             ehPages[k].classList.toggle("active",k===ehCur);
-            ehPages[k].classList.toggle("back",dir<0);
           }
+          ehPages[ehCur].scrollTop=0;
           ehCount.textContent=(ehCur+1)+" / "+ehPages.length;
           ehDots.textContent=(ehCur+1)+" / "+ehPages.length;
           ehPrev.disabled=(ehCur===0);
           ehNext.disabled=(ehCur===ehPages.length-1);
-          ehStage.scrollTop=0;
+          ehEdgePrev.disabled=(ehCur===0);
+          ehEdgeNext.disabled=(ehCur===ehPages.length-1);
+        }
+        function ehClone(idx){
+          var c=ehPages[idx].cloneNode(true);
+          c.classList.remove("active","back");
+          var imgs=c.querySelectorAll("img");
+          for(var m=0;m<imgs.length;m++){ imgs[m].loading="eager"; }
+          c.scrollTop=ehPages[idx].scrollTop;
+          return c;
+        }
+        function ehFlip(to,dir){
+          if(ehFlipping||to===ehCur||to<0||to>=ehPages.length) return;
+          if(ehReduce){ ehSetPage(to); return; }
+          ehFlipping=true;
+          var from=ehCur;
+          var sheet=document.createElement("div");
+          sheet.className="eh-sheet";
+          var front=document.createElement("div");
+          front.className="eh-face front";
+          var back=document.createElement("div");
+          back.className="eh-face back";
+          if(dir>0){
+            front.appendChild(ehClone(from));
+            back.appendChild(ehClone(to));
+            sheet.style.transform="rotateY(0deg)";
+          }else{
+            front.appendChild(ehClone(to));
+            back.appendChild(ehClone(from));
+            sheet.style.transform="rotateY(-180deg)";
+          }
+          sheet.appendChild(front);
+          sheet.appendChild(back);
+          ehSetPage(to);
+          ehBook.appendChild(sheet);
+          void sheet.offsetWidth;
+          sheet.style.transition="transform .58s cubic-bezier(.3,.6,.3,1)";
+          sheet.style.transform=(dir>0)?"rotateY(-180deg)":"rotateY(0deg)";
+          var done=false;
+          function finish(){
+            if(done) return; done=true;
+            if(sheet.parentNode) sheet.parentNode.removeChild(sheet);
+            ehFlipping=false;
+          }
+          sheet.addEventListener("transitionend",finish);
+          setTimeout(finish,720);
+        }
+        function ehShow(i,dir){
+          if(i===ehCur) return;
+          ehFlip(i, dir||(i>ehCur?1:-1));
         }
         function ehOpen(){
           ehon.classList.add("open");
           document.body.style.overflow="hidden";
-          ehShow(0,1);
+          ehSetPage(0);
           try{ history.replaceState(null,"","#ehon"); }catch(err){}
         }
         function ehClose(){
@@ -1868,13 +2021,16 @@
         for(var ci=0;ci<ehClosers.length;ci++){ ehClosers[ci].addEventListener("click",ehClose); }
         ehPrev.addEventListener("click",function(){ ehShow(ehCur-1,-1); });
         ehNext.addEventListener("click",function(){ ehShow(ehCur+1,1); });
-        document.getElementById("ehRestart").addEventListener("click",function(){ ehShow(0,1); });
-        var ehTx=null;
-        ehStage.addEventListener("touchstart",function(e){ ehTx=e.changedTouches[0].clientX; },{passive:true});
-        ehStage.addEventListener("touchend",function(e){
+        ehEdgePrev.addEventListener("click",function(){ ehShow(ehCur-1,-1); });
+        ehEdgeNext.addEventListener("click",function(){ ehShow(ehCur+1,1); });
+        document.getElementById("ehRestart").addEventListener("click",function(){ ehSetPage(0); });
+        var ehTx=null,ehTy=null;
+        ehBook.addEventListener("touchstart",function(e){ ehTx=e.changedTouches[0].clientX; ehTy=e.changedTouches[0].clientY; },{passive:true});
+        ehBook.addEventListener("touchend",function(e){
           if(ehTx===null) return;
-          var dx=e.changedTouches[0].clientX-ehTx; ehTx=null;
-          if(Math.abs(dx)<48) return;
+          var dx=e.changedTouches[0].clientX-ehTx, dy=e.changedTouches[0].clientY-ehTy;
+          ehTx=null; ehTy=null;
+          if(Math.abs(dx)<52||Math.abs(dx)<Math.abs(dy)*1.3) return;
           if(dx<0) ehShow(ehCur+1,1); else ehShow(ehCur-1,-1);
         },{passive:true});
         document.addEventListener("keydown",function(e){
@@ -2151,7 +2307,7 @@
       'ご利用時間に応じて、いずれか低い方の料金を適用いたします。詳しくは<a href="#option">オプションのご案内</a>へ。':{en:`Whichever is lower for your hours will be applied. See the <a href="#option">option guide</a> for details.`,ko:`이용 시간에 따라 더 낮은 쪽의 요금이 적용됩니다. 자세한 내용은 <a href="#option">옵션 안내</a>를 확인해 주세요.`,zh:`根据使用时间，适用较低的一方费用。详情请查看<a href="#option">可选服务介绍</a>。`},
       "スタッフ対応料":{en:`Staff Handling Fee`,ko:`스태프 대응료`,zh:`工作人员处理费`},
       "3,000<small>円</small>":{en:`¥3,000`,ko:`3,000<small>엔</small>`,zh:`3,000<small>日元</small>`},
-      "お支払い忘れ・不足等でスタッフの追加対応が必要となった場合、または片付け・清掃・原状回復の不備により次のご利用の方からクレームがあった場合に申し受ける場合があります。":{en:`This may be charged when extra staff work is required due to forgotten or insufficient payment, or when the next guests complain because of inadequate tidying, cleaning or restoration.`,ko:`지불 누락·부족 등으로 스태프의 추가 대응이 필요해진 경우, 또는 정리·청소·원상 회복의 미비로 다음 이용객으로부터 클레임이 발생한 경우에 받을 수 있습니다.`,zh:`因忘记付款、金额不足等需要工作人员追加处理时，或因整理、清洁、恢复原状不到位而收到下一位客人的投诉时，可能会收取此费用。`},
+      "お支払い忘れ・不足等でスタッフの追加対応が必要となった場合、退室時のエアコン・電気（照明）等の消し忘れでスタッフの追加対応が必要となった場合、または片付け・清掃・原状回復の不備により次のご利用の方からクレームがあった場合に申し受ける場合があります。":{en:`This may be charged when extra staff work is required due to forgotten or insufficient payment, when the air conditioner, lights or other electrical items are left on after you leave and extra staff work is required, or when the next guests complain because of inadequate tidying, cleaning or restoration.`,ko:`지불 누락·부족 등으로 스태프의 추가 대응이 필요해진 경우, 퇴실 시 에어컨·전기(조명) 등을 끄지 않아 스태프의 추가 대응이 필요해진 경우, 또는 정리·청소·원상 회복의 미비로 다음 이용객으로부터 클레임이 발생한 경우에 받을 수 있습니다.`,zh:`因忘记付款、金额不足等需要工作人员追加处理时，因退室时忘记关闭空调、照明等电器而需要工作人员追加处理时，或因整理、清洁、恢复原状不到位而收到下一位客人的投诉时，可能会收取此费用。`},
       "料金の例":{en:`Price Example`,ko:`요금 예시`,zh:`价格示例`},
       "18人で4時間 ＝ 5,000<small>円</small>":{en:`18 people × 4 hours = ¥5,000`,ko:`18명 4시간 = 5,000<small>엔</small>`,zh:`18人使用4小时 ＝ 5,000<small>日元</small>`},
       "基本料金 4,000円（1,000円×4時間）＋ 人数追加料金 1,000円（11〜20人）＝ 5,000円":{en:`Base fee ¥4,000 (¥1,000 × 4 hours) + extra guests ¥1,000 (11–20 people) = ¥5,000`,ko:`기본 요금 4,000엔(1,000엔×4시간) + 인원 추가 요금 1,000엔(11~20명) = 5,000엔`,zh:`基本费用4,000日元（1,000日元×4小时）＋人数追加费用1,000日元（11〜20人）＝5,000日元`},
@@ -2370,7 +2526,14 @@
       "ドアを開けた瞬間、そこはもう海の中。壁も、天井も、床まで、青い海と色とりどりの魚たちに包まれる、まるで水族館みたいなトイレです。思わず笑顔になる、GOODLUCK自慢の小さな海。ご利用の際は、ぜひのぞいてみてください。":{en:`The moment you open the door, you are already under the sea. Walls, ceiling and even the floor are wrapped in blue ocean and colorful fish — a toilet that feels just like an aquarium. Our proud little sea is sure to make you smile. Please take a peek when you visit.`,ko:`문을 여는 순간, 그곳은 이미 바닷속. 벽도, 천장도, 바닥까지 파란 바다와 알록달록한 물고기들에 둘러싸인, 마치 수족관 같은 화장실입니다. 절로 미소가 지어지는 GOODLUCK 자랑의 작은 바다. 이용하실 때 꼭 들여다보세요.`,zh:`打开门的瞬间，那里已经是海中。墙壁、天花板、连地板都被蓝色的海洋和五彩缤纷的鱼儿环绕，是一间仿佛水族馆般的卫生间。这是GOODLUCK引以为傲的小小海洋，让人不禁微笑。欢迎您使用时进去看看。`},
       "天井まで続く海の世界":{en:`An ocean world up to the ceiling`,ko:`천장까지 이어지는 바다 세상`,zh:`延伸至天花板的海洋世界`},
       "魚たちに囲まれて":{en:`Surrounded by fish`,ko:`물고기들에 둘러싸여`,zh:`被鱼儿环绕`},
-      "床は海の底の景色":{en:`The floor is a seabed scene`,ko:`바닥은 해저 풍경`,zh:`地板是海底的景色`}
+      "床は海の底の景色":{en:`The floor is a seabed scene`,ko:`바닥은 해저 풍경`,zh:`地板是海底的景色`},
+      "昔懐かしのアーケードゲーム、無料で遊べます":{en:`Nostalgic Arcade Games — Free to Play`,ko:`옛날 그 시절 아케이드 게임, 무료로 즐길 수 있습니다`,zh:`怀旧街机游戏，免费畅玩`},
+      "昔懐かしのアーケードゲーム（501種類）が無料で遊べます。ゲームをしに遊びに来る方もいるほどの人気です。休憩時間や、イベントの合間のひとときにもどうぞ。":{en:`You can play nostalgic arcade games (501 titles) free of charge. They are so popular that some people come just to play. Enjoy them during a break or between activities.`,ko:`옛날 그 시절 아케이드 게임(501종류)을 무료로 즐길 수 있습니다. 게임을 하러 놀러 오는 분이 있을 만큼 인기입니다. 휴식 시간이나 행사 중간중간에도 즐겨 보세요.`,zh:`可以免费畅玩怀旧街机游戏（501种）。人气高到有人专门来玩游戏。休息时间或活动间隙也请尽情享受。`},
+      "いま注目の『麻』製品、購入できます":{en:`Trending Hemp Products — Available for Purchase`,ko:`지금 주목받는 『대마(헴프)』 제품, 구매할 수 있습니다`,zh:`备受瞩目的『麻』产品，可以购买`},
+      "いまとても注目を浴びている麻（ヘンプ）の製品を、レンタルスペースGOODLUCKで購入できます。実際に試してから購入できるので、初めての方も安心です。":{en:`Hemp products, which are attracting a great deal of attention right now, are available for purchase at Rental Space GOODLUCK. You can try them in person before buying, so first-time customers can feel at ease.`,ko:`지금 많은 주목을 받고 있는 대마(헴프) 제품을 렌탈 스페이스 GOODLUCK에서 구매할 수 있습니다. 실제로 사용해 보고 구매할 수 있어 처음이신 분도 안심하실 수 있습니다.`,zh:`现在备受瞩目的麻（汉麻）产品，可以在租赁空间GOODLUCK购买。可以先亲自试用再购买，初次接触的朋友也能放心。`},
+      "取り扱い製品（キャナウェイ）":{en:`Products Available (Kannaway)`,ko:`취급 제품(카나웨이)`,zh:`在售产品（Kannaway）`},
+      "キャナウェイで日本で販売されている製品は、すべてGOODLUCKで実際に試してから購入できます。気になる製品がありましたら、お気軽にお声がけください。":{en:`Every product Kannaway sells in Japan can be tried in person at GOODLUCK before you buy. If there is a product you are interested in, please feel free to ask us.`,ko:`카나웨이에서 일본에서 판매되는 제품은 모두 GOODLUCK에서 실제로 사용해 보고 구매할 수 있습니다. 관심 있는 제품이 있으시면 편하게 말씀해 주세요.`,zh:`Kannaway在日本销售的所有产品，都可以在GOODLUCK先亲自试用再购买。如果有感兴趣的产品，请随时向我们咨询。`},
+      "お問い合わせ・ご購入は公式LINEからお気軽にどうぞ。":{en:`For inquiries and purchases, please feel free to contact us via our official LINE.`,ko:`문의·구매는 공식 LINE으로 편하게 연락 주세요.`,zh:`咨询和购买请通过官方LINE随时联系我们。`}
       });
     </script>
     <script>
